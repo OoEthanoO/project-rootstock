@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="400" font-family="-apple-system,Helvetica" font-size="12">
+<rect width="640" height="400" fill="white"/>
+<line x1="56" y1="344" x2="584" y2="344" stroke="#999"/>
+<line x1="56" y1="56" x2="56" y2="344" stroke="#999"/>
+<text x="48" y="348.0" text-anchor="end" fill="#555">3</text>
+<line x1="56" y1="344.0" x2="584" y2="344.0" stroke="#eee"/>
+<text x="48" y="276.0" text-anchor="end" fill="#555">3.5</text>
+<line x1="56" y1="272.0" x2="584" y2="272.0" stroke="#eee"/>
+<text x="48" y="204.0" text-anchor="end" fill="#555">4</text>
+<line x1="56" y1="200.0" x2="584" y2="200.0" stroke="#eee"/>
+<text x="48" y="132.0" text-anchor="end" fill="#555">4.5</text>
+<line x1="56" y1="128.0" x2="584" y2="128.0" stroke="#eee"/>
+<text x="48" y="60.0" text-anchor="end" fill="#555">5</text>
+<line x1="56" y1="56.0" x2="584" y2="56.0" stroke="#eee"/>
+<text x="56.0" y="362" text-anchor="middle" fill="#555">0</text>
+<text x="161.6" y="362" text-anchor="middle" fill="#555">5</text>
+<text x="267.2" y="362" text-anchor="middle" fill="#555">10</text>
+<text x="372.8" y="362" text-anchor="middle" fill="#555">15</text>
+<text x="478.4" y="362" text-anchor="middle" fill="#555">20</text>
+<text x="584.0" y="362" text-anchor="middle" fill="#555">25</text>
+<polyline points="56.0,67.5 77.1,67.5 98.2,67.5 119.4,67.5 161.6,96.3 182.7,96.3 203.8,102.1 225.0,113.6 246.1,130.9 267.2,142.4 288.3,153.9 309.4,159.7 330.6,165.4 351.7,177.0 393.9,200.0 415.0,211.5 457.3,240.3 478.4,246.1 499.5,246.1 520.6,257.6 541.8,274.9 562.9,274.9 584.0,286.4" fill="none" stroke="#2563eb" stroke-width="2"/>
+<circle cx="436.2" cy="194.2" r="5" fill="#f97316"/>
+<text x="444.2" y="186.2" fill="#c2410c">word rules (milestone 3)</text>
+<circle cx="182.7" cy="96.3" r="5" fill="#2563eb"/>
+<text x="190.7" y="112.3" fill="#1d4ed8">confidence threshold (chosen on calibration)</text>
+<text x="320.0" y="386" text-anchor="middle" fill="#333">general requests answered on the Mac (of 25)</text>
+<text x="16" y="200.0" text-anchor="middle" fill="#333" transform="rotate(-90 16 200.0)">mean grade (1-5)</text>
+<text x="320.0" y="28" text-anchor="middle" font-size="14" fill="#111">Quality vs share kept on the Mac (test questions)</text>
+</svg>

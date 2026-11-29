@@ -1,0 +1,158 @@
+{
+ "calibration_questions": 100,
+ "calibration_good": 56,
+ "signals": {
+  "mean_logprob": 0.609,
+  "min_logprob": 0.728,
+  "share_below_half": 0.637,
+  "mean_entropy": 0.612
+ },
+ "signal": "min_logprob",
+ "threshold": -1.1875,
+ "test_answers_identical_to_graded": 25,
+ "test_at_threshold": {
+  "on_device": 6,
+  "mean_grade": 4.72,
+  "good": 24
+ },
+ "curve": [
+  {
+   "on_device": 25,
+   "mean_grade": 3.4,
+   "good": 12,
+   "cut": -2.359375
+  },
+  {
+   "on_device": 24,
+   "mean_grade": 3.48,
+   "good": 13,
+   "cut": -2.34375
+  },
+  {
+   "on_device": 23,
+   "mean_grade": 3.48,
+   "good": 13,
+   "cut": -2.09375
+  },
+  {
+   "on_device": 22,
+   "mean_grade": 3.6,
+   "good": 14,
+   "cut": -1.84375
+  },
+  {
+   "on_device": 21,
+   "mean_grade": 3.68,
+   "good": 15,
+   "cut": -1.796875
+  },
+  {
+   "on_device": 20,
+   "mean_grade": 3.68,
+   "good": 15,
+   "cut": -1.71875
+  },
+  {
+   "on_device": 19,
+   "mean_grade": 3.72,
+   "good": 15,
+   "cut": -1.703125
+  },
+  {
+   "on_device": 17,
+   "mean_grade": 3.92,
+   "good": 17,
+   "cut": -1.640625
+  },
+  {
+   "on_device": 16,
+   "mean_grade": 4.0,
+   "good": 18,
+   "cut": -1.59375
+  },
+  {
+   "on_device": 14,
+   "mean_grade": 4.16,
+   "good": 19,
+   "cut": -1.53125
+  },
+  {
+   "on_device": 13,
+   "mean_grade": 4.24,
+   "good": 20,
+   "cut": -1.5
+  },
+  {
+   "on_device": 12,
+   "mean_grade": 4.28,
+   "good": 20,
+   "cut": -1.484375
+  },
+  {
+   "on_device": 11,
+   "mean_grade": 4.32,
+   "good": 20,
+   "cut": -1.421875
+  },
+  {
+   "on_device": 10,
+   "mean_grade": 4.4,
+   "good": 21,
+   "cut": -1.40625
+  },
+  {
+   "on_device": 9,
+   "mean_grade": 4.48,
+   "good": 22,
+   "cut": -1.34375
+  },
+  {
+   "on_device": 8,
+   "mean_grade": 4.6,
+   "good": 23,
+   "cut": -1.234375
+  },
+  {
+   "on_device": 7,
+   "mean_grade": 4.68,
+   "good": 24,
+   "cut": -1.203125
+  },
+  {
+   "on_device": 6,
+   "mean_grade": 4.72,
+   "good": 24,
+   "cut": -1.15625
+  },
+  {
+   "on_device": 5,
+   "mean_grade": 4.72,
+   "good": 24,
+   "cut": -0.96875
+  },
+  {
+   "on_device": 3,
+   "mean_grade": 4.92,
+   "good": 25,
+   "cut": -0.71875
+  },
+  {
+   "on_device": 2,
+   "mean_grade": 4.92,
+   "good": 25,
+   "cut": -0.390625
+  },
+  {
+   "on_device": 1,
+   "mean_grade": 4.92,
+   "good": 25,
+   "cut": -0.296875
+  },
+  {
+   "on_device": 0,
+   "mean_grade": 4.92,
+   "good": 25,
+   "cut": Infinity
+  }
+ ]
+}

@@ -1,0 +1,202 @@
+{
+ "Explain how a GPU hides memory latency with many threads.": {
+  "text": "A GPU uses multiple threads to hide memory latency by overlapping data fetches and computations. When a thread needs data from memory, the GPU can simultaneously fetch data for other threads from different locations. Once the data arrives, the GPU can start processing it, thus overlapping the memory access latency with computation. This way, threads can continue executing without waiting for memory access to complete, improving overall performance.",
+  "tokens": 79,
+  "mean_logprob": -0.4853639240506329,
+  "min_logprob": -1.640625,
+  "share_below_half": 0.31645569620253167,
+  "mean_entropy": 1.1457784719105009
+ },
+ "What's the difference between LoRA fine-tuning and full fine-tuning?": {
+  "text": "LoRA (Low-Rank Proxy Adapter) fine-tuning involves adding a small trainable matrix to the target model to adapt it to a specific task. In contrast, full fine-tuning involves training the entire model from scratch on the specific task. LoRA is more efficient, requiring less data and compute, but full fine-tuning can achieve better performance on the task.",
+  "tokens": 75,
+  "mean_logprob": -0.309375,
+  "min_logprob": -1.34375,
+  "share_below_half": 0.14666666666666667,
+  "mean_entropy": 0.7863078188896179
+ },
+ "Derive the moment of inertia of a uniform rod about its end.": {
+  "text": "To derive the moment of inertia of a uniform rod of length \\( L \\) and mass \\( M \\) about one of its ends, we can use the definition of the moment of inertia and integrate over the rod.\n\nThe moment of inertia \\( I \\) of a point mass \\( dm \\) at a distance \\( x \\) from the axis of rotation is given by \\( dI = =x^2 dm \\). For a uniform rod, \\( dm = \\lambda dx = \\frac{M}{L}dx\\), where \\( \\lambda = \\frac{M}{L} \\) is the linear mass density.\n\nThus, the moment of inertia \\( I \\) is:\n\\[ I = \\int x^2 dm = \\int x^2 \\frac{M}{L} dx = \\frac{M}{L} \\int_0^L x^2 dx \\]\n\nEvaluating the integral:\n\\[ I = \\frac{M}{L} \\left[ \\frac{x^3}{3} \\right]_0^L = \\frac{M}{L} \\cdot \\frac{L^3}{3} = \\frac{ML^2}{3} \\]\n\nTherefore, the moment of inertia of a uniform rod of length \\( L \\) and mass \\( M \\) about one end is \\( \\frac{ML^2}{3} \\).",
+  "tokens": 287,
+  "mean_logprob": -0.10262412891986063,
+  "min_logprob": -1.15625,
+  "share_below_half": 0.03832752613240418,
+  "mean_entropy": 0.20602684756189274
+ },
+ "Why does an adiabatic expansion cool a gas?": {
+  "text": "In an adiabatic expansion, the gas expands without exchanging heat with the surroundings. This causes the internal energy of the gas to decrease. According to the first law of thermodynamics, this decrease in internal energy must come from the work done by the gas. As the gas expands, it does work on the surroundings, reducing its internal energy. This decrease in internal energy leads to a drop in temperature, even though the temperature would typically increase during expansion due to work done. Thus, an adiabatic expansion cools the gas.",
+  "tokens": 110,
+  "mean_logprob": -0.28948863636363636,
+  "min_logprob": -1.84375,
+  "share_below_half": 0.15454545454545454,
+  "mean_entropy": 0.5964415067976171
+ },
+ "How many handshakes happen among 16 people, each shaking hands once?": {
+  "text": "Each of the 16 people shakes hands with 15 other people. However, this counts each handshake twice (once for each participant). Therefore, the total number of unique handshakes is given by the combination formula \\( C(n, 2) = where n is the number of people:\n\n\\[ C(16, 2) =frac{16times15}{2} =120\\]\n\nSo, there are 120 unique handshakes.",
+  "tokens": 101,
+  "mean_logprob": -0.08524133663366337,
+  "min_logprob": -0.96875,
+  "share_below_half": 0.009900990099009901,
+  "mean_entropy": 0.1876162621054319
+ },
+ "What is the pKa of ethanoic acid, and what does it mean?": {
+  "text": "The pKa of ethanoic acid (acetic acid) is approximately 4.76. The pKa is the negative logarithm (base 10) of the acid dissociation constant (Ka). A pKa of 4.76 means that at half the dissociation point, the concentration of the protonated form (HA) is 10^(-4.76) or approximately 0.0098 times the concentration of its conjugate base (A⁻).",
+  "tokens": 105,
+  "mean_logprob": -0.20267857142857143,
+  "min_logprob": -1.59375,
+  "share_below_half": 0.08571428571428572,
+  "mean_entropy": 0.3999950789269947
+ },
+ "Explain SQL injection and how parameterised queries prevent it.": {
+  "text": "SQL injection occurs when an attacker inserts a query into an input field for a web application, exploiting SQL syntax to manipulate the database. By directly embedding SQL code into user inputs, attackers can alter or bypass intended queries, potentially gaining unauthorized access or stealing data.\n\nParameterized queries prevent SQL injection by separating SQL logic from user input. Instead of directly embedding user inputs into SQL statements, parameters are passed to the database engine separately. The database engine then processes these parameters according to the SQL logic, ensuring that user inputs are treated as data rather than executable code. This approach ensures that user inputs are not interpreted as SQL commands.",
+  "tokens": 124,
+  "mean_logprob": -0.4480846774193548,
+  "min_logprob": -1.59375,
+  "share_below_half": 0.2661290322580645,
+  "mean_entropy": 1.0458923722467115
+ },
+ "What's the time complexity of Dijkstra's algorithm with a binary heap?": {
+  "text": "The time complexity of Dijkstra's algorithm using a binary heap is \\(O((V + E) \\log V)\\), where \\(V\\) is the number of vertices and \\(E\\) is the number of edges in the graph.",
+  "tokens": 48,
+  "mean_logprob": -0.028971354166666668,
+  "min_logprob": -0.296875,
+  "share_below_half": 0.0,
+  "mean_entropy": 0.08980986972649892
+ },
+ "Write a Python function that checks whether a string is a palindrome.": {
+  "text": "Here's a Python function that checks whether a given string is a palindrome:\n\n```python\ndef is_palindrome:\n    s = s.lower()\n    return s == s[::-1]\n```",
+  "tokens": 39,
+  "mean_logprob": -0.12299679487179487,
+  "min_logprob": -1.40625,
+  "share_below_half": 0.02564102564102564,
+  "mean_entropy": 0.30681281976210767
+ },
+ "Explain what a 4-bit quantised model is, in two sentences.": {
+  "text": "A 4-bit quantised model represents weights and activations using 4 bits, which means it can have 16 distinct values (from -7 to 7 for weights in a typical range). This reduces the model size but may impact accuracy.",
+  "tokens": 51,
+  "mean_logprob": -0.45526960784313725,
+  "min_logprob": -1.421875,
+  "share_below_half": 0.35294117647058826,
+  "mean_entropy": 0.9495046372507133
+ },
+ "Summarise the main themes of Death of a Salesman in three bullet points.": {
+  "text": "- Tragic hero Willy Loman, a struggling salesman, delusional about his past success and his family's love.\n- Conflict between Willy's idealized past and his present reality, leading to his disillusionment and eventual demise.\n- Betrayal of family values and the disintegration of Willy's identity and self-worth.",
+  "tokens": 71,
+  "mean_logprob": -0.6426056338028169,
+  "min_logprob": -2.359375,
+  "share_below_half": 0.43661971830985913,
+  "mean_entropy": 1.423761011009485
+ },
+ "Estimate how many cups of coffee Toronto drinks in a day.": {
+  "text": "Estimating the exact number of cups of coffee consumed in Toronto daily is complex due to various factors, but based on data from previous years, Toronto residents consume approximately 1.5 million cups of coffee daily.",
+  "tokens": 43,
+  "mean_logprob": -0.29069767441860467,
+  "min_logprob": -1.703125,
+  "share_below_half": 0.13953488372093023,
+  "mean_entropy": 0.6341175187465756
+ },
+ "What's the efficiency limit of a heat engine between 600 K and 300 K?": {
+  "text": "The efficiency limit of a heat engine operating between temperatures of 600 K (absolute temperature 300°C) and 300 K (absolute temperature -273°C) is determined by the Carnot efficiency formula. The maximum efficiency (\\(\\eta_{max}\\)) is given by:\n\n\\[\n\\eta_{max} = 1 - \\frac{T_{cold}}{T_{hot}}\n\\]\n\nSubstituting the given temperatures:\n\n\\[\n\\eta_{max} = 1 - \\frac{300 \\, \\text{K}}{600 \\, \\text{K}} = 1 - \\frac{1}{2} = 0.5 \\, \\text{or} \\, 50\\%\n\\]\n\nSo, the efficiency limit of the heat engine is 50%.",
+  "tokens": 176,
+  "mean_logprob": -0.11274857954545454,
+  "min_logprob": -1.203125,
+  "share_below_half": 0.056818181818181816,
+  "mean_entropy": 0.22769991951909932
+ },
+ "Explain the difference between TCP and UDP.": {
+  "text": "TCP (Transmission Control Protocol) and UDP (User Datagram Protocol) are both used for transmitting data over the internet but differ significantly in their approach:\n\n- **TCP** is a connection-oriented protocol. It establishes a connection before sending data, ensuring data arrives in the correct order and without loss. TCP uses a three-way handshake to set up the connection and provides features like retransmission on timeout and acknowledgment of received packets.\n\n- **UDP** is connectionless. It does not establish a connection before sending data. It sends packets directly and does not guarantee delivery or order. UDP does not include features like retransmission or acknowledgment, making it faster but less reliable.",
+  "tokens": 134,
+  "mean_logprob": -0.34071828358208955,
+  "min_logprob": -1.71875,
+  "share_below_half": 0.15671641791044777,
+  "mean_entropy": 0.7980583799419119
+ },
+ "Give me three practice questions on related rates.": {
+  "text": "Certainly:\n\n1. A spherical balloon is being inflated such that its volume increases at a rate of 50 cubic centimeters per second. At the moment when the radius of the balloon is 5 cm, how fast is the radius increasing?\n\n2. A ladder 10 feet long is leaning against a vertical wall. If the bottom of the ladder slides away from the wall at a rate of 2 feet per second, how fast is the top of the ladder moving down the wall when the bottom of the ladder is 6 feet from the wall?\n\n3. A car is traveling along a straight road. The driver applies the brakes, causing the car's speed to decrease at a rate of 5 meters per second every second. If the initial speed of the car is 20 meters per second, how long does it take for the car to come to a complete stop?",
+  "tokens": 179,
+  "mean_logprob": -0.15921787709497207,
+  "min_logprob": -1.234375,
+  "share_below_half": 0.0446927374301676,
+  "mean_entropy": 0.35854002217340736
+ },
+ "What does a Kalman filter do, in plain words?": {
+  "text": "A Kalman filter is a system that predicts and updates the state of a process by using a series of measurements and predictions. It combines a prediction step and an update step to estimate the state of a system more accurately than a simple prediction would allow. Essentially, it forecasts the next state of the system and then corrects this prediction based on actual measurements.",
+  "tokens": 72,
+  "mean_logprob": -0.3882378472222222,
+  "min_logprob": -1.5,
+  "share_below_half": 0.19444444444444445,
+  "mean_entropy": 0.8004636259542571
+ },
+ "Translate \"where is the library?\" into French.": {
+  "text": "\"Où est la bibliothèque?\"",
+  "tokens": 11,
+  "mean_logprob": -0.05965909090909091,
+  "min_logprob": -0.390625,
+  "share_below_half": 0.0,
+  "mean_entropy": 0.14678588780489835
+ },
+ "What is the derivative of x^x?": {
+  "text": "The derivative of \\(x^x\\) with respect to \\(x\\) is \\(x^x (\\ln(x) + 1)\\).",
+  "tokens": 29,
+  "mean_logprob": -0.08890086206896551,
+  "min_logprob": -0.71875,
+  "share_below_half": 0.034482758620689655,
+  "mean_entropy": 0.15588222289907522
+ },
+ "Explain how binary search works to a ten-year-old.": {
+  "text": "Binary search is like playing hide and seek in a very special way. Imagine you have a big box of toys, and you know exactly where the teddy bear is. You start by looking in the middle of the box. If the teddy bear is there, you found it! If not, you know the teddy bear is either in the first half or the second half of the box. You then look in the middle of that half. You keep doing this, always choosing the middle of the next search area. Each time, you cut the search area in half. This way, you can find the teddy bear very quickly!",
+  "tokens": 130,
+  "mean_logprob": -0.27391826923076923,
+  "min_logprob": -1.53125,
+  "share_below_half": 0.13076923076923078,
+  "mean_entropy": 0.6238475217269017
+ },
+ "Write a regex that matches a Canadian postal code.": {
+  "text": "A Canadian postal code typically follows the format `AA 1234`, where `A` represents a letter and `1234` is a number. The regex to match this format is:\n\n```regex\n[A-Za-z]{2}\\s\\d{4}\n```\n\nThis regex matches:\n- Two uppercase or lowercase letters (`[A-Za-z]{2}`) representing the first two letters of the postal code.\n- A single space.\n- Four digits (`\\d{4}`) representing the number part of the postal code.",
+  "tokens": 112,
+  "mean_logprob": -0.15973772321428573,
+  "min_logprob": -0.96875,
+  "share_below_half": 0.017857142857142856,
+  "mean_entropy": 0.37907412914293154
+ },
+ "What causes the seasons on Earth?": {
+  "text": "Earth experiences seasons due to its axial tilt of approximately 23.5 degrees relative to its orbital plane around the Sun. As Earth orbits the Sun, different hemispheres tilt towards or away from the Sun, leading to varying amounts of direct sunlight and affecting temperatures. This tilt causes the length of day and night to differ throughout the year, resulting in seasonal changes.",
+  "tokens": 75,
+  "mean_logprob": -0.2075,
+  "min_logprob": -1.796875,
+  "share_below_half": 0.05333333333333334,
+  "mean_entropy": 0.4747727926572164
+ },
+ "Compare MLX and PyTorch for running models on a Mac.": {
+  "text": "**MLX** and **PyTorch** are both popular frameworks for building and running machine learning models on a Mac, but they differ in their approach and ecosystem.\n\n**PyTorch** is a more general-purpose framework that allows for dynamic computation graphs. It is widely used for both research and production environments. PyTorch provides a rich ecosystem with extensive libraries and tools, making it easier to develop and deploy models. It also supports various backends, including CUDA for GPU acceleration, making it efficient for running models on Macs with NVIDIA GPUs.\n\n**MLX** (Machine Learning eXperience) is a more specialized framework developed by Apple. It leverages Apple's hardware and software ecosystem, providing optimized performance for Apple devices. MLX integrates seamlessly with macOS, making it particularly well-suited for developing and running models on Macs. However, it might have fewer community resources and third-party libraries compared to PyTorch.\n\nIn summary, while PyTorch offers a broader ecosystem and flexibility, MLX provides optimized performance for Apple hardware, making it a good choice for Apple-specific use cases.",
+  "tokens": 223,
+  "mean_logprob": -0.4821328475336323,
+  "min_logprob": -2.09375,
+  "share_below_half": 0.2914798206278027,
+  "mean_entropy": 1.0797117285664306
+ },
+ "What's a good way to structure a two-minute interview answer?": {
+  "text": "A good way to structure a two-minute interview answer is to begin with a clear introduction of the topic, then summarize the key points or main aspects you want to cover. Next, provide concise details or examples for each point, keeping your language clear and to the point. Conclude by summarizing the main takeaways and reinforcing the most important aspects of your answer. This structure ensures your answer is focused and efficient within the two-minute timeframe.",
+  "tokens": 89,
+  "mean_logprob": -0.43082865168539325,
+  "min_logprob": -1.703125,
+  "share_below_half": 0.21348314606741572,
+  "mean_entropy": 0.9226173209340385
+ },
+ "How does public-key cryptography let two strangers share a secret?": {
+  "text": "Public-key cryptography, also known as asymmetric cryptography, uses a pair of keys for encryption and decryption: a public key for encryption that can be shared with others, and a private key for decryption that must be kept secret. When two strangers want to share a secret, they use this system as follows:\n\n1. Each party generates a public-private key pair.\n2. They exchange public keys.\n3. Each party encrypts the secret using the other party's public key.\n4. The receiving party decrypts the message using their private key.\n\nThus, the secret is effectively shared and encrypted, but only accessible to the intended recipient due to the private key security.",
+  "tokens": 133,
+  "mean_logprob": -0.2369595864661654,
+  "min_logprob": -1.484375,
+  "share_below_half": 0.11278195488721804,
+  "mean_entropy": 0.5461135408035794
+ },
+ "Give me a 20-minute warm-up for a programming contest.": {
+  "text": "Sure, here's a 20-minute warm-up for a programming contest:\n\n1. **Problem: Fibonacci Sequence**\n   - **Objective:** Write a function to compute the nth Fibonacci number.\n   - **Constraints:** 0 ≤ n ≤ 30.\n   - **Example:** `fib(5)` should return `5`.\n\n2. **Problem: Reverse String**\n   - **Objective:** Write a function to reverse a given string.\n   - **Constraints:** The input string will not exceed 100 characters.\n   - **Example:** `reverseString(\"hello\")` should return `\"olleh\"`.\n\n3. **Problem: Palindrome Checker**\n   - **Objective:** Write a function to check if a given string is a palindrome.\n   - **Constraints:** The input string will not exceed 100 characters.\n   - **Example:** `isPalindrome(\"racecar\")` should return `true`.\n\n4. **Problem: Prime Numbers**\n   - **Objective:** Write a function to generate the first n prime numbers.\n   - **Constraints:** 0 ≤ n ≤ 10.\n   - **Example:** `firstNPrimes(5)` should return `[2, 3, 5, 7, 11]`.\n\n5. **Problem: Sum of Digits**\n   - **Objective:** Write a function to calculate the sum of the digits of a given number.\n   - **Constraints:** The input number will not exceed 100 digits.\n   - **Example:** `sumOfDigits(123)` should return `6`.\n\nEach problem should take approximately 4 minutes to solve.",
+  "tokens": 336,
+  "mean_logprob": -0.17494419642857142,
+  "min_logprob": -2.34375,
+  "share_below_half": 0.0625,
+  "mean_entropy": 0.4140259412427743
+ }
+}

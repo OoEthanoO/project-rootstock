@@ -1,0 +1,902 @@
+{
+ "What's the difference between a permutation and a combination?": {
+  "text": "A permutation is an arrangement of objects in a specific order. The order of selection matters in permutations. A combination is a selection of objects without regard to order. In combinations, the order does not matter.",
+  "tokens": 42,
+  "mean_logprob": -0.11086309523809523,
+  "min_logprob": -1.078125,
+  "share_below_half": 0.023809523809523808,
+  "mean_entropy": 0.3081865126178378,
+  "grade": 4
+ },
+ "Can you walk me through how to calculate the final pressure of a gas if 2.0 L at 100 kPa is compressed to 0.5 L at constant temperature?": {
+  "text": "To find the final pressure of the gas after compression, you can use Boyle's Law, which states that at constant temperature, the pressure and volume of a gas are inversely proportional. Mathematically, this is expressed as \\(P_1V_1 = P_2V_2\\), where \\(P_1\\) and \\(V_1\\) are the initial pressure and volume, and \\(P_2\\) and \\(V_2\\) are the final pressure and volume.\n\nGiven:\n- Initial volume \\(V_1 = 2.0 \\, \\text{L}\\)\n- Initial pressure \\(P_1 = 100 \\, \\text{kPa}\\)\n- Final volume \\(V_2 = 0.5 \\, \\text{L}\\)\n\nUsing Boyle's Law:\n\\[ P_1V_1 = P_2V_2 \\]\n\\[ 100 \\, \\text{kPa} \\times 2.0 \\, \\text{L} = P_2 \\times 0.5 \\, \\text{L} \\]\n\nSolving for \\(P_2\\):\n\\[ P_2 = \\frac{100 \\, \\text{kPa} \\times 2.0 \\, \\text{L}}{0.5 \\, \\text{L}} = 400 \\, \\text{kPa} \\]\n\nThus, the final pressure \\(P_2\\) is \\(400 \\, \\text{kPa}\\).",
+  "tokens": 315,
+  "mean_logprob": -0.062003968253968256,
+  "min_logprob": -1.03125,
+  "share_below_half": 0.025396825396825397,
+  "mean_entropy": 0.12595448588568067,
+  "grade": 5
+ },
+ "What should I wear to a part-time job interview at a coffee shop?": {
+  "text": "For a part-time job interview at a coffee shop, wear professional yet casual attire. A suit or a dress shirt with dress pants would be appropriate. If you prefer something more relaxed, a collared shirt with khakis or dress slacks would be suitable. Avoid jeans and sneakers. Keep accessories minimal and professional.",
+  "tokens": 64,
+  "mean_logprob": -0.4744873046875,
+  "min_logprob": -1.8125,
+  "share_below_half": 0.28125,
+  "mean_entropy": 1.0645860079675913,
+  "grade": 3
+ },
+ "How does the TCP three-way handshake work, and why does it need three steps instead of two?": {
+  "text": "The TCP three-way handshake involves three steps to establish a connection:\n\n1. **SYN Request (Step 1):** The client sends a SYN packet to the server, requesting a connection.\n2. **SYN-ACK (Step 2):** The server receives the SYN and sends a SYN-ACK packet, acknowledging the connection request.\n3. **ACK (Step 3):** The client sends an ACK packet to confirm the connection.\n\nIt requires three steps because TCP is a connection-oriented protocol. The first step ensures the client's request is received. The second step confirms the server's acceptance and reserves the connection. The third step confirms the client's acceptance, establishing the connection. Two-step handshaking would not guarantee the connection is reserved by the server.",
+  "tokens": 157,
+  "mean_logprob": -0.3274283439490446,
+  "min_logprob": -1.9375,
+  "share_below_half": 0.18471337579617833,
+  "mean_entropy": 0.7913485207375447,
+  "grade": 3
+ },
+ "Why is Atticus Finch considered a moral center in To Kill a Mockingbird, and do modern critics still see him that way?": {
+  "text": "Atticus Finch is considered a moral center in \"To Kill a Mockingbird\" due to his integrity, empathy, and commitment to justice. He teaches his children to stand up for what is right, even when it's difficult. Modern critics generally still view him as a moral exemplar, though some debate his actions and the book's portrayal of racial issues.",
+  "tokens": 74,
+  "mean_logprob": -0.39146959459459457,
+  "min_logprob": -2.0625,
+  "share_below_half": 0.1891891891891892,
+  "mean_entropy": 0.9128161636558739,
+  "grade": 3
+ },
+ "Do I need to know calculus and linear algebra to get into machine learning, or can I start without them?": {
+  "text": "You don't necessarily need to know calculus and linear algebra to start with machine learning, but having a basic understanding of these topics can greatly enhance your understanding and ability to work with more advanced concepts. Essential for many machine learning tasks, these topics provide the mathematical foundation needed for algorithms and model analysis. However, many introductory machine learning courses and resources are designed to introduce these concepts gradually, allowing you to learn them alongside your studies.",
+  "tokens": 86,
+  "mean_logprob": -0.4004360465116279,
+  "min_logprob": -1.828125,
+  "share_below_half": 0.2441860465116279,
+  "mean_entropy": 0.897583355737287,
+  "grade": 4
+ },
+ "Why is the pH at the equivalence point not 7 when you titrate a weak acid with a strong base?": {
+  "text": "At the equivalence point when titrating a weak acid with a strong base, the strong base completely reacts with the weak acid. The resulting solution contains the conjugate base of the weak acid, which hydrolyzes in water to produce hydroxide ions. This increases the solution's basicity, making the pH greater than 7.",
+  "tokens": 68,
+  "mean_logprob": -0.14177389705882354,
+  "min_logprob": -0.796875,
+  "share_below_half": 0.058823529411764705,
+  "mean_entropy": 0.3588807223474278,
+  "grade": 5
+ },
+ "Why does my game run at a higher frame rate when I lower the resolution?": {
+  "text": "Lowering the resolution reduces the amount of data the GPU needs to render, which can free up more processing power. This allows the game to run at a higher frame rate because fewer pixels need to be rendered, reducing the computational load on the GPU and CPU. Higher frame rates are achieved by processing the game at a slower but more efficient frame rate.",
+  "tokens": 71,
+  "mean_logprob": -0.45686619718309857,
+  "min_logprob": -1.890625,
+  "share_below_half": 0.28169014084507044,
+  "mean_entropy": 1.0080326031631148,
+  "grade": 3
+ },
+ "Can you write a Python function that finds the largest number in a list without using max()?": {
+  "text": "Certainly! Here's a Python function that finds the largest number in a list without using the `max()` function:\n\n```python\ndef find_largest(nums):\n    largest = nums[0]\n    for num in nums:\n        if num > largest:\n            largest = num\n    return largest\n```",
+  "tokens": 62,
+  "mean_logprob": -0.05695564516129032,
+  "min_logprob": -0.75,
+  "share_below_half": 0.016129032258064516,
+  "mean_entropy": 0.12001981562183749,
+  "grade": 4
+ },
+ "Can you show me step by step how to integrate x·e^x using integration by parts?": {
+  "text": "Certainly! To integrate \\( x \\cdot e^x \\) using integration by parts, we use the formula \\(\\int u \\, dv = uv - \\int v \\, du\\).\n\n1. Let \\( u = x \\) and \\( dv = e^x \\, dx \\).\n2. Then, \\( du = dx \\) and \\( v = e^x \\).\n3. Applying the integration by parts formula:\n   \\[\n   \\int x \\cdot e^x \\, dx = x \\cdot e^x - \\int e^x \\, dx\n   \\]\n4. The integral \\(\\int e^x \\, dx\\) is simply \\( e^x \\).\n5. Therefore:\n   \\[\n   \\int x \\cdot e^x \\, dx = x \\cdot e^x - e^x + C\n   \\]\n6. Simplifying, we get:\n   \\[\n   \\int x \\cdot e^x \\, dx = e^x (x - 1) + C\n   \\]\n\nSo, the integral of \\( x \\cdot e^x \\) is \\( e^x (x - 1) + C \\).",
+  "tokens": 251,
+  "mean_logprob": -0.05857818725099601,
+  "min_logprob": -0.796875,
+  "share_below_half": 0.00398406374501992,
+  "mean_entropy": 0.13566275968019706,
+  "grade": 5
+ },
+ "Why does Orwell end Nineteen Eighty-Four with Winston loving Big Brother?": {
+  "text": "Orwell ends \"Nineteen Eighty-Four\" with Winston loving Big Brother to highlight the complete loss of individuality and freedom. Winston's transformation from a rebellious individual to a compliant follower underscores the complete control and manipulation exerted by the Party over its citizens. His love for Big Brother signifies the erasure of personal identity and the acceptance of the Party's absolute authority.",
+  "tokens": 79,
+  "mean_logprob": -0.4264240506329114,
+  "min_logprob": -1.734375,
+  "share_below_half": 0.24050632911392406,
+  "mean_entropy": 1.0560766466056244,
+  "grade": 4
+ },
+ "Why does my Wi-Fi get slower when lots of people in my house are using it at the same time?": {
+  "text": "When many people use Wi-Fi simultaneously, it can become slower due to increased network congestion. Each device connected to the Wi-Fi router sends and receives data, which puts more strain on the router's processing power and bandwidth. This congestion can lead to slower speeds and higher latency. Additionally, routers have limited capacity; once they reach their maximum capacity, they can't handle additional devices without slowing down.",
+  "tokens": 80,
+  "mean_logprob": -0.5076171875,
+  "min_logprob": -1.984375,
+  "share_below_half": 0.3125,
+  "mean_entropy": 1.1006002008914948,
+  "grade": 4
+ },
+ "Can you write a short CUDA program that adds two vectors together and explain each part?": {
+  "text": "Certainly! Here is a simple CUDA program that adds two integers together:\n\n```cuda\n#include <cuda.h>\n#include <cuda_runtime.h>\n#include <iostream>\n\n__global__ void addKernel(int* a, int* b, int* c) {\n    int idx = threadIdx.x + blockIdx.x * blockDim.x;\n    if (idx < a[0]) {\n        c[idx] = a[idx] + b[idx];\n    }\n}\n\nint main() {\n    int N = 1024; // Size of the arrays\n    int* d_a, *d_b, *d_c;\n    cudaMalloc((void**)&d_a, N *sizeof(int));\n    cudaMalloc((void**)&d_b, N *sizeof(int));\n    cudaMalloc((void**)&d_c, N *sizeof(int));\n\n    int a[N] = {1, 2, 3, ..., 1024}; // Example array a\n    int b[N] = {1, 2, 3, ..., 1024}; // Example array b\n    int c[N]; // Result array\n\n    cudaMemcpy(d_a, a, N *sizeof(int), cudaMemcpyHostToDevice);\n    cudaMemcpy(d_b, b, N *sizeof(int), cudaMemcpyHostToDevice);\n\n    addKernel<<<1, N>>>(d_a, d_b, d_c);\n\n    cudaMemcpy(c, d_c, N *sizeof(int), cudaMemcpyDeviceToHost);\n\n    cudaFree(d_a);\n    cudaFree(d_b);\n    cudaFree(d_c);\n\n    for (int i = 0; i < N; i++) {\n        std::cout << c[i] << \" \";\n    }\n\n    return 0;\n}\n```\n\n### Explanation:\n1. **Kernel Function (`addKernel`)**:\n   - The kernel function `addKernel` is executed on the GPU. It takes three integer arrays `a`, `b`, and `c` as input.\n   - `",
+  "tokens": 400,
+  "mean_logprob": -0.1395703125,
+  "min_logprob": -1.21875,
+  "share_below_half": 0.06,
+  "mean_entropy": 0.3173034602403641,
+  "grade": 2
+ },
+ "Could you write a Python function that calculates the final velocities of two objects after a one-dimensional elastic collision?": {
+  "text": "Certainly! Here's a Python function that calculates the final velocities of two objects after a one-dimensional elastic collision:\n\n```python\ndef final_velocities(mass1, v1i, mass2, v2i):\n    m1, v1i, m2, v2i = mass1, v1i, mass2, v2i\n    v1f = ((m1 - m2) * v1i + 2 * m2 * v2i) / (m1 + m2)\n    v2f = ((m2 - m1) * v2i + 2 * m1 * v1i) / (m1 + m2)\n    return v1f, v2f\n```\n\nThis function `final_velocities` takes the masses (`mass1`, `mass2`) and initial velocities (`v1i`, `v2i`) of two objects and returns their final velocities (`v1f`, `v2f`) after an elastic collision.",
+  "tokens": 210,
+  "mean_logprob": -0.06711309523809524,
+  "min_logprob": -1.171875,
+  "share_below_half": 0.01904761904761905,
+  "mean_entropy": 0.14536037189619883,
+  "grade": 4
+ },
+ "How much work is done when I push a 10 kg box 5 m across a floor with a 40 N force at 30° below the horizontal?": {
+  "text": "To calculate the work done, use the formula \\( W = = F \\cdot d \\cdot \\cos(\\theta) \\), where \\(F\\) is the force applied, \\(d\\) is the distance, and \\(\\theta\\) is the angle between the force and the direction of displacement.\n\nHere, \\(F = 40 \\, \\text{N}\\), \\(d = 5 \\, \\text{m}\\), and \\(\\theta = 30^\\circ\\).\n\n\\[\nW = 40 \\, \\text{N} \\cdot 5 \\, \\text{m} \\cdot \\cos(30^\\circ) = 40 \\cdot 5 \\cdot \\frac{\\sqrt{3}}{2} = 100\\sqrt{3} \\approx 173.2 \\, \\text{J}\n\\]\n\nSo, the work done is approximately \\(173.2 \\, \\text{J}\\).",
+  "tokens": 204,
+  "mean_logprob": -0.05323223039215686,
+  "min_logprob": -0.828125,
+  "share_below_half": 0.00980392156862745,
+  "mean_entropy": 0.11499146737304389,
+  "grade": 5
+ },
+ "Are regular expressions related to the \"regular languages\" I might learn about in computer science theory?": {
+  "text": "Yes, regular expressions are closely related to regular languages. In computer science theory, regular expressions are used to describe regular languages, which are formal languages that can be described by regular expressions, finite automata, or regular grammars.",
+  "tokens": 47,
+  "mean_logprob": -0.18085106382978725,
+  "min_logprob": -1.140625,
+  "share_below_half": 0.0425531914893617,
+  "mean_entropy": 0.42803342925741317,
+  "grade": 4
+ },
+ "Can you write a simple frequency analysis program in Python to help crack a substitution cipher?": {
+  "text": "Certainly! Here's a simple frequency analysis program in Python to help crack a substitution cipher:\n\n```python\nimport collections\n\ndef frequency_analysis(ciphertext):\n    # Count the frequency of each character in the ciphertext\n    freq = collections.Counter(ciphertext)\n    \n    # Normalize the frequency count to percentages\n    total_chars = len(ciphertext)\n    normalized_freq = {char: count / total_chars for char, count in freq.items()}\n    \n    return normalized_freq\n```\n\nThis program uses the `collections.Counter` to count the frequency of each character in the ciphertext. It then normalizes these counts to percentages. You can use this function to compare the frequency distribution of the ciphertext against the expected English letter frequency to identify likely substitutions.",
+  "tokens": 148,
+  "mean_logprob": -0.23543074324324326,
+  "min_logprob": -1.609375,
+  "share_below_half": 0.10810810810810811,
+  "mean_entropy": 0.5297087986727018,
+  "grade": 3
+ },
+ "What does the \"def\" keyword do in Python?": {
+  "text": "In Python, the `def` keyword is used to define a function. When `def` is followed by a name and parentheses `( )`, it indicates the start of a function definition. The parentheses can contain parameters or arguments that the function can accept.",
+  "tokens": 52,
+  "mean_logprob": -0.23046875,
+  "min_logprob": -1.328125,
+  "share_below_half": 0.07692307692307693,
+  "mean_entropy": 0.4968383598786134,
+  "grade": 4
+ },
+ "Is the composition of two functions commutative?": {
+  "text": "No, the composition of two functions is not commutative. If \\( f \\) and \\( g \\) are two functions such that \\( g \\circ f \\) is not equal to \\( f \\circ g \\) in general.",
+  "tokens": 50,
+  "mean_logprob": -0.0728125,
+  "min_logprob": -0.6875,
+  "share_below_half": 0.0,
+  "mean_entropy": 0.1873827064037323,
+  "grade": 4
+ },
+ "Can you walk me through the birthday problem and explain why only 23 people are needed for a better than 50% chance of a shared birthday?": {
+  "text": "The Birthday Problem explores the probability that, in a group of \\( n \\) people, at least two share a birthday. For simplicity, we assume each of the 365 days of the year is equally likely to be a birthday.\n\nFor \\( n = 23 \\):\n- The probability that all 23 people have different birthdays is calculated as:\n  \\[\n  \\frac{365}{365} \\times \\frac{364}{365} \\times \\cdots \\times \\frac{343}{365}\n  \\]\n- This can be approximated using the formula for the birthday problem:\n  \\[\n  1 - \\frac{365!}{(365-n)! \\cdot 365^n}\n  \\]\n- When \\( n = 23 \\), this probability is greater than 0.5, meaning there's a better than 50% chance that at least two people share a birthday.\n\nThe key is the factorial and exponential decay in the probability calculation. With 23 people, the number of possible birthday combinations increases rapidly, making it more likely that at least two people will share a birthday.",
+  "tokens": 252,
+  "mean_logprob": -0.2279265873015873,
+  "min_logprob": -1.796875,
+  "share_below_half": 0.10714285714285714,
+  "mean_entropy": 0.5113429796128046,
+  "grade": 3
+ },
+ "Can you write a short program that calculates pH from any given hydrogen ion concentration and tells me if it's acidic, basic, or neutral?": {
+  "text": "```python\ndef pH_calculator(hydrogen_concentration):\n    \"\"\"Calculate pH and determine if the solution is acidic, basic, or neutral.\"\"\"\n    pH = -math.log(hydrogen_concentration, 10)\n    if pH < 7:\n        return f\"pH: {pH:.2f}, Acidic\"\n    elif pH > 7:\n        return f\"pH: {pH:.2f}, Basic\"\n    else:\n        return f\"pH: {pH:.2f}, Neutral\"\n\nimport math\nprint(pH_calculator(1e-7))  # Example: Basic solution with H+ concentration of 1 μM\n```\n\nThis Python function `pH_calculator` takes a hydrogen ion concentration as input, calculates the pH, and determines if the solution is acidic, basic, or neutral.",
+  "tokens": 179,
+  "mean_logprob": -0.12569832402234637,
+  "min_logprob": -1.390625,
+  "share_below_half": 0.0670391061452514,
+  "mean_entropy": 0.26563845566531136,
+  "grade": 3
+ },
+ "What's the best way to study for math compared to studying for English?": {
+  "text": "For math, the best way to study involves understanding concepts deeply, practicing problems regularly, and reviewing solutions to identify and correct mistakes. For English, focus on vocabulary building, reading extensively, and practicing writing and grammar exercises. Both require consistent practice and reviewing material to reinforce learning.",
+  "tokens": 56,
+  "mean_logprob": -0.37583705357142855,
+  "min_logprob": -1.5625,
+  "share_below_half": 0.26785714285714285,
+  "mean_entropy": 0.8382597097328731,
+  "grade": 4
+ },
+ "What does *args mean in a function definition?": {
+  "text": "In a function definition, `*args` is a parameter that allows a function to take an indefinite number of arguments. It is typically used when the caller of the function is not sure how many arguments a function should accept. The values are provided as a tuple.",
+  "tokens": 54,
+  "mean_logprob": -0.23668981481481483,
+  "min_logprob": -1.34375,
+  "share_below_half": 0.1111111111111111,
+  "mean_entropy": 0.47128342036847715,
+  "grade": 4
+ },
+ "What's a conjugate base?": {
+  "text": "A conjugate base is the species formed when a conjugate acid accepts a proton. If an acid \\( \\text{HA} \\) donates a proton to form its conjugate acid \\( \\text{H}^+ + \\text{A}^- \\), the species \\( \\text{A}^- \\) formed is the conjugate base of the acid \\( \\text{HA} \\).",
+  "tokens": 84,
+  "mean_logprob": -0.10993303571428571,
+  "min_logprob": -1.28125,
+  "share_below_half": 0.05952380952380952,
+  "mean_entropy": 0.24565230735710689,
+  "grade": 2
+ },
+ "Why does water boil at a lower temperature on top of a mountain?": {
+  "text": "Water boils at a lower temperature at higher altitudes because the atmospheric pressure decreases as elevation increases. At higher altitudes, the reduced pressure is insufficient to overcome the vapor pressure of water at the boiling point, resulting in water boiling at a lower temperature.",
+  "tokens": 51,
+  "mean_logprob": -0.27205882352941174,
+  "min_logprob": -1.640625,
+  "share_below_half": 0.09803921568627451,
+  "mean_entropy": 0.5668996093319911,
+  "grade": 4
+ },
+ "What does \"nanometer\" mean when people say a chip is made on a 3nm process?": {
+  "text": "\"3nm\" in a chip process refers to the size of the smallest features that can be etched onto the chip's surface. Specifically, it means the manufacturing process allows features to be as small as 3 nanometers. A nanometer is a unit of length equal to one billionth of a meter. So, a 3nm process means the chip manufacturing technology can create features as small as 3 nanometers.",
+  "tokens": 87,
+  "mean_logprob": -0.23635057471264367,
+  "min_logprob": -1.40625,
+  "share_below_half": 0.11494252873563218,
+  "mean_entropy": 0.5465483192739815,
+  "grade": 2
+ },
+ "How do I calculate the moment of inertia of a solid disc about its central axis, and where does the ½MR² come from?": {
+  "text": "The moment of inertia \\(I\\) of a solid disc of mass \\(M\\) and radius \\(R\\) about its central axis is given by the formula:\n\n\\[ I = \\frac{1}{2}MR^2 \\]\n\nThe factor of \\(\\frac{1}{2}\\) comes from integrating the area element \\(dA = r^2 d\\theta\\) over the disc, where \\(r\\) is the radial distance from the axis and \\(\\theta\\) is the angular coordinate. Summing up these contributions, the integral yields \\(\\frac{1}{2}MR^2\\).",
+  "tokens": 123,
+  "mean_logprob": -0.2108739837398374,
+  "min_logprob": -1.390625,
+  "share_below_half": 0.0975609756097561,
+  "mean_entropy": 0.424424019286303,
+  "grade": 2
+ },
+ "What's the difference between \\w and [a-zA-Z]?": {
+  "text": "`\\w` matches any alphanumeric character and underscore, while `[a-zA-Z]` matches any lowercase or uppercase letter.",
+  "tokens": 25,
+  "mean_logprob": -0.16,
+  "min_logprob": -1.875,
+  "share_below_half": 0.08,
+  "mean_entropy": 0.3392873477935791,
+  "grade": 4
+ },
+ "What is a Fermi problem, and why is it named after Enrico Fermi?": {
+  "text": "A Fermi problem is a mental exercise that involves making quick estimates of quantities that are difficult to measure directly. It is named after physicist Enrico Fermi because he was renowned for his ability to solve such estimation problems quickly and accurately. Fermi's approach emphasized estimation skills and creative thinking to arrive at plausible answers to seemingly complex questions.",
+  "tokens": 68,
+  "mean_logprob": -0.4489889705882353,
+  "min_logprob": -1.734375,
+  "share_below_half": 0.29411764705882354,
+  "mean_entropy": 0.9693003296852112,
+  "grade": 4
+ },
+ "Is it more likely to get at least one six in four rolls of a die or at least one double six in 24 rolls of two dice?": {
+  "text": "To get at least one six in four rolls of a single die:\n- Probability of not rolling a six in one roll is \\( \\frac{5}{6} \\).\n- Probability of not rolling a six in four rolls is \\( \\left(\\frac{5}{6}\\right)^4 \\).\n- Probability of getting at least one six in four rolls is \\( 1 - \\left(\\frac{5}{6}\\right)^4 \\approx 0.497 \\).\n\nTo get at least one double six in 24 rolls of two dice:\n- Probability of not rolling a double six in one roll is \\( \\frac{35}{36} \\).\n- Probability of not rolling a double six in 24 rolls is \\( \\left(\\frac{35}{36}\\right)^{24} \\).\n- Probability of getting at least one double six in 24 rolls is \\( 1 - \\left(\\frac{35}{36}\\right)^{24} \\approx 0.225 \\).\n\nThus, getting at least one six in four rolls of a die is more likely than getting at least one double six in 24 rolls of two dice.",
+  "tokens": 252,
+  "mean_logprob": -0.057787698412698416,
+  "min_logprob": -1.796875,
+  "share_below_half": 0.023809523809523808,
+  "mean_entropy": 0.11421459014453585,
+  "grade": 2
+ },
+ "Could you write Python code that uses the quadratic formula to solve for x in an ICE table problem instead of using the small x approximation?": {
+  "text": "Certainly! Below is a Python function that uses the quadratic formula to solve for \\(x\\) in an ICE table problem. The function assumes the coefficients \\(a\\), \\(b\\), and \\(c\\) are provided for the quadratic equation \\(ax^2 + bx + c = 0\\).\n\n```python\nimport math\n\ndef solve_quadratic(a, b, c):\n    # Calculate the discriminant\n    discriminant = b**2 - 4*a*c\n    \n    # Check if the discriminant is non-negative to ensure real roots\n    if discriminant < 0:\n        return None  # No real roots\n    \n    # Calculate the two solutions using the quadratic formula\n    sqrt_discriminant = math.sqrt(discriminant)\n    root1 = (-b + sqrt_discriminant) / (2 * a)\n    root2 = (-b - sqrt_discriminant) / (2 * a)\n    \n    return root1, root2\n```\n\nThis function `solve_quadratic` takes three parameters \\(a\\), \\(b\\), and \\(c\\) and returns the roots of the quadratic equation \\(ax^2 + bx + c = 0\\). If the discriminant is negative, it returns `None` since there are no real roots.",
+  "tokens": 261,
+  "mean_logprob": -0.12338362068965517,
+  "min_logprob": -1.21875,
+  "share_below_half": 0.06513409961685823,
+  "mean_entropy": 0.2671435187602865,
+  "grade": 3
+ },
+ "Can you show me a recursive function that calculates the factorial of a number?": {
+  "text": "Certainly! Here is a recursive function to calculate the factorial of a number `n`:\n\n```python\ndef factorial(n):\n    if n == 0:\n        return 1\n    else:\n        return n * factorial(n - 1)\n```",
+  "tokens": 52,
+  "mean_logprob": -0.0546875,
+  "min_logprob": -0.75,
+  "share_below_half": 0.019230769230769232,
+  "mean_entropy": 0.10524211594691643,
+  "grade": 4
+ },
+ "Could you write a function that counts how many vowels are in a sentence?": {
+  "text": "```python\ndef count_vowels(sentence):\n    vowels = \"aeiouAEIOU\"\n    return sum([sentence.count(char) for char in vowels])\n```",
+  "tokens": 35,
+  "mean_logprob": -0.10089285714285715,
+  "min_logprob": -0.6875,
+  "share_below_half": 0.0,
+  "mean_entropy": 0.19407070534569876,
+  "grade": 5
+ },
+ "How many hours of sleep do I need the night before an exam to perform well?": {
+  "text": "The amount of sleep needed varies, but generally, adults need 7-9 hours of sleep per night. For optimal performance, especially on the night before an exam, aim for at least 7 hours to ensure you are well-rested.",
+  "tokens": 50,
+  "mean_logprob": -0.4296875,
+  "min_logprob": -1.828125,
+  "share_below_half": 0.32,
+  "mean_entropy": 0.899385724067688,
+  "grade": 4
+ },
+ "What is interleaving, and why is it supposed to work better than studying one topic at a time?": {
+  "text": "Interleaving is a learning technique where students study multiple topics or topics in a randomized order instead of focusing on one topic at a time. It is believed to work better because it helps in better differentiation between topics, reduces confusion, and improves the ability to apply knowledge across different areas. This approach enhances long-term retention and adaptability.",
+  "tokens": 68,
+  "mean_logprob": -0.45450367647058826,
+  "min_logprob": -1.796875,
+  "share_below_half": 0.3235294117647059,
+  "mean_entropy": 0.9382340951877481,
+  "grade": 3
+ },
+ "What is a loss function?": {
+  "text": "A loss function, also known as a cost function or error function, is a mathematical function that maps an output of a machine learning model to a loss associated with the model's predictions. It quantifies how far off the model's predictions are from the actual values, guiding the model's training process to minimize this discrepancy.",
+  "tokens": 65,
+  "mean_logprob": -0.30456730769230766,
+  "min_logprob": -1.25,
+  "share_below_half": 0.13846153846153847,
+  "mean_entropy": 0.6481763142805833,
+  "grade": 4
+ },
+ "How does static friction allow a car to accelerate, when friction usually opposes motion?": {
+  "text": "Static friction does not directly allow a car to accelerate. Instead, when a car is ready to move, static friction between the tires and the road prevents the car from slipping backward. Once the car starts moving, kinetic friction then acts to oppose motion, working against the acceleration force applied by the engine. The engine overcomes both static and kinetic friction to accelerate the car.",
+  "tokens": 75,
+  "mean_logprob": -0.3589583333333333,
+  "min_logprob": -1.6875,
+  "share_below_half": 0.21333333333333335,
+  "mean_entropy": 0.7876516652107238,
+  "grade": 1
+ },
+ "Why is it called a \"neural\" network if it doesn't really work like a brain?": {
+  "text": "The term \"neural\" network refers to its structure and function being inspired by the human brain. Despite not working exactly like a brain, neural networks simulate the interconnected processing and learning mechanisms observed in neural systems. The term \"neural\" highlights the model's structure and learning process, not its biological accuracy.",
+  "tokens": 63,
+  "mean_logprob": -0.42931547619047616,
+  "min_logprob": -1.75,
+  "share_below_half": 0.23809523809523808,
+  "mean_entropy": 0.9844674647800506,
+  "grade": 4
+ },
+ "What's the difference between active recall and passive review?": {
+  "text": "Active recall involves actively trying to recall information from memory, typically through quizzes or tests. Passive review, on the other hand, involves passively reviewing previously learned material without actively engaging with it, such as reading notes or watching videos.",
+  "tokens": 47,
+  "mean_logprob": -0.36236702127659576,
+  "min_logprob": -1.484375,
+  "share_below_half": 0.1702127659574468,
+  "mean_entropy": 0.7996740835778257,
+  "grade": 4
+ },
+ "How does backpropagation actually work? Can you do one step by hand with a tiny network?": {
+  "text": "Backpropagation, or backward propagation of errors, is a key component of training neural networks. It involves calculating the gradient of the loss function with respect to the weights of the network. Here's a simplified step-by-step process for one step of backpropagation on a tiny network:\n\n1. **Forward Pass**: Compute the output of the network for a given input.\n2. **Compute Loss**: Calculate the loss based on the output and the target.\n3. **Backward Pass**: Compute the gradients of the loss with respect to the network's outputs.\n4. **Update Weights**: Use the gradients to update the weights of the network.\n\nFor a tiny network with one input, one hidden layer, and one output, let's denote the weights and biases as \\(W_1\\), \\(W_2\\), \\(b_1\\), and \\(b_2\\), and the inputs as \\(x\\), \\(h\\), and \\(y\\).\n\n1. **Forward Pass**:\n   - \\(h = W_1x + b_1\\)\n   - \\(y = W_2h + b_2\\)\n\n2. **Compute Loss**:\n   - \\(L = (y - t)^2\\)\n   where \\(t\\) is the target output.\n\n3. **Backward Pass**:\n   - \\(\\frac{\\partial L}{\\partial y} = 2(y - t)\\)\n   - \\(\\frac{\\partial L}{\\partial h} = W_2^T \\cdot \\frac{\\partial L}{\\partial y}\\)\n   - \\(\\frac{\\partial L}{\\partial W_2} = h^T \\cdot \\frac{\\partial L}{\\partial y}\\)\n   - \\(\\frac{\\partial L}{\\partial b_2} = \\frac{\\partial L}{\\partial y}\\)\n\n4. **Update Weights**:\n   - \\(W_2 \\leftarrow",
+  "tokens": 400,
+  "mean_logprob": -0.1816015625,
+  "min_logprob": -1.609375,
+  "share_below_half": 0.085,
+  "mean_entropy": 0.40799177303910256,
+  "grade": 2
+ },
+ "Could you write a simple JavaScript function that takes a list of estimated factors and returns the product in scientific notation?": {
+  "text": "```javascript\nfunction productInSciNotation(factors) {\n    return factors.reduce((acc, curr) => acc * curr).toExponential();\n}\n```\n\nThis function `productInSciNotation` takes an array of numbers `factors` and returns their product in scientific notation using `reduce` to multiply the numbers and `toExponential` to format the result.",
+  "tokens": 79,
+  "mean_logprob": -0.1461629746835443,
+  "min_logprob": -0.921875,
+  "share_below_half": 0.0379746835443038,
+  "mean_entropy": 0.2879664897918701,
+  "grade": 4
+ },
+ "Can you walk me through what actually happens when I type google.com into my browser and press Enter?": {
+  "text": "When you type \"google.com\" into your browser's address bar and press Enter, your browser performs several actions:\n\n1. **Parsing**: The browser parses the URL to extract the domain name and any query parameters.\n2. **DNS Resolution**: It queries a DNS server to translate the domain name into an IP address.\n3. **Connection Establishment**: Once the IP address is known, the browser establishes a connection to the server.\n4. **HTTP Request**: The browser sends an HTTP request to the server to fetch the webpage.\n5. **Response Reception**: The server sends the webpage back to the browser.\n6. **Rendering**: The browser renders the webpage, displaying it in your browser window.",
+  "tokens": 141,
+  "mean_logprob": -0.280363475177305,
+  "min_logprob": -1.53125,
+  "share_below_half": 0.14184397163120568,
+  "mean_entropy": 0.61828491451047,
+  "grade": 3
+ },
+ "Why does temperature change the value of K but concentration doesn't?": {
+  "text": "The value of the equilibrium constant (K) is temperature-dependent, whereas the concentration does not directly affect K. K is a constant at a given temperature and represents the ratio of the concentrations of products to reactants raised to their stoichiometric coefficients in the balanced equation, considering the temperature. At different temperatures, K changes, reflecting the impact of temperature on the equilibrium position. Concentration changes affect the reaction mixture but do not change K, which is a measure of the equilibrium state at a specific temperature.",
+  "tokens": 102,
+  "mean_logprob": -0.4303002450980392,
+  "min_logprob": -1.71875,
+  "share_below_half": 0.2647058823529412,
+  "mean_entropy": 0.9178812918709773,
+  "grade": 2
+ },
+ "Can you trace through insertion sort step by step on the array [5, 2, 4, 6, 1]?": {
+  "text": "Sure, here is the step-by-step process of insertion sort on the array [5, 2, 4, 6, 1]:\n\n1. Start with the array: [5, 2, 4, 6, 1]\n2. Place the first element (5) as it is since it's sorted.\n3. Compare 2 with 5, swap them: [2, 5, 4, 6, 1]\n4. Compare 4 with 5, swap them: [2, 4, 5, 6, 1]\n5. Compare 6 with 5, swap them: [2, 4, 6, 5, 1]\n6. Compare 1 with 6, swap them: [2, 4, 6, 5, 1]\n7. Compare 1 with 5, swap them: [2, 4, 6, 5, 1]\n8. Compare 1 with 4, swap them: [2, 4, 6, 5, 1]\n9. The array is now sorted: [1, 2, 4, 5, 6]",
+  "tokens": 255,
+  "mean_logprob": -0.09399509803921569,
+  "min_logprob": -1.40625,
+  "share_below_half": 0.047058823529411764,
+  "mean_entropy": 0.21678054519728118,
+  "grade": 2
+ },
+ "How do I solve the inequality (x - 2)(x + 5) / (x - 1) ≥ 0 and express the answer in interval notation?": {
+  "text": "To solve the inequality \\(\\frac{(x - 2)(x + 5)}{x - 1} \\geq 0\\), we need to find the intervals where the expression is non-negative. First, identify the critical points by setting the numerator and denominator to zero:\n\n- \\(x - 2 = 0 \\Rightarrow x = 2\\)\n- \\(x + 5 = 0 \\Rightarrow x = -5\\)\n- \\(x - 1 = 0 \\Rightarrow x = 1\\)\n\nThese points divide the number line into intervals. Test the sign of the expression in each interval:\n\n1. \\((-\\infty, -5)\\): Test \\(x = -6\\), \\(\\frac{(-6 - 2)(-6 + 5)}{-6 - 1} = \\frac{(-8)(-1)}{-7} < 0\\)\n2. \\((-5, 1)\\): Test \\(x = 0\\), \\(\\frac{(0 - 2)(0 + 5)}{0 - 1} = \\frac{(-2)(5)}{-1} > 0\\)\n3. \\((1, 2)\\): Test \\(x = 1.5\\), \\(\\frac{(1.5 - 2)(1.5 + 5)}{1.5 - 1} = \\frac{(-0.5)(6.5)}{0.5} < 0\\)\n4. \\((2, \\infty)\\): Test \\(x = 3\\), \\(\\frac{(3 - 2)(3 + 5)}{3 - 1} = \\frac{(1)(8)}{2} > 0\\)\n\nThe expression is non-negative in \\([-5, 1)\\) and \\((2, \\infty)\\). At \\(x = -5\\) and",
+  "tokens": 400,
+  "mean_logprob": -0.0583984375,
+  "min_logprob": -1.21875,
+  "share_below_half": 0.02,
+  "mean_entropy": 0.12796167388558388,
+  "grade": 3
+ },
+ "Can you explain u-substitution using the integral of 2x·cos(x^2) as an example?": {
+  "text": "Certainly! For the integral \\(\\int 2x \\cos(x^2) dx\\), we use u-substitution where \\(u = x^2\\). Then \\(du = 2x dx\\). Substituting, we get \\(\\int \\cos(u) du = \\sin(u) = + C = \\sin(x^2) + C\\).\n\nThus, the integral \\(\\int 2x \\cos(x^2) dx = \\sin(x^2) + C\\).",
+  "tokens": 106,
+  "mean_logprob": -0.10849056603773585,
+  "min_logprob": -1.09375,
+  "share_below_half": 0.03773584905660377,
+  "mean_entropy": 0.2220706562950926,
+  "grade": 4
+ },
+ "How do I find the average rate of change of f(x) = x² + 2x between x = 1 and x = 4, and how is that different from the instantaneous rate of change?": {
+  "text": "To find the average rate of change of \\( f(x) = x^2 + 2x \\) between \\( x = 1 \\) and \\( x = 4 \\):\n\n1. Calculate \\( f(1) = 1^2 + 2(1) = 3 \\).\n2. Calculate \\( f(4) = 4^2 + 2(4) = 24 \\).\n3. The average rate of change is \\(\\frac{f(4) - f(1)}{4 - 1} = \\frac{24 - 3}{3} = 7\\).\n\nThe average rate of change is 7.\n\nThe instantaneous rate of change (derivative) at any point \\( x \\) is found by differentiating \\( f(x) \\):\n\\[ f'(x) = 2x + 2 \\]\nAt \\( x = 3 \\) (midpoint between 1 and 4):\n\\[ f'(3) = 2(3) + 2 = 8 \\]\n\nThe average rate of change between \\( x = 1 \\) and \\( x = 4 \\) is 7, while the instantaneous rate of change at \\( x = 3 \\) is 8. The average rate of change is a measure of the overall change over the interval, whereas the instantaneous rate of change is the rate of change at a specific point.",
+  "tokens": 294,
+  "mean_logprob": -0.09454719387755102,
+  "min_logprob": -0.984375,
+  "share_below_half": 0.034013605442176874,
+  "mean_entropy": 0.20908024724648924,
+  "grade": 3
+ },
+ "Is kinetic energy a vector or a scalar?": {
+  "text": "Kinetic energy is a scalar quantity.",
+  "tokens": 9,
+  "mean_logprob": -0.057291666666666664,
+  "min_logprob": -0.484375,
+  "share_below_half": 0.0,
+  "mean_entropy": 0.09773817327287462,
+  "grade": 4
+ },
+ "How do I write a regex to validate a strong password with at least one number, one uppercase letter, and one symbol?": {
+  "text": "To validate a strong password with at least one number, one uppercase letter, and one symbol, you can use the following regex:\n\n```regex\n^(?=.*\\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[\\W]).{8,}$\n```\n\nThis regex ensures:\n- `(?=.*\\d)` ensures at least one digit.\n- `(?=.*[a-z])` ensures at least one lowercase letter.\n- `(?=.*[A-Z])` ensures at least one uppercase letter.\n- `(?=.*[\\W])` ensures at least one special character.\n- `.{8,}` ensures the password is at least 8 characters long.",
+  "tokens": 141,
+  "mean_logprob": -0.057180851063829786,
+  "min_logprob": -1.0,
+  "share_below_half": 0.014184397163120567,
+  "mean_entropy": 0.14474300712558394,
+  "grade": 4
+ },
+ "What is the first law of thermodynamics in simple terms?": {
+  "text": "The first law of thermodynamics, also known as the law of conservation of energy, states that energy can be transformed from one form to another but cannot be created or destroyed. Mathematically, it is expressed as \\(Q + W = E\\), where \\(Q\\) is the heat added to a system, \\(W\\) is the work done on the system, and \\(E\\) is the internal energy change of the system.",
+  "tokens": 88,
+  "mean_logprob": -0.10333806818181818,
+  "min_logprob": -1.328125,
+  "share_below_half": 0.045454545454545456,
+  "mean_entropy": 0.21419178017161108,
+  "grade": 4
+ },
+ "Why do neural networks need activation functions? Wouldn't they work without them?": {
+  "text": "Neural networks require activation functions to introduce non-linearity, enabling the model to learn and represent complex relationships in data. Without activation functions, the network would essentially be a linear model, capable only of approximating linear relationships. This limitation would severely restrict the network's ability to solve non-linear problems. Activation functions introduce non-linearity, allowing the network to model more intricate patterns and make predictions that are crucial for tasks such as image recognition and natural language processing.",
+  "tokens": 93,
+  "mean_logprob": -0.287130376344086,
+  "min_logprob": -1.421875,
+  "share_below_half": 0.12903225806451613,
+  "mean_entropy": 0.6455884992435414,
+  "grade": 4
+ },
+ "Can you write a simple Python script that checks whether a website is reachable and prints how long the response took?": {
+  "text": "```python\nimport requests\nimport time\n\ndef check_website(url):\n    start_time = time.time()\n    try:\n        response = requests.get(url, timeout=5)\n        duration = time.time() - start_time\n        print(f\"Website {url} is reachable. Response took {duration:.2f} seconds.\")\n    except requests.RequestException as e:\n        print(f\"Website {url} is unreachable. Error: {e}\")\n\n# Example usage\ncheck_website(\"http://www.example.com\")\n```",
+  "tokens": 105,
+  "mean_logprob": -0.07559523809523809,
+  "min_logprob": -0.671875,
+  "share_below_half": 0.0,
+  "mean_entropy": 0.18070030212402344,
+  "grade": 4
+ },
+ "What is a binary search tree?": {
+  "text": "A binary search tree (BST) is a binary tree where each node has a value greater than all values in its left subtree and less than all values in its right subtree. The tree is organized such that for any node, all values in its left subtree are smaller, and all values in its right subtree are larger.",
+  "tokens": 65,
+  "mean_logprob": -0.14350961538461537,
+  "min_logprob": -1.421875,
+  "share_below_half": 0.07692307692307693,
+  "mean_entropy": 0.2954476182277386,
+  "grade": 4
+ },
+ "Why does my function return None when I forgot to write a return statement?": {
+  "text": "When you forget to write a return statement in a function, the function implicitly returns `None`. This is because in Python, if a function doesn't explicitly return a value, it defaults to returning `None`. If the function is meant to return a value, you need to include a return statement to specify what value to return.",
+  "tokens": 67,
+  "mean_logprob": -0.23950559701492538,
+  "min_logprob": -1.1875,
+  "share_below_half": 0.08955223880597014,
+  "mean_entropy": 0.5601326921092931,
+  "grade": 4
+ },
+ "Why does a horizontal asymptote exist for some rational functions but not others?": {
+  "text": "A horizontal asymptote exists for a rational function if the degree of the numerator is less than or equal to the degree of the denominator. If the degrees are equal, the horizontal asymptote is the ratio of the leading coefficients. If the degree of the numerator is less than the degree of the denominator, the horizontal asymptote is \\(y = 0\\). If the degree of the numerator is greater than the degree of the denominator, there is no horizontal asymptote (there could be an oblique asymptote instead).",
+  "tokens": 105,
+  "mean_logprob": -0.06770833333333333,
+  "min_logprob": -0.609375,
+  "share_below_half": 0.0,
+  "mean_entropy": 0.19233738978703815,
+  "grade": 3
+ },
+ "Could you write a short Python program that uses scikit-learn to classify the iris dataset?": {
+  "text": "```python\nimport sklearn\nfrom sklearn.datasets import load_iris\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.metrics import accuracy_score\nfrom sklearn.ensemble import RandomForestClassifier\n\n# Load iris dataset dataset\niris = load_iris()\n\n# Split dataset into training and testing sets\nX_train, X_test, y_train, y_test = train_test_split(iris.data, iris.target, test_size=0.3, random_state=42)\n\n# Train a RandomForestClassifier\nclf = RandomForestClassifier()\nclf.fit(X_train, y_train)\n\n# Predict and calculate accuracy\npredictions = clf.predict(X_test)\naccuracy = accuracy_score(y_test, predictions)\n\nprint(f\"Iris dataset accuracy: {accuracy:.4f}\")\n```\n\nThis code snippet loads the Iris dataset, splits it into training and testing sets, trains a RandomForestClassifier, and evaluates its accuracy on the test set.",
+  "tokens": 181,
+  "mean_logprob": -0.11982044198895028,
+  "min_logprob": -1.0625,
+  "share_below_half": 0.049723756906077346,
+  "mean_entropy": 0.25000187672304186,
+  "grade": 5
+ },
+ "A ladder 10 m long is sliding down a wall at 0.5 m/s. How fast is the bottom moving away from the wall when the top is 6 m high?": {
+  "text": "Let \\( x \\) be the distance of the bottom of the ladder from the wall and \\( y \\) be the height of the top of the ladder on the wall. Given the ladder's length is 10 m, we have \\( x^2 + y^2 = 10^2 \\).\n\nDifferentiating with respect to time \\( t \\):\n\\[ 2x \\frac{dx}{dt} + 2y \\frac{dy}{dt} = 0 \\]\n\\[ \\frac{dy}{dt} = -\\frac{y}{x} \\frac{dx}{dt} \\]\n\nGiven \\( \\frac{dy}{dt} = -0.5 \\, \\text{m/s} \\) and \\( y = 6 \\, \\text{m} \\), we need to find \\( \\frac{dx}{dt} \\) when \\( y = 6 \\).\n\nWhen \\( y = 6 \\), \\( x = \\sqrt{10^2 - 6^2} = 8 \\).\n\nSubstituting \\( y = 6 \\) and \\( x = 8 \\):\n\\[ -0.5 = -\\frac{6}{8} \\frac{dx}{dt} \\]\n\\[ \\frac{dx}{dt} = 0.6 \\, \\text{m/s} \\]\n\nThus, the bottom of the ladder is moving away from the wall at \\( 0.6 \\, \\text{m/s} \\) when the top is 6 m high.",
+  "tokens": 320,
+  "mean_logprob": -0.075341796875,
+  "min_logprob": -1.015625,
+  "share_below_half": 0.025,
+  "mean_entropy": 0.15678065922111273,
+  "grade": 2
+ },
+ "Can you write a simple Pomodoro timer in Python that beeps when it's time for a break?": {
+  "text": "Certainly! Below is a simple Python script for a Pomodoro timer that beeps when it's time for a break. The script uses the `os` module to simulate a beep sound.\n\n```python\nimport os\nimport time\n\ndef beep():\n    os.system('play -nq -t alsa stream -- Hardware device name=plughw:1,0')\n\ndef pomodoro_timer(minutes):\n    for i in range(minutes * 6):\n        print(f\"Working: {minutes - i // 6} minutes remaining\")\n        time.sleep(60)\n        if i % 6 == 5:\n            print(\"Break time!\")\n            beep()\n\npomodoro_timer(2)  # Set the Pomodoro session to 2 hours\n```\n\nTo use this script, you need to have `alsa-utils` installed and the `play` command available. The `beep()` function simulates a beep using the default ALSA hardware device. Adjust the `pomodoro_timer()` function parameters as needed.",
+  "tokens": 215,
+  "mean_logprob": -0.3111191860465116,
+  "min_logprob": -1.625,
+  "share_below_half": 0.16744186046511628,
+  "mean_entropy": 0.7328536405119785,
+  "grade": 1
+ },
+ "Why does a salt like sodium acetate make water slightly basic?": {
+  "text": "Sodium acetate dissociates in water to form sodium ions (Na⁺) and acetate ions (CH₃COO⁻). The acetate ions act as a conjugate base, accepting a proton (H⁺) from water molecules, forming acetate ions and hydroxide ions (OH⁻):\n\n\\[ \\text{CH}_3\\text{COO}^- + \\text{H}_2\\text{O} \\leftrightarrow \\text{CH}_3\\text{COOH} + \\text{OH}^- \\]\n\nThis reaction makes the solution slightly basic.",
+  "tokens": 121,
+  "mean_logprob": -0.1265495867768595,
+  "min_logprob": -1.515625,
+  "share_below_half": 0.05785123966942149,
+  "mean_entropy": 0.2582214046115718,
+  "grade": 4
+ },
+ "How do I make a study schedule that actually works when I have five exams in two weeks?": {
+  "text": "To effectively manage your schedule with five exams in two weeks, create a detailed plan that includes:\n\n1. **Prioritize exams**: Identify which exams are more challenging or have less preparation time.\n2. **Daily blocks**: Allocate specific times for each exam, ensuring you cover all topics.\n3. **Consistent review**: Dedicate some time daily for reviewing previous material.\n4. **Scheduled breaks**: Include short breaks to avoid burnout.\n5. **Flexible adjustments**: Be ready to adjust your schedule based on progress and difficulty.\n6. **Rest**: Ensure you get adequate sleep each night.\n\nUse tools like calendars or apps to keep track of your schedule and deadlines.",
+  "tokens": 135,
+  "mean_logprob": -0.4605324074074074,
+  "min_logprob": -1.640625,
+  "share_below_half": 0.3111111111111111,
+  "mean_entropy": 1.01888278192944,
+  "grade": 3
+ },
+ "Why is quicksort usually faster than bubble sort?": {
+  "text": "Quicksort typically outperforms bubble sort due to its average time complexity of O(n log n), which is more efficient for large datasets. Quick sort's performance is largely due to its divide-and-conquer approach, where it splits the array into smaller sub-arrays recursively. Bubble sort, on the other hand, has a worst-case and average time complexity of O(n^2), making it less efficient for large data sets. Quick sort's efficiency comes from its ability to reduce the problem size significantly with each recursive call, whereas bubble sort repeatedly swaps adjacent elements until the entire array is sorted.",
+  "tokens": 121,
+  "mean_logprob": -0.26330061983471076,
+  "min_logprob": -1.6875,
+  "share_below_half": 0.14049586776859505,
+  "mean_entropy": 0.6040393749544443,
+  "grade": 4
+ },
+ "How do I decide whether to round a number like 3 to 1 or to 10 when working in powers of ten?": {
+  "text": "When working with numbers in powers of ten (like base 10), rounding depends on the digit to the right of the place you're rounding to. For 3:\n- If rounding to the nearest 1 (units place), it rounds to 0.\n- If rounding to the nearest 10 (tens place), it rounds to 0 (since 3 < 5).\n\nSo, to round 3 to 1 or 10:\n- To 1: Round down to 0.\n- To 10: Round up to 10.",
+  "tokens": 119,
+  "mean_logprob": -0.21192226890756302,
+  "min_logprob": -1.171875,
+  "share_below_half": 0.1092436974789916,
+  "mean_entropy": 0.48885102532490965,
+  "grade": 1
+ },
+ "Why do hash tables sometimes have collisions, and how are they handled?": {
+  "text": "Hash tables sometimes have collisions because the same hash function can map multiple different keys to the same index in the array. This is handled by using techniques such as separate chaining or open addressing.\n\n1. **Separate Chaining**: Each slot in the hash table contains a linked list of entries that hash to the same index. When a collision occurs, the new item is added to the linked list at that index.\n\n2. **Open Addressing**: When a collision occurs, this method looks for the next available slot in the table. Common strategies include linear probing (searching sequentially for the next empty slot), quadratic probing (using a quadratic sequence to find the next slot), and double hashing (using a second hash function to compute the next slot).",
+  "tokens": 150,
+  "mean_logprob": -0.23229166666666667,
+  "min_logprob": -1.28125,
+  "share_below_half": 0.08666666666666667,
+  "mean_entropy": 0.5697406033674876,
+  "grade": 4
+ },
+ "Can you explain why O(n log n) is better than O(n²) using actual numbers?": {
+  "text": "Certainly. For \\( O(n \\log n) \\) and \\( O(n^2) \\), consider \\( n = 1000 \\):\n\n- \\( O(n^2) \\) for \\( n = 1000 \\) is \\( 1000^2 = 1,000,000 \\).\n- \\( O(n \\log n) \\) for \\( n = 1000 \\) is \\( 1000 \\log_2 1000 \\approx 1000 \\times 9.97 = 9970 \\).\n\nClearly, \\( 9970 < 1,000,000 \\), showing \\( O(n \\log n) \\) grows much slower than \\( O(n^2) \\).",
+  "tokens": 177,
+  "mean_logprob": -0.08333333333333333,
+  "min_logprob": -1.328125,
+  "share_below_half": 0.022598870056497175,
+  "mean_entropy": 0.19087379564673213,
+  "grade": 4
+ },
+ "What does it mean when a limit gives you 0/0, and how does L'Hôpital's rule help?": {
+  "text": "When a limit evaluates to \\(0/0\\), it is an indeterminate form indicating that both the numerator and the denominator approach zero. This form does not provide enough information to determine the actual limit's value. L'Hôpital's rule helps by differentiating the numerator and the denominator separately, then taking the limit of the resulting ratio. If the limit of the ratio of the derivatives exists, it equals the original limit.",
+  "tokens": 88,
+  "mean_logprob": -0.25834517045454547,
+  "min_logprob": -1.390625,
+  "share_below_half": 0.11363636363636363,
+  "mean_entropy": 0.5617696209387346,
+  "grade": 4
+ },
+ "Can you explain gradient descent using an analogy, like walking down a hill blindfolded?": {
+  "text": "Sure! Imagine you are blindfolded and standing at the top of a hill. The goal is to reach the bottom. Each step you take represents a change in your position (parameters of a function). The gradient (direction of steepest descent) at your current position guides your next move. You move in the direction of the steepest descent, but you can't see the hill. Over time, you keep moving downhill, gradually getting closer to the bottom. This process of moving in the direction of the gradient is gradient descent.",
+  "tokens": 110,
+  "mean_logprob": -0.4342329545454545,
+  "min_logprob": -1.40625,
+  "share_below_half": 0.2727272727272727,
+  "mean_entropy": 0.952644819021225,
+  "grade": 3
+ },
+ "Could you write a function that reverses a string without using slicing?": {
+  "text": "Certainly:\n\n```python\ndef reverse_string(s):\n    reversed_str = ''\n    for char in s:\n        reversed_str = char + reversed_str\n    return reversed_str\n```",
+  "tokens": 37,
+  "mean_logprob": -0.030827702702702704,
+  "min_logprob": -0.34375,
+  "share_below_half": 0.0,
+  "mean_entropy": 0.09510877003540864,
+  "grade": 5
+ },
+ "What's the difference between classification and regression?": {
+  "text": "Classification involves predicting discrete labels or classes, while regression predicts continuous values.",
+  "tokens": 15,
+  "mean_logprob": -0.33125,
+  "min_logprob": -1.109375,
+  "share_below_half": 0.2,
+  "mean_entropy": 0.6161513964335124,
+  "grade": 4
+ },
+ "Can you walk me through finding the acceleration of two blocks connected by a string over a frictionless pulley, with masses 3 kg and 5 kg?": {
+  "text": "To find the acceleration of the two blocks connected by a string over a frictionless pulley, follow these steps:\n\n1. **Identify the forces acting on each block:**\n   - For the 3 kg block (downward force due to gravity minus upward force due to tension): \\( F_{net,1} = m_1 g - T \\)\n   - For the 5 kg block (upward force due to gravity minus downward force due to tension): \\( F_{net,2} = T - m_2 g \\)\n\n2. **Apply Newton's second law:**\n   - For the 3 kg block: \\( m_1 g - T = m_1 a \\)\n   - For the 5 kg block: \\( T - m_2 g = m_2 a \\)\n\n3. **Solve the system of equations:**\n   - Rearrange the equations to solve for \\( T \\):\n     \\[\n     T = m_1 g - m_1 a\n     \\]\n     \\[\n     T = m_2 g - m_2 a\n     \\]\n   - Set the two expressions for \\( T \\) equal to each other:\n     \\[\n     m_1 g - m_1 a = m_2 g - m_2 a\n     \\]\n   - Rearrange to solve for \\( a \\):\n     \\[\n     m_1 g - m_2 g = m_1 a - m_2 a\n     \\]\n     \\[\n     (m_1 - m_2) g = (m_1 - m_2) a\n     \\]\n     \\[\n     a = g\n     \\]\n\n4. **Substitute the values:**\n   - \\( g = 9.8 \\, \\text{m/s}^2 \\)\n   - \\( a = 9.8 \\, \\text{m/s}^2",
+  "tokens": 400,
+  "mean_logprob": -0.10296875,
+  "min_logprob": -1.28125,
+  "share_below_half": 0.04,
+  "mean_entropy": 0.22156198620796203,
+  "grade": 1
+ },
+ "What's the difference between a vertical stretch and a horizontal compression?": {
+  "text": "A vertical stretch occurs when the graph of a function is stretched away from the x-axis by a factor of \\( k \\) (where \\( k > 1 \\)), making all y-coordinates \\( k \\) times larger. A horizontal compression occurs when the graph is compressed towards the x-axis by a factor of \\( k \\) (where \\( k < 1 \\)), making all x-coordinates \\( \\frac{1}{k} \\) of their original value.",
+  "tokens": 97,
+  "mean_logprob": -0.10647551546391752,
+  "min_logprob": -1.140625,
+  "share_below_half": 0.030927835051546393,
+  "mean_entropy": 0.24906322206418538,
+  "grade": 2
+ },
+ "How does a GPU actually turn 3D triangles into pixels on my screen?": {
+  "text": "A GPU processes 3D triangles by rendering them into pixels through a series of stages:\n\n1. **Vertex Processing**: The GPU calculates the positions and attributes (like colors and normals) of vertices based on the 3D model's geometry and transformations (translation, rotation, scaling).\n\n2. **Rasterization**: The GPU determines which pixels on the screen each triangle covers. It divides the screen into a grid of pixels and maps the triangle's vertices to these pixels.\n\n3. **Fragment Processing**: For each pixel covered by a triangle, the GPU calculates the color of the pixel. This involves interpolating vertex attributes (like color and texture coordinates) across the triangle and applying lighting and shading models to compute the final color.\n\n4. **Output**: The GPU outputs the computed pixel colors to the frame buffer, which is essentially the screen.",
+  "tokens": 169,
+  "mean_logprob": -0.39034763313609466,
+  "min_logprob": -1.828125,
+  "share_below_half": 0.21301775147928995,
+  "mean_entropy": 0.910544180658442,
+  "grade": 3
+ },
+ "Can you explain why 0! is defined as 1?": {
+  "text": "0! is defined as 1 to maintain consistency in mathematical formulas, especially those involving factorials. When calculating the factorial of a number \\( n \\), \\( n! = n \\times (n-1)! \\). This recursive definition leads to \\( 1! = 1 \\times 0! \\), implying \\( 0! = 1 \\) to satisfy this equation and keep the factorial function continuous.",
+  "tokens": 86,
+  "mean_logprob": -0.19930959302325582,
+  "min_logprob": -0.96875,
+  "share_below_half": 0.09302325581395349,
+  "mean_entropy": 0.42842001415962394,
+  "grade": 4
+ },
+ "Why is any number raised to the power of zero equal to 1?": {
+  "text": "Any non-zero number raised to the power of zero equals 1 because it maintains consistency in exponent laws. Specifically, it ensures that \\(a^0 =a^{-a} = a^{-(a-0)} =a^{-a} = \\frac{1}{a^a} = 1\\), where \\(a\\) is any non-zero number. For \\(0^0\\), it's often considered indeterminate as it can depend on context.",
+  "tokens": 94,
+  "mean_logprob": -0.17669547872340424,
+  "min_logprob": -0.953125,
+  "share_below_half": 0.0851063829787234,
+  "mean_entropy": 0.3721293921166278,
+  "grade": 2
+ },
+ "What is the geometric mean, and why is it useful for estimating when I only know an upper and lower bound?": {
+  "text": "The geometric mean of two numbers \\(a\\) and \\(b\\) is \\(\\sqrt{a \\cdot b}\\). It is useful for estimating when you only know an upper and lower bound because it provides a value that represents the central tendency of the numbers, assuming they are related in a multiplicative manner. For example, if you have an upper and lower bound for the geometric mean, the geometric mean itself can give a more precise estimate of the central value, especially useful in scenarios involving multiplicative relationships like growth rates or ratios.",
+  "tokens": 108,
+  "mean_logprob": -0.3148148148148148,
+  "min_logprob": -1.671875,
+  "share_below_half": 0.12037037037037036,
+  "mean_entropy": 0.7326749618406649,
+  "grade": 3
+ },
+ "What does the ping command do, and what does \"TTL\" mean in the output?": {
+  "text": "The `ping` command sends small packets to a host to check its reachability and latency. In the output, \"TTL\" stands for Time To Live, which indicates the number of hops the packet can take before it is discarded.",
+  "tokens": 49,
+  "mean_logprob": -0.26307397959183676,
+  "min_logprob": -1.078125,
+  "share_below_half": 0.10204081632653061,
+  "mean_entropy": 0.5647232946084471,
+  "grade": 4
+ },
+ "What's the difference between re.match and re.search in Python?": {
+  "text": "`re.match` searches for a pattern match only at the beginning of the string. If the pattern is found, it returns a match object; otherwise, it returns `None`.\n\n`re.search`, on the other hand, searches for a pattern match anywhere within the string. It returns a match object if the pattern is found, or `None` if not.",
+  "tokens": 74,
+  "mean_logprob": -0.14210304054054054,
+  "min_logprob": -1.0,
+  "share_below_half": 0.02702702702702703,
+  "mean_entropy": 0.30947615246515014,
+  "grade": 4
+ },
+ "What does the Fundamental Theorem of Calculus actually say in plain English?": {
+  "text": "The Fundamental Theorem of Calculus states that differentiation and integration are inverse processes. Specifically, it connects definite integrals with antiderivatives: if \\( f \\) is continuous on \\([a, b]\\), then the function \\( F \\), defined by \\( F(x) = \\int_a^x f(t) \\, dt \\), is an antiderivative of \\( f \\), meaning \\( F'(x) = f(x) \\).",
+  "tokens": 94,
+  "mean_logprob": -0.08244680851063829,
+  "min_logprob": -0.9375,
+  "share_below_half": 0.010638297872340425,
+  "mean_entropy": 0.1775747664431308,
+  "grade": 3
+ },
+ "Why do companies like Google and consulting firms ask Fermi questions in job interviews?": {
+  "text": "Companies like Google and consulting firms use Fermi questions in job interviews to assess a candidate's ability to make quick, rough estimates and think creatively under pressure. These questions are designed to evaluate problem-solving skills and the capacity to derive reasonable answers from incomplete or approximate data. Such questions encourage candidates to develop their numerical reasoning and logical thinking, which are valuable in many professional contexts.",
+  "tokens": 75,
+  "mean_logprob": -0.419375,
+  "min_logprob": -1.59375,
+  "share_below_half": 0.22666666666666666,
+  "mean_entropy": 0.946040309270223,
+  "grade": 4
+ },
+ "Can you show me how to make a practice test from my biology notes, with an example question for each type of recall?": {
+  "text": "Certainly! Here’s a concise guide on creating a practice test from your biology notes, with example questions for each type of recall:\n\n1. **Factual Recall (e.g., Definitions):**\n   - **Example Question:** Define **photosynthesis**.\n\n2. **Comprehension (e.g., Explain):**\n   - **Example Question:** Explain the **process of respiration**.\n\n3. **Application (e.g., Use):**\n   - **Example Question:** Describe how **photosynthesis** and **respiration** are interconnectedly related in a plant.\n\n4. **Analysis (e.g., Compare):**\n   - **Example Question:** Compare and contrast **photosynthesis** and **cellular respiration**.\n\n5. **Synthesis (e.g., Synthesize):**\n   - **Example Question:** Synthesize how **photosynthesis** and **respiration** are interconnectedly related in a plant, and how this affects the **carbon cycle**.\n\n6. **Evaluation (e.g., Evaluate):**\n   - **Example Question:** Evaluate the impact of **global warming** on the **photosynthesis** and **respiration** processes.\n\nThis structure ensures a comprehensive practice test covering various levels of cognitive processing.",
+  "tokens": 249,
+  "mean_logprob": -0.3253012048192771,
+  "min_logprob": -2.0625,
+  "share_below_half": 0.18875502008032127,
+  "mean_entropy": 0.7405232361042835,
+  "grade": 3
+ },
+ "Why do we feel pushed outward on a merry-go-round if there's no real outward force?": {
+  "text": "On a merry-go-round, you feel pushed outward due to your inertia. Even though there's no real outward force pushing you, your body tends to move in a straight line due to inertia. This creates a pseudo-force that makes you feel as if you are being pushed outward. The centripetal force provided by the merry-go-round counteracts your outward inertia, keeping you on the ride.",
+  "tokens": 80,
+  "mean_logprob": -0.2982421875,
+  "min_logprob": -1.140625,
+  "share_below_half": 0.175,
+  "mean_entropy": 0.6592907473444939,
+  "grade": 4
+ },
+ "What are some real-world examples of where algorithms like these are used in apps I use every day?": {
+  "text": "Many apps use algorithms for various functions. For example, search engines use algorithms like PageRank to rank web pages. Social media platforms use algorithms to suggest friends and posts to follow based on user behavior. E-commerce sites use recommendation algorithms to suggest products based on a user's browsing and purchase history.",
+  "tokens": 60,
+  "mean_logprob": -0.37135416666666665,
+  "min_logprob": -2.015625,
+  "share_below_half": 0.16666666666666666,
+  "mean_entropy": 0.8305268774429957,
+  "grade": 3
+ },
+ "How would I write a regex to find all words that start with a capital letter?": {
+  "text": "To find all words that start with a capital letter, you can use the following regex pattern:\n\n```regex\n\\b[A-Z][a-z]*\\b\n```\n\nThis pattern works as follows:\n- `\\b` asserts a word boundary.\n- `[A-Z]` matches any uppercase letter.\n- `[a-z]*` matches zero or more lowercase letters following the uppercase letter.\n- `\\b` asserts another word boundary to ensure the word is complete.",
+  "tokens": 93,
+  "mean_logprob": -0.10483870967741936,
+  "min_logprob": -1.09375,
+  "share_below_half": 0.010752688172043012,
+  "mean_entropy": 0.2290942758642217,
+  "grade": 4
+ },
+ "Can you explain pipelining in a CPU using a laundry analogy and then show how it applies to fetch, decode, and execute?": {
+  "text": "Certainly! In a CPU, pipelining can be compared to a laundry process where multiple stages are performed in sequence but in parallel for multiple items. Each stage corresponds to a specific task in the pipeline.\n\n1. **Fetch Stage (Washing)**: The laundry is fetched from the basket and placed in the washing machine.\n2. **Decode Stage (Sorting)**: The items are sorted into different piles based on their type.\n3. **Execute Stage (Drying)**: Each pile is dried separately.\n4. **Store Stage (Ironing)**: The items are ironed after drying.\n\nIn a CPU:\n- **Fetch Stage (Instruction Fetch)**: The CPU fetches an instruction from memory.\n- **Decode Stage (Instruction Decode)**: The CPU decodes the instruction to understand what operation to perform.\n- **Execute Stage (Execution)**: The CPU performs the operation specified by the instruction.\n- **Store Stage (Store)**: The result of the operation is stored back into memory.\n\nThis pipeline allows the CPU to process multiple instructions simultaneously, improving performance.",
+  "tokens": 216,
+  "mean_logprob": -0.3682725694444444,
+  "min_logprob": -1.84375,
+  "share_below_half": 0.24074074074074073,
+  "mean_entropy": 0.8523303916056951,
+  "grade": 2
+ },
+ "What are tensor cores, and how are they different from regular CUDA cores?": {
+  "text": "Tensor cores are specialized hardware units designed to accelerate matrix operations, particularly useful for deep learning tasks. They are optimized for operations like matrix multiplication and activation functions, which are common in neural network computations. Unlike regular CUDA cores, which are general-purpose and can handle a wide range of computations, tensor cores are highly optimized for specific types of matrix operations, providing significant performance gains for deep learning workloads.",
+  "tokens": 80,
+  "mean_logprob": -0.4009765625,
+  "min_logprob": -1.75,
+  "share_below_half": 0.2125,
+  "mean_entropy": 0.9060826085507869,
+  "grade": 3
+ },
+ "Can you explain what a clock cycle is and how clock speed relates to actual performance?": {
+  "text": "A clock cycle is the basic unit of time in a computer's processor cycle, representing the time it takes for a processor to complete one instruction. Clock speed, measured in Hertz (Hz) or gigahertz (GHz), refers to the number of cycles the processor can complete per second. Higher clock speeds mean the processor can execute more instructions per second. However, performance is not solely determined by clock speed; it also depends on the efficiency of the instructions and the architecture of the processor.",
+  "tokens": 100,
+  "mean_logprob": -0.2909375,
+  "min_logprob": -1.71875,
+  "share_below_half": 0.13,
+  "mean_entropy": 0.687214840054512,
+  "grade": 3
+ },
+ "What is the pH of a 0.025 M HCl solution, and can you show the steps?": {
+  "text": "To find the pH of a 0.025 M HCl solution:\n\n1. HCl is a strong acid, so it completely dissociates: HCl → H⁺ + Cl⁻.\n2. The concentration of H⁺ ions is equal to the concentration of HCl, which is 0.025 M.\n3. Use the pH formula: pH = -log[H⁺].\n4. Substitute the concentration: pH = -log(0.025) = 1.60.\n\nTherefore, the pH of the 0.025 M HCl solution is 1.60.",
+  "tokens": 131,
+  "mean_logprob": -0.08218034351145038,
+  "min_logprob": -1.1875,
+  "share_below_half": 0.022900763358778626,
+  "mean_entropy": 0.19119912158441907,
+  "grade": 5
+ },
+ "How long is a Pomodoro session supposed to be?": {
+  "text": "A traditional Pomodoro session is typically 25 minutes long.",
+  "tokens": 15,
+  "mean_logprob": -0.15625,
+  "min_logprob": -0.875,
+  "share_below_half": 0.13333333333333333,
+  "mean_entropy": 0.3210968732833862,
+  "grade": 4
+ },
+ "What does it mean for a hash function to be collision-resistant, and how does the birthday paradox relate to that?": {
+  "text": "A hash function is considered collision-resistant if it is difficult to find two distinct inputs that produce the same output hash. The birthday paradox illustrates that in a hash function space of size \\(N\\), to have a significant chance of a collision (two inputs hashing to the same output), one needs inputs equivalent to the square root of \\(N\\). For example, in a 256-bit hash function space (where \\(N = 2^{256}\\)), a collision is likely if more than \\(2^{128}\\) inputs are hashed. This starkly demonstrates the difficulty of finding collisions, supporting the notion of collision resistance.",
+  "tokens": 132,
+  "mean_logprob": -0.31285511363636365,
+  "min_logprob": -1.671875,
+  "share_below_half": 0.17424242424242425,
+  "mean_entropy": 0.6709715033119376,
+  "grade": 3
+ },
+ "What does the learning rate do, and what happens if it's too big or too small?": {
+  "text": "The learning rate determines the size of the steps taken during the training process of a model. If it's too big, the model may overshoot the minimum of the loss function, potentially leading to instability or divergence. If it's too small, the model may converge very slowly, making the training process inefficient.",
+  "tokens": 63,
+  "mean_logprob": -0.2619047619047619,
+  "min_logprob": -1.078125,
+  "share_below_half": 0.09523809523809523,
+  "mean_entropy": 0.5890890776164948,
+  "grade": 4
+ },
+ "Can you write a Python script that plots a titration curve for a weak acid with a strong base?": {
+  "text": "Certainly! Below is a Python script that plots a titration curve for a weak acid (e.g., acetic acid, \\( \\text{CH}_3\\text{COOH} \\)) with a strong base (e.g., sodium hydroxide, NaOH). The script uses the `matplotlib` library for plotting.\n\n```python\nimport numpy as np\nimport matplotlib.pyplot as plt\n\n# Constants\nK_a = 1.8e-5  # Acetic acid dissociation constant\nV_acid = 1.0  # Volume of acid solution\nV_base = np.linspace(0, 2.0, 400)  # Volume of base solution from 0 to 2.0\n\n# Calculate the concentration of the acid and base\nC_acid = V_acid / 1.0  # Assuming 1.0L of acid solution\nC_base = V_base / 1.0  # Assuming 1.0L of base solution\n\n# Calculate the concentration of the conjugate base and the remaining acid\nC_conjugate_base = C_acid * (1 - np.exp(-K_a * V_base / C_acid))\nC_remaining_acid = C_acid * np.exp(-K_a * V_base / C_acid)\n\n# Calculate the pH\npH = -np.log10(C_conjugate_base) if C_conjugate_base > 0 else -np.log10(C_remaining_acid)\n\n# Plotting the titration curve\nplt.plot(V_base, pH)\nplt.title('Titration Curve of Acetic Acid with Sodium Hydroxide')\nplt.xlabel('Volume of Base (L)')\nplt.ylabel('pH')\nplt.grid(True)\nplt.show()\n```\n\nThis script calculates the pH of the solution as a function of the volume of base added, plotting the titration curve. Note that the actual pH calculation assumes ideal conditions and might need adjustments",
+  "tokens": 400,
+  "mean_logprob": -0.18125,
+  "min_logprob": -1.578125,
+  "share_below_half": 0.085,
+  "mean_entropy": 0.4501046244800091,
+  "grade": 1
+ },
+ "What does the area under a force-versus-displacement graph represent?": {
+  "text": "The area under a force-versus-displacement graph represents the work done. Work is calculated as the integral of force over the displacement, which geometrically is the area enclosed by the force-displacement curve and the axes.",
+  "tokens": 45,
+  "mean_logprob": -0.12777777777777777,
+  "min_logprob": -0.84375,
+  "share_below_half": 0.022222222222222223,
+  "mean_entropy": 0.34419797791375056,
+  "grade": 5
+ },
+ "Can you explain Bayes' theorem using an example about medical testing and false positives?": {
+  "text": "Certainly! Bayes' Theorem helps calculate the probability of a hypothesis being true given some evidence. For a medical testing example with false positives:\n\nLet \\( P(D)\\) be the probability of having the disease, \\(P(T)\\) be the probability of testing positive, \\(P(T|D)\\) be the probability of testing positive given the disease, and \\(P(T|\\neg D)\\) be the probability of testing positive given no disease (false positive).\n\nBayes' Theorem states:\n\\[ P(D|T) = \\frac{P(T|D)P(D)}{P(T)} \\]\n\nWhere:\n- \\(P(D|T)\\) is the probability of having the disease given a positive test result.\n- \\(P(T|D)\\) is the test's sensitivity (95%).\n- \\(P(D)\\) is the prevalence of the disease (1%).\n- \\(P(T|\\neg D)\\) is the false positive rate (5%).\n- \\(P(T)\\) is the total probability of a positive test result, calculated as \\(P(T) = P(T|D)P(D) + P(T|\\neg D)P(\\neg D) = 0.95 \\times 0.01 + 0.05 \\times 0.99\\).\n\nFor a disease with a 1% prevalence, a test with a 95% sensitivity and a 5% false positive rate means that even if you test positive, the probability of actually having the disease is still relatively low, around 10%.",
+  "tokens": 324,
+  "mean_logprob": -0.20572916666666666,
+  "min_logprob": -1.515625,
+  "share_below_half": 0.09567901234567901,
+  "mean_entropy": 0.4296380914287803,
+  "grade": 3
+ },
+ "What is the factored form of x³ - 27?": {
+  "text": "The factored form of \\(x^3 - 27\\) is \\((x - 3)(x^2 + 3x + 9)\\).",
+  "tokens": 35,
+  "mean_logprob": -0.005357142857142857,
+  "min_logprob": -0.1875,
+  "share_below_half": 0.0,
+  "mean_entropy": 0.01570784364427839,
+  "grade": 5
+ },
+ "How do I use the binomial theorem to find the coefficient of x^4 in (2x - 3)^7?": {
+  "text": "To find the coefficient of \\(x^4\\) in \\((2x - 3)^7\\) using the binomial theorem, you expand it as \\((a + b)^n\\), where \\(a = 2x\\), \\(b = -3\\), and \\(n = 7\\).\n\nThe general term in the expansion is given by:\n\\[ T_k = \\binom{7}{k} (2x)^{7-k} (-3)^k \\]\n\nFor the coefficient of \\(x^4\\), set \\(7-k = 4\\), so \\(k = 3\\).\n\n\\[ T_3 = \\binom{7}{3} (2x)^4 (-3)^3 \\]\n\n\\[ = \\binom{7}{3} \\cdot 2^4 \\cdot x^4 \\cdot (-3)^3 \\]\n\n\\[ = \\binom{7}{3} \\cdot 16 \\cdot (-27) \\]\n\n\\[ = 35 \\cdot 16 \\cdot (-27) \\]\n\n\\[ = -13440 \\]\n\nSo, the coefficient of \\(x^4\\) is \\(-13440\\).",
+  "tokens": 252,
+  "mean_logprob": -0.07173859126984126,
+  "min_logprob": -1.1875,
+  "share_below_half": 0.011904761904761904,
+  "mean_entropy": 0.1540665758980645,
+  "grade": 3
+ },
+ "What is recursion, and when should I use it instead of a loop?": {
+  "text": "Recursion is a programming technique where a function calls itself to solve smaller instances of the same problem, eventually reaching a base case. Use recursion instead of loops loops when the problem can be naturally divided into similar subproblems, and when a recursive solution is more intuitive or easier to implement. Recursion is particularly useful for tasks that can be broken down into simpler instances of the same task. However, recursion can be less efficient due to repeated calculations and the overhead of function calls, making it less suitable for problems that can be easily solved with iterative loops.",
+  "tokens": 111,
+  "mean_logprob": -0.33643018018018017,
+  "min_logprob": -1.515625,
+  "share_below_half": 0.2072072072072072,
+  "mean_entropy": 0.7663832602200208,
+  "grade": 4
+ },
+ "What is two-factor authentication, and why is an authenticator app safer than SMS codes?": {
+  "text": "Two-factor authentication (2FA) adds an extra layer of security by requiring users to provide two forms of verification: something they know (like a password) and something they have (like a code from an authenticator app or generated by an SMS). An authenticator app is safer than SMS codes because it reduces the risk of interception and tampering. SMS codes can be intercepted by malicious parties, whereas authenticator apps generate codes locally on the device, providing a more secure method.",
+  "tokens": 97,
+  "mean_logprob": -0.2978414948453608,
+  "min_logprob": -1.9375,
+  "share_below_half": 0.16494845360824742,
+  "mean_entropy": 0.6897395007389108,
+  "grade": 4
+ },
+ "How did Fermi estimate the yield of the first atomic bomb test using scraps of paper?": {
+  "text": "Enrico Fermi estimated the yield of the first atomic bomb test using scraps of paper by conducting a simple, makeshift calorimetry. He placed scraps of paper in a container and ignited the paper, measuring the temperature rise. He then scaled this up to estimate the energy released by the bomb, assuming the energy released was comparable to the energy released by the burning paper. This method, while crude, provided Fermi with a rough estimate of the bomb's destructive power.",
+  "tokens": 95,
+  "mean_logprob": -0.47730263157894737,
+  "min_logprob": -1.5625,
+  "share_below_half": 0.3263157894736842,
+  "mean_entropy": 1.117506274424101,
+  "grade": 1
+ },
+ "Does listening to music while studying help or hurt concentration?": {
+  "text": "Listening to music while studying can either help or hurt concentration depending on the type of music and personal preference. Background instrumental music, such as classical or ambient, is often found to improve focus and reduce distractions. However, music with lyrics or more upbeat genres can be distracting. It's important to find a balance that works for the individual.",
+  "tokens": 68,
+  "mean_logprob": -0.33536305147058826,
+  "min_logprob": -1.3671875,
+  "share_below_half": 0.17647058823529413,
+  "mean_entropy": 0.807848151992349,
+  "grade": 4
+ },
+ "A spherical balloon is being inflated at 100 cm³/s. How fast is the radius increasing when the radius is 5 cm?": {
+  "text": "To find how fast the radius is increasing, we start with the volume of a sphere formula:\n\\[ V = \\frac{4}{3}\\pi r^3 \\]\n\nDifferentiating with respect to time \\(t\\):\n\\[ \\frac{dV}{dt} = 4\\pi r^2 \\frac{dr}{dt} \\]\n\nGiven \\(\\frac{dV}{dt} = 100 \\, \\text{cm}^3/\\text{s}\\) and \\(r = 5 \\, \\text{cm}\\):\n\\[ 100 = 4\\pi (5)^2 \\frac{dr}{dt} \\]\n\\[ 100 = 100\\pi \\frac{dr}{dt} \\]\n\\[ \\frac{dr}{dt} = \\frac{1}{\\pi} \\, \\text{cm/s} \\]\n\nSo, the radius is increasing at a rate of \\(\\frac{1}{\\pi} \\, \\text{cm/s}\\) when the radius is 5 cm.",
+  "tokens": 222,
+  "mean_logprob": -0.04736768018018018,
+  "min_logprob": -0.90625,
+  "share_below_half": 0.013513513513513514,
+  "mean_entropy": 0.09886425814113102,
+  "grade": 5
+ },
+ "Why does the change of base formula for logarithms work?": {
+  "text": "The change of base formula for logarithms works because it allows us to express a logarithm with one base in terms of logarithms with another base. Mathematically, this is expressed as:\n\n\\[\n\\log_b(a) = = = \\frac{\\log_c(a)}{\\log_c(b)}\n\\]\n\nwhere \\(a\\) and \\(b\\) are positive numbers, \\(b \\neq 1\\), and \\(c\\) is any positive number different from 1. This works because the logarithm function is the inverse of the exponential function. Thus, \\(\\log_b(a) = c\\) implies \\(b^c = a\\). By choosing \\(c\\) as a common base, we can equate the exponents in the exponential form, leading to the change of base formula.",
+  "tokens": 163,
+  "mean_logprob": -0.2504792944785276,
+  "min_logprob": -1.890625,
+  "share_below_half": 0.15337423312883436,
+  "mean_entropy": 0.5351965357920875,
+  "grade": 3
+ }
+}
