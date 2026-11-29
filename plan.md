@@ -22,7 +22,7 @@ The pitch (`project.md`) is Apple-scale: Apple's own models, designed for its si
 ## Milestones
 
 1. **Baseline.** *(Done 2026-11-29 except the requests, which are drafted for review: `results/findings-milestone-1.md`.)* Install MLX; run a 4-bit small model on the Mac; record tokens per second and memory. Write 50 real requests from your own life (school, YanLearn, robotics), half of which need personal context.
-2. **Context layer.** Index a folder of your own notes and your reminders locally; answer the context half of the requests with retrieval + the local model; grade them.
+2. **Context layer.** *(First pass done 2026-11-29: `results/findings-milestone-2a.md`.)* Index a folder of your own notes and your reminders locally; answer the context half of the requests with retrieval + the local model; grade them.
 3. **Router.** One interface over local model / Apple Foundation Models / cloud; a simple rule first (needs personal data → stay local; long reasoning → cloud), then measure the scorecard.
 4. **Built for the hardware.** Fine-tune the small model (LoRA in MLX) on the requests it got wrong; then write one Metal kernel (matrix multiply, as in Bare Metal Bard) and compare it with MLX's.
 5. **Retire the dependency.** Re-run the scorecard after each improvement; plot the on-device share going up over time. That chart is the project's result.
