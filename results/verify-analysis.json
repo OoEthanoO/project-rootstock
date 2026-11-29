@@ -1,0 +1,115 @@
+{
+ "judge": {
+  "position_bias_mean_P(A)": 0.438,
+  "calib_accuracy_where_grades_differ": 0.651,
+  "calib_questions_where_grades_differ": 43,
+  "auroc_3B_better": 0.741,
+  "cut_chosen_on_calib": 0.5809834528704877,
+  "calib": {
+   "judge at 0.5": {
+    "mean": 3.5,
+    "good": 56,
+    "3B_share": 0.63
+   },
+   "judge at chosen cut": {
+    "mean": 3.55,
+    "good": 58,
+    "3B_share": 0.43
+   }
+  },
+  "test": {
+   "judge at 0.5": {
+    "mean": 3.48,
+    "good": 13,
+    "3B_share": 0.6
+   },
+   "judge at chosen cut": {
+    "mean": 3.48,
+    "good": 14,
+    "3B_share": 0.4
+   },
+   "always 3B": {
+    "mean": 3.4,
+    "good": 12,
+    "3B_share": 1.0
+   },
+   "always Apple": {
+    "mean": 3.44,
+    "good": 13,
+    "3B_share": 0.0
+   },
+   "oracle": {
+    "mean": 3.88,
+    "good": 18
+   }
+  }
+ },
+ "mac_vs_cloud": {
+  "calib_auroc_3B_answer_good": {
+   "min_logprob (part 1)": 0.728,
+   "agreement": 0.61,
+   "self_check": 0.54,
+   "judge (3B preferred)": 0.529,
+   "confidence + agreement": 0.751
+  },
+  "test_at_80pct_cut": {
+   "min_logprob (part 1)": {
+    "cut": -1.1875,
+    "calib_kept": 39,
+    "test": {
+     "on_device": 6,
+     "mean": 4.72,
+     "good": 24
+    }
+   },
+   "agreement": {
+    "cut": 0.9841199517250061,
+    "calib_kept": 3,
+    "test": {
+     "on_device": 1,
+     "mean": 4.92,
+     "good": 25
+    }
+   },
+   "self_check": {
+    "cut": 0.9999816421064276,
+    "calib_kept": 3,
+    "test": {
+     "on_device": 0,
+     "mean": 4.92,
+     "good": 25
+    }
+   },
+   "judge (3B preferred)": {
+    "cut": 0.9992483509375838,
+    "calib_kept": 5,
+    "test": {
+     "on_device": 2,
+     "mean": 4.72,
+     "good": 24
+    }
+   },
+   "confidence + agreement": {
+    "cut": 0.525,
+    "calib_kept": 42,
+    "test": {
+     "on_device": 8,
+     "mean": 4.64,
+     "good": 23
+    }
+   }
+  },
+  "test_reference": {
+   "all on Mac (3B)": {
+    "on_device": 25,
+    "mean": 3.4,
+    "good": 12
+   },
+   "all to cloud": {
+    "on_device": 0,
+    "mean": 4.92,
+    "good": 25
+   }
+  }
+ }
+}
