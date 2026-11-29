@@ -1,0 +1,22 @@
+{
+  "requests": 50,
+  "cloud_available": true,
+  "on_device": 43,
+  "on_device_share": 0.86,
+  "personal_sent_off_device": 0,
+  "backends": {
+    "local_context": {
+      "count": 25,
+      "median_s": 1.28
+    },
+    "cloud": {
+      "count": 7,
+      "median_s": 4.86
+    },
+    "local": {
+      "count": 18,
+      "median_s": 1.35
+    }
+  },
+  "median_decide_ms": 10.6
+}

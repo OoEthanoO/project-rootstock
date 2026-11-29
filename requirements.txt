@@ -1,3 +1,4 @@
+anthropic==2.14.0
 mlx==0.32.5
 mlx-embeddings==0.1.0
 mlx-lm==0.32.2

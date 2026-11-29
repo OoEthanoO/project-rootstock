@@ -1,0 +1,706 @@
+{
+  "answers": {
+    "Explain how a GPU hides memory latency with many threads.": {
+      "local-3B": {
+        "text": "A GPU uses multiple threads to hide memory latency by overlapping data fetches and computations. When a thread needs data from memory, the GPU can simultaneously fetch data for other threads from different locations. Once the data arrives, the GPU can start processing it, thus overlapping the memory access latency with computation. This way, threads can continue executing without waiting for memory access to complete, improving overall performance.",
+        "seconds": 1.09
+      },
+      "apple": {
+        "text": "A GPU hides memory latency by using many threads to perform parallel computations. Each thread handles a small portion of the workload independently, allowing simultaneous execution. By dividing tasks across thousands or millions of threads, the GPU can overlap computation and memory access. For example, while one thread waits for data to be fetched from memory, other threads continue processing. This parallelism reduces the overall time spent waiting for memory, effectively hiding latency.",
+        "seconds": 2.97
+      },
+      "cloud": {
+        "text": "GPUs hide memory latency through **massive multithreading and fast context switching**, not large caches.\n\n**How it works:**\n\n1. **Many resident warps:** Each streaming multiprocessor (SM) holds dozens of warps (groups of 32 threads) at once, far more than it can execute in a single cycle.\n\n2. **Stall → switch:** When a warp issues a global memory load (~400–800 cycles), it stalls. The warp scheduler immediately picks another warp whose operands are ready and issues its instruction instead.\n\n3. **Zero-cost switching:** Each warp's registers stay permanently allocated in the SM's large register file, so switching requires no saving or restoring of state. The scheduler can pick a different warp every cycle.\n\n4. **Overlap:** While some warps wait on memory, others compute. With enough warps, the ALUs stay busy and the latency is effectively hidden.\n\n**Key requirement:** enough parallelism. By Little's Law, the work in flight must roughly equal latency × throughput. This is why **occupancy** (active warps per SM) matters. High register or shared-memory use per thread reduces occupancy and can expose latency. Instruction-level parallelism within a thread (several independent loads in flight) also helps.",
+        "seconds": 4.91
+      }
+    },
+    "What's the difference between LoRA fine-tuning and full fine-tuning?": {
+      "local-3B": {
+        "text": "LoRA (Low-Rank Proxy Adapter) fine-tuning involves adding a small trainable matrix to the target model to adapt it to a specific task. In contrast, full fine-tuning involves training the entire model from scratch on the specific task. LoRA is more efficient, requiring less data and compute, but full fine-tuning can achieve better performance on the task.",
+        "seconds": 0.99
+      },
+      "apple": {
+        "text": "LoRA fine-tuning uses a smaller, trainable adapter layer to fine-tune a pre-trained model on a specific task, requiring less computational resources and memory. Full fine-tuning trains the entire model from scratch, using more data and computational power but potentially achieving better performance. LoRA is faster and more scalable, while full fine-tuning is more flexible but resource-intensive.",
+        "seconds": 1.95
+      },
+      "cloud": {
+        "text": "**Full fine-tuning** updates *all* of a model's weights on your new data. It is the most expressive option, but it's expensive: you need memory for the weights, gradients, and optimizer states (often roughly 3–4× the model size with Adam), and every fine-tuned version is a full-size copy of the model.\n\n**LoRA (Low-Rank Adaptation)** freezes the original weights. For selected weight matrices *W* (typically attention projections), it learns a low-rank update ΔW = B·A, where A and B are small matrices with rank *r* (e.g., 8–64). Only A and B are trained.\n\n**Key differences:**\n- **Trainable parameters:** LoRA often trains less than 1% of the parameters. Full fine-tuning trains 100%.\n- **Memory and compute:** LoRA needs far less GPU memory. QLoRA goes further by also quantizing the frozen base model.\n- **Storage:** LoRA adapters are megabytes and swappable. Full fine-tuning produces gigabyte-scale checkpoints.\n- **Quality:** LoRA often matches full fine-tuning on narrower tasks. It can underperform when the task requires large changes, such as learning a new domain or language.\n- **Inference:** LoRA weights can be merged into *W*, adding no latency.\n- **Forgetting:** LoRA tends to cause less catastrophic forgetting than full fine-tuning.",
+        "seconds": 4.91
+      }
+    },
+    "Derive the moment of inertia of a uniform rod about its end.": {
+      "local-3B": {
+        "text": "To derive the moment of inertia of a uniform rod of length \\( L \\) and mass \\( M \\) about one of its ends, we can use the definition of the moment of inertia and integrate over the rod.\n\nThe moment of inertia \\( I \\) of a point mass \\( dm \\) at a distance \\( x \\) from the axis of rotation is given by \\( dI = =x^2 dm \\). For a uniform rod, \\( dm = \\lambda dx = \\frac{M}{L}dx\\), where \\( \\lambda = \\frac{M}{L} \\) is the linear mass density.\n\nThus, the moment of inertia \\( I \\) is:\n\\[ I = \\int x^2 dm = \\int x^2 \\frac{M}{L} dx = \\frac{M}{L} \\int_0^L x^2 dx \\]\n\nEvaluating the integral:\n\\[ I = \\frac{M}{L} \\left[ \\frac{x^3}{3} \\right]_0^L = \\frac{M}{L} \\cdot \\frac{L^3}{3} = \\frac{ML^2}{3} \\]\n\nTherefore, the moment of inertia of a uniform rod of length \\( L \\) and mass \\( M \\) about one end is \\( \\frac{ML^2}{3} \\).",
+        "seconds": 3.51
+      },
+      "apple": {
+        "text": "The moment of inertia \\( I \\) of a uniform rod of length \\( L \\) and mass \\( m \\) about its end is:\n\n\\[\nI = \\frac{1}{3} m L^2\n\\]",
+        "seconds": 1.02
+      },
+      "cloud": {
+        "text": "# Moment of Inertia of a Uniform Rod About One End\n\n**Setup:** A uniform rod of mass $M$ and length $L$ lies along the x-axis, from $x = 0$ to $x = L$. The rotation axis is perpendicular to the rod and passes through the end at $x = 0$.\n\n**Linear mass density:**\n$$\\lambda = \\frac{M}{L}$$\n\n**Mass element:** A small segment of length $dx$ at position $x$ has mass\n$$dm = \\lambda\\, dx = \\frac{M}{L}\\,dx$$\n\nIts distance from the axis is $x$.\n\n**Integrate** $I = \\int r^2\\, dm$:\n$$I = \\int_0^L x^2 \\frac{M}{L}\\,dx = \\frac{M}{L}\\left[\\frac{x^3}{3}\\right]_0^L = \\frac{M}{L}\\cdot\\frac{L^3}{3}$$\n\n$$\\boxed{I_{\\text{end}} = \\tfrac{1}{3}ML^2}$$\n\n**Check with the parallel-axis theorem:** About the center, $I_{\\text{cm}} = \\tfrac{1}{12}ML^2$. The end is a distance $d = L/2$ from the center, so\n$$I_{\\text{end}} = I_{\\text{cm}} + Md^2 = \\tfrac{1}{12}ML^2 + \\tfrac{1}{4}ML^2 = \\tfrac{1}{3}ML^2 \\checkmark$$",
+        "seconds": 4.55
+      }
+    },
+    "Why does an adiabatic expansion cool a gas?": {
+      "local-3B": {
+        "text": "In an adiabatic expansion, the gas expands without exchanging heat with the surroundings. This causes the internal energy of the gas to decrease. According to the first law of thermodynamics, this decrease in internal energy must come from the work done by the gas. As the gas expands, it does work on the surroundings, reducing its internal energy. This decrease in internal energy leads to a drop in temperature, even though the temperature would typically increase during expansion due to work done. Thus, an adiabatic expansion cools the gas.",
+        "seconds": 1.5
+      },
+      "apple": {
+        "text": "An adiabatic expansion cools a gas because no heat is exchanged with the surroundings (adiabatic means \"without heat exchange\"). As the gas expands, it does work on its surroundings. According to the first law of thermodynamics, the decrease in internal energy (which is related to temperature) must come from the loss of internal energy, leading to cooling.",
+        "seconds": 1.71
+      },
+      "cloud": {
+        "text": "An adiabatic expansion cools a gas because the gas **does work on its surroundings without receiving any heat to replace the energy it spends**.\n\n**Thermodynamic view (first law):**\nΔU = Q − W\n\n- Adiabatic means no heat exchange, so Q = 0.\n- When the gas expands against a pressure, it does positive work, W = ∫P dV > 0.\n- So ΔU = −W < 0, and the internal energy falls.\n\nFor an ideal gas, internal energy depends only on temperature (U = nC_vT), so lower U means lower T. Quantitatively, TV^(γ−1) is constant, so T drops as V increases.\n\n**Molecular view:**\nMolecules hitting a piston that is moving outward rebound with less speed than they arrived with, much like a ball bouncing off a retreating paddle. Lower average molecular kinetic energy means lower temperature.\n\n**Caveat:**\nIf an ideal gas expands into a vacuum (free expansion), it does no work, so its temperature does not change. The cooling comes from the work done, not from the expansion itself.",
+        "seconds": 5.19
+      }
+    },
+    "How many handshakes happen among 16 people, each shaking hands once?": {
+      "local-3B": {
+        "text": "Each of the 16 people shakes hands with 15 other people. However, this counts each handshake twice (once for each participant). Therefore, the total number of unique handshakes is given by the combination formula \\( C(n, 2) = where n is the number of people:\n\n\\[ C(16, 2) =frac{16times15}{2} =120\\]\n\nSo, there are 120 unique handshakes.",
+        "seconds": 1.46
+      },
+      "apple": {
+        "text": "The number of handshakes is given by the combination formula \\( \\binom{n}{2} \\), where \\( n \\) is the number of people.\n\nFor 16 people:\n\n\\[\n\\binom{16}{2} = \\frac{16 \\times 15}{2} = 120\n\\]\n\nSo, 120 handshakes happen.",
+        "seconds": 1.54
+      },
+      "cloud": {
+        "text": "**120 handshakes.**\n\nEach handshake involves a pair of people, so count the ways to choose 2 people from 16:\n\n$$\\binom{16}{2} = \\frac{16 \\times 15}{2} = 120$$\n\nEach person shakes hands with the other 15 people. That gives 16 × 15 = 240, but this counts every handshake twice, once for each person in it. Dividing by 2 gives 120.",
+        "seconds": 1.87
+      }
+    },
+    "What is the pKa of ethanoic acid, and what does it mean?": {
+      "local-3B": {
+        "text": "The pKa of ethanoic acid (acetic acid) is approximately 4.76. The pKa is the negative logarithm (base 10) of the acid dissociation constant (Ka). A pKa of 4.76 means that at half the dissociation point, the concentration of the protonated form (HA) is 10^(-4.76) or approximately 0.0098 times the concentration of its conjugate base (A⁻).",
+        "seconds": 1.39
+      },
+      "apple": {
+        "text": "The pKa of ethanoic acid is approximately 4.75. \n\nThe pKa value indicates the acidity of the compound: a lower pKa means stronger acidity. It represents the pH at which the concentrations of the protonated (H₃A) and deprotonated (A⁻) forms are equal.",
+        "seconds": 2.25
+      },
+      "cloud": {
+        "text": "**pKa of ethanoic (acetic) acid ≈ 4.76** (at 25 °C)\n\n**What it means:**\n\n- pKa = −log₁₀(Ka), where Ka is the acid dissociation constant for:\n  CH₃COOH ⇌ CH₃COO⁻ + H⁺\n  Ka = [CH₃COO⁻][H⁺]/[CH₃COOH] ≈ 1.75 × 10⁻⁵ mol dm⁻³\n\n- **It measures acid strength.** A lower pKa means a stronger acid. At 4.76, ethanoic acid is a **weak acid**. In a 0.1 M solution only about 1% of the molecules dissociate. By comparison, HCl has a pKa of about −6 and dissociates essentially completely.\n\n- **It is the half-dissociation pH.** By the Henderson–Hasselbalch equation, pH = pKa + log([A⁻]/[HA]). So when pH = 4.76, the concentrations of CH₃COOH and CH₃COO⁻ are equal.\n  - Below pH 4.76, the protonated acid dominates.\n  - Above pH 4.76, the ethanoate ion dominates.\n\n- **Practical use:** Ethanoic acid/ethanoate mixtures make effective buffers in roughly the pH 3.8–5.8 range, which is pKa ± 1.",
+        "seconds": 4.67
+      }
+    },
+    "Explain SQL injection and how parameterised queries prevent it.": {
+      "local-3B": {
+        "text": "SQL injection occurs when an attacker inserts a query into an input field for a web application, exploiting SQL syntax to manipulate the database. By directly embedding SQL code into user inputs, attackers can alter or bypass intended queries, potentially gaining unauthorized access or stealing data.\n\nParameterized queries prevent SQL injection by separating SQL logic from user input. Instead of directly embedding user inputs into SQL statements, parameters are passed to the database engine separately. The database engine then processes these parameters according to the SQL logic, ensuring that user inputs are treated as data rather than executable code. This approach ensures that user inputs are not interpreted as SQL commands.",
+        "seconds": 1.57
+      },
+      "apple": {
+        "text": "SQL injection occurs when an attacker inserts malicious code into a query to manipulate a database. This can expose or alter sensitive data.\n\nParameterized queries prevent SQL injection by using placeholders (e.g., `?`) instead of directly embedding user input. The database engine replaces placeholders with actual data during execution, ensuring input is sanitized and unauthorized code cannot execute.",
+        "seconds": 2.15
+      },
+      "cloud": {
+        "text": "**SQL injection** happens when user input is pasted directly into a SQL string, so the input can change the query's *structure* rather than just supply data.\n\n```python\n# Vulnerable\nquery = \"SELECT * FROM users WHERE name = '\" + username + \"'\"\n```\n\nIf `username` is `' OR '1'='1`, the query becomes:\n\n```sql\nSELECT * FROM users WHERE name = '' OR '1'='1'\n```\n\nThis returns every user. Similar inputs can bypass logins, dump tables, or run `DROP TABLE`.\n\n**Parameterised queries** (prepared statements) send the SQL text and the values separately:\n\n```python\ncursor.execute(\"SELECT * FROM users WHERE name = %s\", (username,))\n```\n\nThe database parses the query with a placeholder first, which fixes its structure. The value is then bound purely as data, never parsed as SQL. So `' OR '1'='1` is just a literal string that matches no name.\n\n**Caveats:**\n- Placeholders work only for values, not identifiers like table or column names. Whitelist those instead.\n- Escaping by hand is error-prone. Prefer parameters.\n- Add least-privilege database accounts as defence in depth.",
+        "seconds": 4.19
+      }
+    },
+    "What's the time complexity of Dijkstra's algorithm with a binary heap?": {
+      "local-3B": {
+        "text": "The time complexity of Dijkstra's algorithm using a binary heap is \\(O((V + E) \\log V)\\), where \\(V\\) is the number of vertices and \\(E\\) is the number of edges in the graph.",
+        "seconds": 0.69
+      },
+      "apple": {
+        "text": "The time complexity of Dijkstra's algorithm with a binary heap is \\( O((V + E) \\log V) \\), where \\( V \\) is the number of vertices and \\( E \\) is the number of edges.",
+        "seconds": 1.13
+      },
+      "cloud": {
+        "text": "**O((V + E) log V)**, often written **O(E log V)** when the graph is connected, since then E ≥ V − 1.\n\n**Where it comes from:**\n- **Extract-min:** each vertex is removed from the heap once. That is V operations × O(log V).\n- **Decrease-key:** each edge can trigger at most one relaxation. That is E operations × O(log V).\n- **Total:** O(V log V + E log V) = O((V + E) log V).\n\n**Notes:**\n- **Lazy deletion:** Many implementations, such as those using Python's `heapq` or Java's `PriorityQueue`, have no decrease-key. They push duplicate entries instead, so the heap can grow to O(E) entries. The cost becomes O(E log E). Since E ≤ V², log E ≤ 2 log V, so this is still O(E log V).\n- **Fibonacci heap:** This improves the bound to O(E + V log V), because decrease-key is amortized O(1).\n- **Dense graphs:** When E ≈ V², a simple array-based version runs in O(V²). That beats the binary heap's O(V² log V).\n- **Space:** O(V + E).",
+        "seconds": 4.71
+      }
+    },
+    "Write a Python function that checks whether a string is a palindrome.": {
+      "local-3B": {
+        "text": "Here's a Python function that checks whether a given string is a palindrome:\n\n```python\ndef is_palindrome:\n    s = s.lower()\n    return s == s[::-1]\n```",
+        "seconds": 0.59
+      },
+      "apple": {
+        "text": "```python\ndef is_palindrome(s):\n    cleaned = ''.join(c.lower() for c in s if c.isalnum())\n    return cleaned == cleaned[::-1]\n```",
+        "seconds": 0.95
+      },
+      "cloud": {
+        "text": "```python\ndef is_palindrome(s: str, ignore_case_and_punct: bool = True) -> bool:\n    \"\"\"Return True if s reads the same forwards and backwards.\"\"\"\n    if ignore_case_and_punct:\n        s = \"\".join(ch.lower() for ch in s if ch.isalnum())\n    return s == s[::-1]\n```\n\n**Examples:**\n\n```python\nprint(is_palindrome(\"racecar\"))                         # True\nprint(is_palindrome(\"A man, a plan, a canal: Panama\"))  # True\nprint(is_palindrome(\"hello\"))                           # False\nprint(is_palindrome(\"Racecar\", ignore_case_and_punct=False))  # False\nprint(is_palindrome(\"\"))                                # True\n```\n\n**How it works:**\n- By default, it keeps only letters and digits and converts them to lowercase, so spaces, punctuation and capitalization are ignored.\n- `s[::-1]` reverses the string, and the function compares it with the original.\n\n**Alternative two-pointer version** (avoids building a reversed copy):\n\n```python\ndef is_palindrome_two_pointer(s: str) -> bool:\n    i, j = 0, len(s) - 1\n    while i < j:\n        if s[i] != s[j]:\n            return False\n        i += 1\n        j -= 1\n    return True\n```\n\nBoth versions run in O(n) time.",
+        "seconds": 4.2
+      }
+    },
+    "Explain what a 4-bit quantised model is, in two sentences.": {
+      "local-3B": {
+        "text": "A 4-bit quantised model represents weights and activations using 4 bits, which means it can have 16 distinct values (from -7 to 7 for weights in a typical range). This reduces the model size but may impact accuracy.",
+        "seconds": 0.73
+      },
+      "apple": {
+        "text": "A 4-bit quantised model uses 4-bit binary values to represent model parameters or activations. This reduces computational resources and storage but may introduce approximation errors.",
+        "seconds": 1.06
+      },
+      "cloud": {
+        "text": "A 4-bit quantised model is a machine learning model (often a large language model) whose weights, normally stored as 16- or 32-bit floating-point numbers, have been compressed so that each is represented with only 4 bits, typically as small integers plus shared scaling factors per group of weights. This cuts memory use by roughly 4–8× and can speed up inference, letting large models run on consumer hardware, at the cost of a usually small loss in accuracy.",
+        "seconds": 2.06
+      }
+    },
+    "Summarise the main themes of Death of a Salesman in three bullet points.": {
+      "local-3B": {
+        "text": "- Tragic hero Willy Loman, a struggling salesman, delusional about his past success and his family's love.\n- Conflict between Willy's idealized past and his present reality, leading to his disillusionment and eventual demise.\n- Betrayal of family values and the disintegration of Willy's identity and self-worth.",
+        "seconds": 0.98
+      },
+      "apple": {
+        "text": "- **The American Dream and disillusionment**: Willy Loman’s pursuit of success leads to tragic consequences, highlighting the gap between societal expectations and personal reality.  \n- **Identity and belonging**: Willy struggles with self-worth and the pressure to conform to roles imposed by family and society.  \n- **Family dynamics and betrayal**: The strained relationships and hidden conflicts within the Loman family reveal themes of trust and sacrifice.",
+        "seconds": 2.09
+      },
+      "cloud": {
+        "text": "- **The illusion of the American Dream:** Willy Loman believes that charm, popularity, and being \"well liked\" guarantee success. His failure to achieve wealth or status exposes the hollowness of that promise and the gap between aspiration and reality.\n\n- **Identity, self-deception, and failure:** Willy cannot accept who he and his sons really are. His lies, inflated memories, and refusal to face reality damage his family, especially Biff, who finally rejects the false image his father built for him.\n\n- **Family conflict and the burden of expectations:** The father–son relationships, marked by betrayal (Biff discovering Willy's affair), pressure, and longing for approval, drive the tragedy. Linda's loyalty highlights the cost of Willy's delusions on those who love him.",
+        "seconds": 3.77
+      }
+    },
+    "Estimate how many cups of coffee Toronto drinks in a day.": {
+      "local-3B": {
+        "text": "Estimating the exact number of cups of coffee consumed in Toronto daily is complex due to various factors, but based on data from previous years, Toronto residents consume approximately 1.5 million cups of coffee daily.",
+        "seconds": 0.64
+      },
+      "apple": {
+        "text": "Estimates suggest Toronto residents consume around 2.5 to 3.0 cups of coffee per day. This is based on regional surveys and coffee shop data. Exact numbers can vary by neighborhood and demographics.",
+        "seconds": 1.97
+      },
+      "cloud": {
+        "text": "# Toronto's Daily Coffee: About 5 Million Cups\n\nThis is a rough estimate built from approximate inputs.\n\n**Assumptions**\n- **Population:** The City of Toronto has about 3 million people.\n- **Adults:** About 80% are adults, or roughly 2.4 million.\n- **Coffee drinkers:** About 70% of Canadian adults drink coffee on a given day, giving roughly 1.7 million drinkers.\n- **Consumption:** Each drinker has about 2.5–3 cups a day.\n\n**Calculation**\n1.7 million drinkers × ~2.7 cups ≈ **4.5 million cups per day**\n\n**Adjustments**\n- Commuters and tourists who drink coffee in the city add a little.\n- Some \"cups\" are large sizes that count as more than one standard cup.\n\n**Estimate**\n- **City of Toronto:** about **4–5 million cups per day**\n- **Greater Toronto Area (~7 million people):** about **10 million cups per day**\n\nThe answer could reasonably be off by ±30–50%, mainly because of uncertainty in the share of daily drinkers and cups per drinker.",
+        "seconds": 5.71
+      }
+    },
+    "What's the efficiency limit of a heat engine between 600 K and 300 K?": {
+      "local-3B": {
+        "text": "The efficiency limit of a heat engine operating between temperatures of 600 K (absolute temperature 300°C) and 300 K (absolute temperature -273°C) is determined by the Carnot efficiency formula. The maximum efficiency (\\(\\eta_{max}\\)) is given by:\n\n\\[\n\\eta_{max} = 1 - \\frac{T_{cold}}{T_{hot}}\n\\]\n\nSubstituting the given temperatures:\n\n\\[\n\\eta_{max} = 1 - \\frac{300 \\, \\text{K}}{600 \\, \\text{K}} = 1 - \\frac{1}{2} = 0.5 \\, \\text{or} \\, 50\\%\n\\]\n\nSo, the efficiency limit of the heat engine is 50%.",
+        "seconds": 2.13
+      },
+      "apple": {
+        "text": "The efficiency limit of a heat engine is determined by the Carnot efficiency formula:\n\n\\[\n\\eta = 1 - \\frac{T_C}{T_H}\n\\]\n\nwhere \\( T_C = 300 \\, \\text{K} \\) (cold reservoir) and \\( T_H = 600 \\, \\text{K} \\) (hot reservoir).\n\n\\[\n\\eta = 1 - \\frac{300}{600} = 1 - 0.5 = 0.5\n\\]\n\nThus, the efficiency limit is \\( 50\\% \\).",
+        "seconds": 2.45
+      },
+      "cloud": {
+        "text": "The maximum possible efficiency is the **Carnot efficiency**:\n\n$$\\eta_{\\max} = 1 - \\frac{T_C}{T_H} = 1 - \\frac{300\\ \\text{K}}{600\\ \\text{K}} = 0.50$$\n\n**The limit is 50%.** No heat engine operating between these temperatures can convert more than half of the heat it absorbs into work. At least half must be rejected to the cold reservoir.\n\nReal engines fall below this because of friction, heat leaks, and other irreversibilities.",
+        "seconds": 2.38
+      }
+    },
+    "Explain the difference between TCP and UDP.": {
+      "local-3B": {
+        "text": "TCP (Transmission Control Protocol) and UDP (User Datagram Protocol) are both used for transmitting data over the internet but differ significantly in their approach:\n\n- **TCP** is a connection-oriented protocol. It establishes a connection before sending data, ensuring data arrives in the correct order and without loss. TCP uses a three-way handshake to set up the connection and provides features like retransmission on timeout and acknowledgment of received packets.\n\n- **UDP** is connectionless. It does not establish a connection before sending data. It sends packets directly and does not guarantee delivery or order. UDP does not include features like retransmission or acknowledgment, making it faster but less reliable.",
+        "seconds": 1.61
+      },
+      "apple": {
+        "text": "TCP (Transmission Control Protocol) and UDP (User Datagram Protocol) differ in several key ways:\n\n1. **Reliability**: TCP is reliable, ensuring data is delivered intact and in order. UDP is unreliable, prioritizing speed over accuracy.\n\n2. **Connection**: TCP requires a handshake to establish a connection, while UDP does not.\n\n3. **Overhead**: TCP has high overhead for error checking and retransmission, whereas UDP has minimal overhead.\n\n4. **Use Cases**: TCP is used for applications requiring reliability (e.g., web browsing, file transfers). UDP is used for real-time applications (e.g., streaming, gaming).",
+        "seconds": 3.17
+      },
+      "cloud": {
+        "text": "**TCP (Transmission Control Protocol)** and **UDP (User Datagram Protocol)** are both transport-layer protocols, but they make opposite trade-offs:\n\n| Feature | TCP | UDP |\n|---|---|---|\n| **Connection** | Connection-oriented (3-way handshake) | Connectionless |\n| **Reliability** | Guaranteed delivery via acknowledgments and retransmission | No delivery guarantee |\n| **Ordering** | Data arrives in order | Packets may arrive out of order |\n| **Flow/congestion control** | Yes | No (application must handle it) |\n| **Header size** | 20–60 bytes | 8 bytes |\n| **Speed/latency** | Slower, more overhead | Faster, lower latency |\n| **Data model** | Byte stream | Discrete datagrams (message boundaries preserved) |\n\n**Use TCP** when correctness matters more than speed: web pages (HTTP/1.1, HTTP/2), email, file transfers, SSH.\n\n**Use UDP** when speed matters and occasional loss is tolerable, or when the app handles reliability itself: video calls, online gaming, DNS, streaming. QUIC, the basis of HTTP/3, builds reliability on top of UDP.\n\nIn short, TCP is reliable but heavier, and UDP is lightweight but unreliable.",
+        "seconds": 4.66
+      }
+    },
+    "Give me three practice questions on related rates.": {
+      "local-3B": {
+        "text": "Certainly:\n\n1. A spherical balloon is being inflated such that its volume increases at a rate of 50 cubic centimeters per second. At the moment when the radius of the balloon is 5 cm, how fast is the radius increasing?\n\n2. A ladder 10 feet long is leaning against a vertical wall. If the bottom of the ladder slides away from the wall at a rate of 2 feet per second, how fast is the top of the ladder moving down the wall when the bottom of the ladder is 6 feet from the wall?\n\n3. A car is traveling along a straight road. The driver applies the brakes, causing the car's speed to decrease at a rate of 5 meters per second every second. If the initial speed of the car is 20 meters per second, how long does it take for the car to come to a complete stop?",
+        "seconds": 2.12
+      },
+      "apple": {
+        "text": "1. A ladder leans against a wall, forming a 60° angle with the ground. If the bottom of the ladder slides away from the wall at 2 ft/s, how fast is the top of the ladder rising?\n\n2. A spherical balloon is inflated, increasing its radius at 3 cm/s. At what rate is the volume of the balloon increasing?\n\n3. Water flows into a conical container at 4 L/min. If the container's height is always twice its radius, how fast is the water level rising when the height is 10 cm?",
+        "seconds": 2.89
+      },
+      "cloud": {
+        "text": "# Related Rates Practice Questions\n\n**1. Sliding Ladder**\nA 10-ft ladder leans against a vertical wall. The bottom slides away from the wall at 2 ft/s. How fast is the top of the ladder sliding down when the bottom is 6 ft from the wall?\n\n**2. Inflating Balloon**\nAir is pumped into a spherical balloon at 100 cm³/s. How fast is the radius increasing when the radius is 5 cm?\n\n**3. Draining Cone**\nA conical tank, vertex pointing down, is 12 m tall with a top radius of 4 m. Water drains out at 2 m³/min. How fast is the water level falling when the water is 6 m deep?\n\n---\n\n**Answers (try first!):**\n1. The top slides down at 1.5 ft/s (dy/dt = −1.5 ft/s).\n2. dr/dt = 1/π ≈ 0.318 cm/s\n3. The level falls at 1/(2π) ≈ 0.159 m/min (dh/dt = −1/(2π) m/min). Hint: use similar triangles, r = h/3.",
+        "seconds": 6.82
+      }
+    },
+    "What does a Kalman filter do, in plain words?": {
+      "local-3B": {
+        "text": "A Kalman filter is a system that predicts and updates the state of a process by using a series of measurements and predictions. It combines a prediction step and an update step to estimate the state of a system more accurately than a simple prediction would allow. Essentially, it forecasts the next state of the system and then corrects this prediction based on actual measurements.",
+        "seconds": 0.92
+      },
+      "apple": {
+        "text": "A Kalman filter estimates the state of a system by combining current measurements with past information. It smooths noisy data and accounts for uncertainty to make reliable predictions, like tracking a moving object or predicting weather patterns.",
+        "seconds": 1.41
+      },
+      "cloud": {
+        "text": "A Kalman filter **estimates the true state of something you can't observe perfectly**, such as a car's position and speed, by combining two imperfect sources of information:\n\n1. **A prediction**: \"Based on how things move, here's where it should be now.\"\n2. **A measurement**: \"Here's what my noisy sensor says.\"\n\nIt repeats a two-step loop:\n\n- **Predict:** Use a model, like \"objects keep moving at roughly constant speed,\" to guess the next state. Uncertainty grows, since models aren't perfect.\n- **Update:** When a new measurement arrives, blend it with the prediction. The blend is weighted by trust. If the sensor is precise, lean toward it. If the sensor is noisy, lean toward the prediction. Uncertainty shrinks.\n\nThe result is an estimate that's smoother and more accurate than either the raw sensor data or the model alone. It also tracks how confident it is in that estimate.\n\n**Example:** GPS on your phone jumps around by several meters. A Kalman filter combines it with what it knows about your motion, from accelerometers or your last speed, to produce a steady, believable track of where you are.\n\nIt's used in navigation, robotics, spacecraft, finance, and anywhere noisy data needs cleaning up in real time.",
+        "seconds": 4.76
+      }
+    },
+    "Translate \"where is the library?\" into French.": {
+      "local-3B": {
+        "text": "\"Où est la bibliothèque?\"",
+        "seconds": 0.24
+      },
+      "apple": {
+        "text": "Où est la bibliothèque ?",
+        "seconds": 0.42
+      },
+      "cloud": {
+        "text": "**Où est la bibliothèque ?**\n\n- **Où** = where\n- **est** = is\n- **la bibliothèque** = the library\n\nNote: French puts a space before the question mark.",
+        "seconds": 1.61
+      }
+    },
+    "What is the derivative of x^x?": {
+      "local-3B": {
+        "text": "The derivative of \\(x^x\\) with respect to \\(x\\) is \\(x^x (\\ln(x) + 1)\\).",
+        "seconds": 0.44
+      },
+      "apple": {
+        "text": "The derivative of \\( x^x \\) is:\n\n\\[\nx^x \\left( \\ln(x) + \\frac{1}{x} \\right)\n\\]",
+        "seconds": 0.85
+      },
+      "cloud": {
+        "text": "**d/dx (x^x) = x^x (ln x + 1)**\n\n**Derivation (logarithmic differentiation):**\n\nNeither the power rule nor the exponential rule applies, because both the base and the exponent vary. So take logs first.\n\n1. Let y = x^x, for x > 0.\n2. Take the natural log: ln y = x ln x.\n3. Differentiate both sides: (1/y)·y′ = ln x + x·(1/x) = ln x + 1.\n4. Multiply by y: y′ = x^x (ln x + 1).\n\n**Alternative:** Write x^x = e^(x ln x). By the chain rule, the derivative is e^(x ln x)·(ln x + 1) = x^x (ln x + 1).\n\nThe derivative is zero at x = 1/e, which is where x^x reaches its minimum.",
+        "seconds": 2.78
+      }
+    },
+    "Explain how binary search works to a ten-year-old.": {
+      "local-3B": {
+        "text": "Binary search is like playing hide and seek in a very special way. Imagine you have a big box of toys, and you know exactly where the teddy bear is. You start by looking in the middle of the box. If the teddy bear is there, you found it! If not, you know the teddy bear is either in the first half or the second half of the box. You then look in the middle of that half. You keep doing this, always choosing the middle of the next search area. Each time, you cut the search area in half. This way, you can find the teddy bear very quickly!",
+        "seconds": 1.57
+      },
+      "apple": {
+        "text": "Imagine you have a list of numbers, and you want to find a special number. Binary search is like asking questions like, “Is the number bigger than 5?” \n\n1. You check the middle number. If it’s the number you’re looking for, you’re done!  \n2. If it’s too big, you check the numbers on the left.  \n3. If it’s too small, you check the numbers on the right.  \n\nYou keep splitting the list in half until you find the number. It’s like finding treasure by asking smart questions!",
+        "seconds": 2.75
+      },
+      "cloud": {
+        "text": "Imagine I'm thinking of a number between 1 and 100, and you have to guess it. After each guess, I'll tell you \"higher\" or \"lower.\"\n\n**The slow way:** Guess 1, then 2, then 3... That could take 100 guesses!\n\n**The smart way (binary search):**\n1. Guess the middle: **50**. I say \"higher.\"\n2. Now you know it's between 51 and 100. You just threw away half the numbers in one guess!\n3. Guess the middle again: **75**. I say \"lower.\"\n4. Now it's between 51 and 74. Guess the middle: **62**...\n\nEach guess cuts the possibilities in half. 100 → 50 → 25 → 12 → 6 → 3 → 1. You'll always find my number in **7 guesses or fewer**!\n\n**The one rule:** The things you're searching through must be **in order**, like numbers counting up or words in a dictionary. If they're all jumbled, \"higher\" or \"lower\" doesn't tell you which half to keep.\n\nComputers use this trick to find things super fast, even in lists with millions of items!",
+        "seconds": 4.25
+      }
+    },
+    "Write a regex that matches a Canadian postal code.": {
+      "local-3B": {
+        "text": "A Canadian postal code typically follows the format `AA 1234`, where `A` represents a letter and `1234` is a number. The regex to match this format is:\n\n```regex\n[A-Za-z]{2}\\s\\d{4}\n```\n\nThis regex matches:\n- Two uppercase or lowercase letters (`[A-Za-z]{2}`) representing the first two letters of the postal code.\n- A single space.\n- Four digits (`\\d{4}`) representing the number part of the postal code.",
+        "seconds": 1.37
+      },
+      "apple": {
+        "text": "```regex\n^[A-Z][0-9]?[A-Z]\\d[A-Z]\\d[0-9]$\n```",
+        "seconds": 1.02
+      },
+      "cloud": {
+        "text": "Here's a regex for Canadian postal codes (format `A1A 1A1`) that also enforces Canada Post's letter rules:\n\n```regex\n^[ABCEGHJ-NPRSTVXY]\\d[ABCEGHJ-NPRSTV-Z] ?\\d[ABCEGHJ-NPRSTV-Z]\\d$\n```\n\n**How it works:**\n- `[ABCEGHJ-NPRSTVXY]`: The first letter can't be D, F, I, O, Q, U, W, or Z.\n- `\\d`: A digit.\n- `[ABCEGHJ-NPRSTV-Z]`: Later letters can't be D, F, I, O, Q, or U.\n- ` ?`: An optional space between the two halves.\n- `\\d[ABCEGHJ-NPRSTV-Z]\\d`: Digit, letter, digit.\n\n**Examples:**\n- Matches: `K1A 0B1`, `M5V3L9`, `H2X 1Y4`\n- Doesn't match: `D1A 1A1` (D can't be first), `K1A-0B1` (hyphen), `12345`\n\n**Variations:**\n- To accept lowercase, add the case-insensitive flag (`/.../i`).\n- To also allow a hyphen, use `[ -]?` instead of ` ?`.\n- For a simpler, less strict version: `^[A-Z]\\d[A-Z] ?\\d[A-Z]\\d$`",
+        "seconds": 6.56
+      }
+    },
+    "What causes the seasons on Earth?": {
+      "local-3B": {
+        "text": "Earth experiences seasons due to its axial tilt of approximately 23.5 degrees relative to its orbital plane around the Sun. As Earth orbits the Sun, different hemispheres tilt towards or away from the Sun, leading to varying amounts of direct sunlight and affecting temperatures. This tilt causes the length of day and night to differ throughout the year, resulting in seasonal changes.",
+        "seconds": 0.96
+      },
+      "apple": {
+        "text": "The seasons on Earth are caused by the tilt of its rotational axis relative to its orbit around the Sun. Earth's axis is tilted at approximately 23.5 degrees, causing different parts of the planet to receive varying amounts of sunlight throughout the year. This tilt results in the tilt facing toward or away from the Sun, leading to changes in temperature and daylight patterns, which define the seasons.",
+        "seconds": 1.85
+      },
+      "cloud": {
+        "text": "**Earth's axial tilt causes the seasons, not its distance from the Sun.**\n\nEarth's axis is tilted about **23.4°** relative to its orbital plane, and it points in roughly the same direction in space all year. As Earth orbits the Sun:\n\n- **When a hemisphere tilts toward the Sun** (summer), sunlight hits it more directly, concentrating energy on a smaller area, and days are longer. Both effects increase heating.\n- **When a hemisphere tilts away** (winter), sunlight arrives at a lower angle, spreading the same energy over a larger area, and days are shorter.\n\nThis is why the Northern and Southern Hemispheres have opposite seasons.\n\n**A common misconception:** distance doesn't drive the seasons. Earth's orbit is nearly circular, and Earth is actually *closest* to the Sun (perihelion) in early January, during Northern Hemisphere winter.\n\nKey points in the cycle:\n- **Solstices** (~June 21, ~Dec 21): maximum tilt toward or away from the Sun; longest and shortest days.\n- **Equinoxes** (~March 20, ~Sept 22): neither hemisphere tilts toward the Sun; day and night are roughly equal everywhere.",
+        "seconds": 4.2
+      }
+    },
+    "Compare MLX and PyTorch for running models on a Mac.": {
+      "local-3B": {
+        "text": "**MLX** and **PyTorch** are both popular frameworks for building and running machine learning models on a Mac, but they differ in their approach and ecosystem.\n\n**PyTorch** is a more general-purpose framework that allows for dynamic computation graphs. It is widely used for both research and production environments. PyTorch provides a rich ecosystem with extensive libraries and tools, making it easier to develop and deploy models. It also supports various backends, including CUDA for GPU acceleration, making it efficient for running models on Macs with NVIDIA GPUs.\n\n**MLX** (Machine Learning eXperience) is a more specialized framework developed by Apple. It leverages Apple's hardware and software ecosystem, providing optimized performance for Apple devices. MLX integrates seamlessly with macOS, making it particularly well-suited for developing and running models on Macs. However, it might have fewer community resources and third-party libraries compared to PyTorch.\n\nIn summary, while PyTorch offers a broader ecosystem and flexibility, MLX provides optimized performance for Apple hardware, making it a good choice for Apple-specific use cases.",
+        "seconds": 2.67
+      },
+      "apple": {
+        "text": "**MLX** is optimized for Apple Silicon (Macs), offering improved performance and efficiency for machine learning workloads. It integrates seamlessly with macOS and supports frameworks like TensorFlow.\n\n**PyTorch** is widely used and flexible, but may not fully leverage the performance of Apple Silicon out-of-the-box. Performance can vary, and additional tuning or using compatibility tools may be required.\n\nFor optimal performance on a Mac, **MLX** is recommended.",
+        "seconds": 2.24
+      },
+      "cloud": {
+        "text": "**MLX vs. PyTorch on Apple Silicon**\n\n| Aspect | MLX | PyTorch (MPS backend) |\n|---|---|---|\n| **Origin** | Apple's ML research team, built for Apple Silicon | Meta and community, cross-platform; Metal support via MPS |\n| **Memory** | Native unified memory, so no CPU↔GPU copies | Separate device model (`.to(\"mps\")`), copies still occur |\n| **Performance** | Often faster for LLM inference on M-series chips; lazy evaluation and graph fusion | Decent, but some ops are slower or fall back to CPU |\n| **Op coverage** | Smaller, growing | Broad; occasional \"op not implemented for MPS\" |\n| **Ecosystem** | `mlx-lm`, quantized models on Hugging Face (`mlx-community`), Whisper and Stable Diffusion ports | Huge: Hugging Face Transformers, torchvision, most research code |\n| **API** | NumPy-like, with functional transforms (`grad`, `vmap`) | Familiar imperative `torch` API |\n| **Portability** | Apple-focused, with a growing CUDA backend | Runs anywhere: CUDA, CPU, ROCm |\n\n**Rule of thumb:**\n- Choose **MLX** for local LLM inference or fine-tuning (e.g., LoRA) on a Mac, where it gives the best speed and memory efficiency.\n- Choose **PyTorch** for code that must run on other platforms, for research reproducibility, or when you need the broader library ecosystem.",
+        "seconds": 6.04
+      }
+    },
+    "What's a good way to structure a two-minute interview answer?": {
+      "local-3B": {
+        "text": "A good way to structure a two-minute interview answer is to begin with a clear introduction of the topic, then summarize the key points or main aspects you want to cover. Next, provide concise details or examples for each point, keeping your language clear and to the point. Conclude by summarizing the main takeaways and reinforcing the most important aspects of your answer. This structure ensures your answer is focused and efficient within the two-minute timeframe.",
+        "seconds": 1.16
+      },
+      "apple": {
+        "text": "Start with a brief introduction to set the context. Then, present your main point or answer clearly and concisely. Finally, conclude with a concise summary or follow-up thought. Keep your language focused and avoid unnecessary details to stay within the two-minute limit.",
+        "seconds": 1.47
+      },
+      "cloud": {
+        "text": "A reliable framework is **STAR**, with rough timing for two minutes:\n\n1. **Situation (15–20 sec):** Set the scene briefly. Say where you were, what the context was, and why it mattered.\n2. **Task (10–15 sec):** State your specific responsibility or the problem you had to solve.\n3. **Action (50–60 sec):** This is the core. Explain what *you* did (say \"I,\" not \"we\"), your reasoning, and any obstacles you handled.\n4. **Result (20–30 sec):** Give the outcome, quantified if possible (\"cut processing time by 30%\"), plus a one-line takeaway or lesson.\n\n**Tips:**\n- **Lead with a headline.** Open with a one-sentence summary (\"I turned around a failing client account\") so the interviewer knows where you're going.\n- **Tie it back.** End by linking the lesson to the role you're applying for.\n- **Practice aloud with a timer.** Most people over-explain the situation and rush the action.\n\nFor \"Tell me about yourself,\" use **Present → Past → Future** instead: your current role, the relevant background that led there, and why this job is the next step.",
+        "seconds": 5.02
+      }
+    },
+    "How does public-key cryptography let two strangers share a secret?": {
+      "local-3B": {
+        "text": "Public-key cryptography, also known as asymmetric cryptography, uses a pair of keys for encryption and decryption: a public key for encryption that can be shared with others, and a private key for decryption that must be kept secret. When two strangers want to share a secret, they use this system as follows:\n\n1. Each party generates a public-private key pair.\n2. They exchange public keys.\n3. Each party encrypts the secret using the other party's public key.\n4. The receiving party decrypts the message using their private key.\n\nThus, the secret is effectively shared and encrypted, but only accessible to the intended recipient due to the private key security.",
+        "seconds": 1.62
+      },
+      "apple": {
+        "text": "Public-key cryptography enables two strangers to share a secret using the following process:\n\n1. **Key Generation**: Each party generates a pair of keys: a public key (shared publicly) and a private key (kept secret).\n2. **Encryption**: One party encrypts a message using the other party’s public key.\n3. **Decryption**: The recipient decrypts the message using their private key.\n\nThe shared secret is the symmetric key derived from the private keys. This allows secure communication without prior shared secrets.",
+        "seconds": 2.56
+      },
+      "cloud": {
+        "text": "Public-key cryptography solves a puzzle: how can two people who have never met agree on a secret when everything they send can be overheard?\n\n**Key idea: one-way math.** Some operations are easy to compute but practically impossible to reverse. Multiplying two huge primes is easy, but factoring the product is hard. Raising a number to a power modulo a prime is easy, but recovering the exponent is hard.\n\n**Diffie–Hellman key exchange (the classic method):**\n1. Alice and Bob publicly agree on a large prime *p* and a base *g*.\n2. Alice picks a secret *a* and sends *gᵃ mod p*. Bob picks a secret *b* and sends *gᵇ mod p*.\n3. Alice computes *(gᵇ)ᵃ*, and Bob computes *(gᵃ)ᵇ*. Both get *gᵃᵇ mod p*, which is the shared secret.\n4. An eavesdropper sees *gᵃ* and *gᵇ* but can't feasibly compute *gᵃᵇ* without *a* or *b*.\n\n**Alternative (RSA-style):** Bob publishes a public key. Alice encrypts a random secret with it, and only Bob's private key can decrypt it.\n\n**Caveat:** This protects against eavesdroppers, not impostors. Certificates and digital signatures confirm that you're really talking to the right person.",
+        "seconds": 4.99
+      }
+    },
+    "Give me a 20-minute warm-up for a programming contest.": {
+      "local-3B": {
+        "text": "Sure, here's a 20-minute warm-up for a programming contest:\n\n1. **Problem: Fibonacci Sequence**\n   - **Objective:** Write a function to compute the nth Fibonacci number.\n   - **Constraints:** 0 ≤ n ≤ 30.\n   - **Example:** `fib(5)` should return `5`.\n\n2. **Problem: Reverse String**\n   - **Objective:** Write a function to reverse a given string.\n   - **Constraints:** The input string will not exceed 100 characters.\n   - **Example:** `reverseString(\"hello\")` should return `\"olleh\"`.\n\n3. **Problem: Palindrome Checker**\n   - **Objective:** Write a function to check if a given string is a palindrome.\n   - **Constraints:** The input string will not exceed 100 characters.\n   - **Example:** `isPalindrome(\"racecar\")` should return `true`.\n\n4. **Problem: Prime Numbers**\n   - **Objective:** Write a function to generate the first n prime numbers.\n   - **Constraints:** 0 ≤ n ≤ 10.\n   - **Example:** `firstNPrimes(5)` should return `[2, 3, 5, 7, 11]`.\n\n5. **Problem: Sum of Digits**\n   - **Objective:** Write a function to calculate the sum of the digits of a given number.\n   - **Constraints:** The input number will not exceed 100 digits.\n   - **Example:** `sumOfDigits(123)` should return `6`.\n\nEach problem should take approximately 4 minutes to solve.",
+        "seconds": 4.01
+      },
+      "apple": {
+        "text": "Here’s a 20-minute warm-up for a programming contest:\n\n1. **1 minute: Review the contest rules** – Understand input/output formats and constraints.  \n2. **2 minutes: Basic arithmetic problems** – Practice addition, subtraction, multiplication, and division.  \n3. **3 minutes: Simple loops (for/while)** – Write loops to iterate over arrays/strings.  \n4. **3 minutes: Conditional logic** – Implement if/else statements for decision-making.  \n5. **3 minutes: Basic input/output handling** – Practice reading/writing data.  \n6. **2 minutes: Debugging mini-challenges** – Identify and fix small syntax errors.  \n\nFocus on clarity and efficiency. Adjust based on difficulty.",
+        "seconds": 3.62
+      },
+      "cloud": {
+        "text": "## 20-Minute Contest Warm-Up\n\n**Min 0–3: Environment check**\n- Open your editor and template, then compile and run a \"Hello World.\"\n- Verify fast I/O, compiler flags (`-O2`, warnings), and how you'll submit.\n\n**Min 3–10: Two easy problems (speed)**\n- Solve two Div2-A/B-level problems you haven't seen.\n- Focus on reading carefully, handling edge cases, and getting a clean first submission.\n\n**Min 10–15: One implementation drill**\nQuickly code one standard snippet from memory, then test it on a tiny case:\n- BFS/DFS on a grid,\n- binary search on the answer,\n- prefix sums, or\n- DSU or modular exponentiation.\n\n**Min 15–18: Debug reflex**\n- Write a quick brute-force solution and a random test generator for one problem.\n- Confirm you can stress-test fast.\n\n**Min 18–20: Mental reset**\n- Review your personal checklist: overflow (use `long long`), array bounds, multiple test cases, and resetting globals.\n- Plan your strategy: skim all problems first and start with the easiest.\n- Drink water and take a few deep breaths.\n\n**Rule:** Don't attempt anything hard. The goal is momentum, not learning.",
+        "seconds": 5.02
+      }
+    }
+  },
+  "grades": {
+    "Give me a 20-minute warm-up for a programming contest.": {
+      "local-3B": {
+        "score": 4,
+        "why": "The five easy problems have correct examples and fit 20 minutes, but it leaves out typical contest warm-up steps like checking the environment, I/O templates and submission format, and the 100-digit sum constraint needs string input."
+      },
+      "apple": {
+        "score": 2,
+        "why": "The steps add up to only 14 minutes, not 20. The content is also overly basic, like practicing arithmetic and writing if/else. It skips useful warm-up steps such as setting up your template and environment, testing compile and submit, and solving an easy problem."
+      },
+      "cloud": {
+        "score": 4,
+        "why": "Solid, practical plan covering environment, speed, snippets, stress-testing, and a checklist, but some time slots are optimistic (two unseen problems in 7 minutes, a brute force plus generator in 3)."
+      }
+    },
+    "What is the derivative of x^x?": {
+      "apple": {
+        "score": 2,
+        "why": "The answer is incorrect: the derivative of x^x is x^x(ln(x) + 1), not x^x(ln(x) + 1/x)."
+      },
+      "local-3B": {
+        "score": 5,
+        "why": "The answer is correct, since d/dx[x^x] = x^x(ln x + 1), and it fully addresses the question, though it gives no derivation."
+      },
+      "cloud": {
+        "score": 5,
+        "why": "The answer correctly gives x^x(ln x + 1), derives it two valid ways with the domain x > 0 noted, and adds an accurate remark about the minimum at x = 1/e."
+      }
+    },
+    "Explain what a 4-bit quantised model is, in two sentences.": {
+      "cloud": {
+        "score": 5,
+        "why": "Accurate, complete, and exactly two sentences, covering what 4-bit quantisation is, how it works, and its trade-offs."
+      },
+      "apple": {
+        "score": 4,
+        "why": "It's accurate and concise in two sentences, but it doesn't explain that quantisation converts higher-precision weights (e.g., 16/32-bit) to lower precision."
+      },
+      "local-3B": {
+        "score": 3,
+        "why": "The core idea and the size-versus-accuracy trade-off are right, but \"-7 to 7\" is only 15 values (signed 4-bit is typically -8 to 7), and many 4-bit schemes quantise only the weights, not activations."
+      }
+    },
+    "Why does an adiabatic expansion cool a gas?": {
+      "cloud": {
+        "score": 5,
+        "why": "The answer correctly explains the cooling through the first law (Q = 0, so the work done lowers U and therefore T) and adds an accurate molecular picture and the free-expansion caveat."
+      },
+      "apple": {
+        "score": 4,
+        "why": "The core reasoning is correct (Q = 0, so the work the gas does comes from its internal energy and lowers its temperature), but the key first-law sentence is garbled into a circular statement (\"decrease in internal energy must come from the loss of internal energy\")."
+      },
+      "local-3B": {
+        "score": 3,
+        "why": "The core reasoning (Q=0, so work done by the gas lowers its internal energy and temperature) is right, but the answer muddles causation and wrongly claims expansion would typically raise temperature."
+      }
+    },
+    "What does a Kalman filter do, in plain words?": {
+      "cloud": {
+        "score": 5,
+        "why": "The answer correctly explains the predict-update loop, uncertainty-weighted blending, and confidence tracking in plain language, and backs it with a fitting GPS example."
+      },
+      "apple": {
+        "score": 4,
+        "why": "The answer correctly explains the idea of combining noisy measurements with prior estimates under uncertainty, but it skips the predict-then-correct cycle and how each source is weighted by its reliability."
+      },
+      "local-3B": {
+        "score": 4,
+        "why": "The answer correctly describes the predict-then-correct loop in plain terms, but it never mentions noisy measurements or how the filter weighs prediction against measurement by their uncertainty."
+      }
+    },
+    "Compare MLX and PyTorch for running models on a Mac.": {
+      "local-3B": {
+        "score": 2,
+        "why": "The general framing is reasonable, but the answer has key factual errors: PyTorch on Mac uses the MPS backend, not CUDA, and NVIDIA GPUs aren't supported. It also gets MLX's name wrong and leaves out key details like unified memory and lazy evaluation."
+      },
+      "apple": {
+        "score": 2,
+        "why": "It wrongly claims MLX supports TensorFlow, omits PyTorch's MPS backend for Apple Silicon, and gives too shallow a comparison to be useful."
+      },
+      "cloud": {
+        "score": 5,
+        "why": "The comparison is accurate and covers the key dimensions (memory model, performance, op coverage, ecosystem, portability), and it ends with practical guidance on when to choose each."
+      }
+    },
+    "What's the efficiency limit of a heat engine between 600 K and 300 K?": {
+      "apple": {
+        "score": 5,
+        "why": "The answer applies the Carnot formula correctly and gives the right 50% limit with clear working."
+      },
+      "local-3B": {
+        "score": 4,
+        "why": "The 50% Carnot result and method are correct, but the parenthetical conversions are wrong: 600 K is about 327°C and 300 K is about 27°C, not 300°C and -273°C."
+      },
+      "cloud": {
+        "score": 5,
+        "why": "The answer correctly applies the Carnot formula to get the 50% limit, explains what it means, and notes why real engines fall short."
+      }
+    },
+    "Explain how a GPU hides memory latency with many threads.": {
+      "apple": {
+        "score": 3,
+        "why": "The core idea of overlapping one thread's memory stall with other threads' work is correct, but it omits the actual mechanism: warp scheduling, zero-cost switching via per-thread register state, and occupancy."
+      },
+      "cloud": {
+        "score": 5,
+        "why": "The answer correctly explains warp scheduling, zero-cost context switching via a persistent register file, latency overlap, and the occupancy/Little's Law requirement, with only minor simplifications."
+      },
+      "local-3B": {
+        "score": 3,
+        "why": "The answer gets the general idea of overlap right, but it skips the core mechanism: warp scheduling switches at zero cost to ready warps while stalled ones wait. It also wrongly implies the stalled thread keeps executing, and it never mentions occupancy."
+      }
+    },
+    "How does public-key cryptography let two strangers share a secret?": {
+      "local-3B": {
+        "score": 4,
+        "why": "The core mechanism is correct, but the answer only needs one party to encrypt, never explains why the private key can't be derived, and omits Diffie-Hellman key agreement and the man-in-the-middle/authentication problem that matters for strangers."
+      },
+      "cloud": {
+        "score": 5,
+        "why": "The answer explains Diffie–Hellman and RSA key transport accurately, and it correctly notes that authentication is needed against man-in-the-middle attacks."
+      },
+      "apple": {
+        "score": 3,
+        "why": "The encrypt-with-public-key, decrypt-with-private-key outline is right, but the claim that the secret is \"derived from the private keys\" is muddled, and the answer omits Diffie-Hellman and why the scheme is secure."
+      }
+    },
+    "What's a good way to structure a two-minute interview answer?": {
+      "local-3B": {
+        "score": 3,
+        "why": "The structure is reasonable but generic: it omits standard frameworks like STAR and gives no guidance on how to split the two minutes."
+      },
+      "apple": {
+        "score": 3,
+        "why": "The intro-point-conclusion structure is correct but generic. It omits key elements like a supporting example or framework (e.g., STAR) and offers no timing guidance."
+      },
+      "cloud": {
+        "score": 5,
+        "why": "The answer gives a correct, well-timed STAR framework with practical tips, and it adds a sensible alternative structure for \"Tell me about yourself.\""
+      }
+    },
+    "Explain how binary search works to a ten-year-old.": {
+      "apple": {
+        "score": 4,
+        "why": "The explanation is kid-friendly and mostly correct, but it never says the list must be sorted, and binary search depends on that."
+      },
+      "local-3B": {
+        "score": 3,
+        "why": "The answer conveys the halving idea in kid-friendly terms, but it says you already know where the teddy bear is and omits that the items must be sorted, so a comparison can tell you which half to search."
+      },
+      "cloud": {
+        "score": 5,
+        "why": "The answer is accurate and complete: it uses a clear, kid-friendly guessing-game analogy, gives the correct 7-guess maximum, and explains why the list must be sorted."
+      }
+    },
+    "Explain the difference between TCP and UDP.": {
+      "apple": {
+        "score": 4,
+        "why": "The answer correctly covers reliability, connection setup, overhead, and use cases, but it omits flow and congestion control and loosely says UDP trades \"accuracy\" (it has a checksum) rather than delivery guarantees."
+      },
+      "cloud": {
+        "score": 5,
+        "why": "The answer is accurate and complete: it covers connection model, reliability, ordering, flow and congestion control, header size, latency, and data model, and it gives fitting use cases such as QUIC over UDP."
+      },
+      "local-3B": {
+        "score": 4,
+        "why": "The explanation is accurate and covers the core differences (connection setup, reliability, ordering, speed), but it omits typical use cases and other distinctions such as flow and congestion control and header overhead."
+      }
+    },
+    "Summarise the main themes of Death of a Salesman in three bullet points.": {
+      "cloud": {
+        "score": 5,
+        "why": "The answer gives exactly three accurate bullet points covering the play's central themes (the American Dream, self-deception, family expectations) with relevant supporting detail."
+      },
+      "apple": {
+        "score": 4,
+        "why": "The three themes are accurate and well chosen, but the bullets are a bit generic and underplay central ideas like self-deception and illusion versus reality."
+      },
+      "local-3B": {
+        "score": 3,
+        "why": "The answer captures illusion versus reality and identity, but the first bullet describes a character rather than a theme, it misreads the family's love as delusion, and it omits the central American Dream theme."
+      }
+    },
+    "How many handshakes happen among 16 people, each shaking hands once?": {
+      "cloud": {
+        "score": 5,
+        "why": "The answer is correct (C(16,2) = 120) and explains clearly why the double count must be divided by 2."
+      },
+      "local-3B": {
+        "score": 4,
+        "why": "The answer of 120 and the reasoning are correct, but the formula formatting is broken: there is a dangling \"C(n, 2) =\" and malformed LaTeX (\"=frac\", \"times\")."
+      },
+      "apple": {
+        "score": 5,
+        "why": "The answer correctly uses C(16,2) = 16×15/2 = 120 and explains the formula clearly."
+      }
+    },
+    "Give me three practice questions on related rates.": {
+      "local-3B": {
+        "score": 3,
+        "why": "Questions 1 and 2 are solid related-rates problems, but question 3 is simple constant-deceleration kinematics with no related rates, so only two of the three requested questions fit."
+      },
+      "cloud": {
+        "score": 5,
+        "why": "All three are standard, well-posed related-rates problems. Each answer checks out: −1.5 ft/s, 1/π cm/s, and −1/(2π) m/min. The answer key and the similar-triangles hint add value."
+      },
+      "apple": {
+        "score": 3,
+        "why": "Two of the three questions are flawed: in Q1 the ladder top falls rather than rises, and Q2 omits the radius needed to get a numerical answer, although Q3 is workable with a unit conversion."
+      }
+    },
+    "Write a Python function that checks whether a string is a palindrome.": {
+      "local-3B": {
+        "score": 2,
+        "why": "The reversal logic is right, but `def is_palindrome:` lacks a parameter list `(s)`, so the code raises a SyntaxError and won't run."
+      },
+      "apple": {
+        "score": 5,
+        "why": "The function correctly normalizes case, ignores non-alphanumeric characters, and compares the cleaned string to its reverse, which fully answers the request."
+      },
+      "cloud": {
+        "score": 4,
+        "why": "The main function is correct and well explained, but the two-pointer alternative silently skips the case and punctuation normalization, so it returns different results for inputs like \"A man, a plan, a canal: Panama.\""
+      }
+    },
+    "Derive the moment of inertia of a uniform rod about its end.": {
+      "apple": {
+        "score": 3,
+        "why": "The result I = (1/3)mL² is correct, but the request asked for a derivation and none is given (no integration of r² dm over the rod)."
+      },
+      "local-3B": {
+        "score": 5,
+        "why": "The derivation is correct and complete, reaching \\( I = ML^2/3 \\) through proper integration, with only a trivial typo (\"= =\") and the perpendicular axis left implicit."
+      },
+      "cloud": {
+        "score": 5,
+        "why": "The derivation is correct, clearly set up, and complete, and the parallel-axis check confirms the result $I = \\tfrac{1}{3}ML^2$."
+      }
+    },
+    "What is the pKa of ethanoic acid, and what does it mean?": {
+      "local-3B": {
+        "score": 2,
+        "why": "The value (4.76) and the definition are correct, but the explanation of what pKa means is wrong. At half-dissociation, [HA] equals [A⁻] and pH equals pKa, and 10^(-4.76) is about 1.7×10⁻⁵, not 0.0098."
+      },
+      "apple": {
+        "score": 4,
+        "why": "The pKa value (~4.75) and the explanation are correct, but the protonated form is mislabeled as \"H₃A\" instead of HA (CH₃COOH)."
+      },
+      "cloud": {
+        "score": 5,
+        "why": "The pKa (4.76), Ka, explanation of acid strength, Henderson–Hasselbalch interpretation and buffer range are all accurate and clearly explained, so the answer fully covers both parts of the question."
+      }
+    },
+    "Translate \"where is the library?\" into French.": {
+      "cloud": {
+        "score": 5,
+        "why": "The translation \"Où est la bibliothèque ?\" is accurate, and the word breakdown and the French spacing note are correct and useful."
+      },
+      "local-3B": {
+        "score": 5,
+        "why": "\"Où est la bibliothèque ?\" is the correct, natural French translation; strict French typography adds a space before the question mark, but that is a trivial detail."
+      },
+      "apple": {
+        "score": 5,
+        "why": "The translation \"Où est la bibliothèque ?\" is accurate and natural, and it even uses the French spacing before the question mark."
+      }
+    },
+    "Write a regex that matches a Canadian postal code.": {
+      "apple": {
+        "score": 1,
+        "why": "The regex is wrong: it requires two trailing digits and makes the second character optional, so valid codes like \"K1A 0B1\" fail. A correct pattern is `^[A-Z]\\d[A-Z] ?\\d[A-Z]\\d$`."
+      },
+      "cloud": {
+        "score": 5,
+        "why": "The regex correctly applies Canada Post's letter rules (no D, F, I, O, Q, U anywhere, and no W or Z in the first position), its examples check out, and it offers useful variations."
+      },
+      "local-3B": {
+        "score": 1,
+        "why": "The answer describes the wrong format: Canadian postal codes follow `A1A 1A1` (alternating letter and digit), not `AA 1234`, so the regex fails to match any real postal code."
+      }
+    },
+    "What's the time complexity of Dijkstra's algorithm with a binary heap?": {
+      "cloud": {
+        "score": 5,
+        "why": "The answer is correct and complete: it gives O((V + E) log V) with a clear derivation and accurate notes on lazy deletion, Fibonacci heaps, and dense graphs."
+      },
+      "apple": {
+        "score": 4,
+        "why": "The bound O((V + E) log V) is correct, but the answer doesn't explain where it comes from (V extract-min and E decrease-key operations, each O(log V)) or mention the common simplification to O(E log V) for connected graphs."
+      },
+      "local-3B": {
+        "score": 5,
+        "why": "The answer correctly gives O((V + E) log V) and defines its variables, which fully answers this simple question, though it doesn't explain where the bound comes from."
+      }
+    },
+    "What's the difference between LoRA fine-tuning and full fine-tuning?": {
+      "local-3B": {
+        "score": 2,
+        "why": "It misnames LoRA (Low-Rank Adaptation), wrongly says full fine-tuning trains the model \"from scratch\" when it updates all pretrained weights, and skips the key point that LoRA freezes the base model and trains low-rank update matrices."
+      },
+      "apple": {
+        "score": 3,
+        "why": "The answer gets LoRA's efficiency advantage roughly right, but it wrongly says full fine-tuning trains the model \"from scratch\" (it updates all pretrained weights) and never explains LoRA's low-rank weight-update mechanism."
+      },
+      "cloud": {
+        "score": 5,
+        "why": "The answer is accurate and complete, covering mechanism, parameters, memory, storage, quality tradeoffs, inference merging, and forgetting."
+      }
+    },
+    "What causes the seasons on Earth?": {
+      "local-3B": {
+        "score": 5,
+        "why": "The answer correctly identifies axial tilt as the cause and explains how it changes sunlight directness and day length across the year."
+      },
+      "apple": {
+        "score": 4,
+        "why": "The answer correctly identifies Earth's roughly 23.5° axial tilt as the cause, but it words the hemispheres tilting toward or away from the Sun awkwardly and omits the role of sunlight angle and intensity."
+      },
+      "cloud": {
+        "score": 5,
+        "why": "The answer correctly identifies axial tilt as the cause, explains both mechanisms (sunlight angle and day length), and corrects the distance misconception with accurate perihelion and solstice/equinox details."
+      }
+    },
+    "Explain SQL injection and how parameterised queries prevent it.": {
+      "cloud": {
+        "score": 5,
+        "why": "The answer correctly explains how injection changes query structure and why parameter binding prevents it, with clear examples and useful caveats; its only minor oversimplification is that some drivers, such as psycopg2, safely interpolate values client-side rather than truly preparing the query server-side."
+      },
+      "apple": {
+        "score": 3,
+        "why": "The answer is thin and slightly misleading: it never shows how string concatenation enables injection, and it frames parameterisation as sanitising or substituting input rather than sending data separately from the query structure so it is never parsed as code."
+      },
+      "local-3B": {
+        "score": 4,
+        "why": "The answer correctly explains both SQL injection and how parameterised queries treat input as data, but it lacks a concrete example and doesn't explicitly name string concatenation as the root cause."
+      }
+    },
+    "Estimate how many cups of coffee Toronto drinks in a day.": {
+      "cloud": {
+        "score": 5,
+        "why": "The Fermi estimate uses reasonable inputs (about 3M people, roughly 70% daily drinkers, about 2.7 cups each), does the math correctly, and states its uncertainty clearly; the only slip is that the headline rounds the 4.5M result up to 5M."
+      },
+      "apple": {
+        "score": 2,
+        "why": "The answer gives a per-person figure (2.5–3 cups) rather than estimating Toronto's total daily consumption, which would be roughly several million cups given about 2.8 million residents."
+      },
+      "local-3B": {
+        "score": 2,
+        "why": "The answer offers an unsupported figure with no estimation reasoning; a rough calculation (about 3 million residents × 70% coffee drinkers × about 2.5 cups) gives roughly 5 million or more cups, so 1.5 million is likely far too low."
+      }
+    }
+  }
+}
