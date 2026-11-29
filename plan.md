@@ -24,7 +24,7 @@ The pitch (`project.md`) is Apple-scale: Apple's own models, designed for its si
 1. **Baseline.** *(Done 2026-11-29 except the requests, which are drafted for review: `results/findings-milestone-1.md`.)* Install MLX; run a 4-bit small model on the Mac; record tokens per second and memory. Write 50 real requests from your own life (school, YanLearn, robotics), half of which need personal context.
 2. **Context layer.** *(Done 2026-11-29: `results/findings-milestone-2a.md` and `-2b.md`; reminder questions 0.55 → 0.91 with the 3B model.)* Index a folder of your own notes and your reminders locally; answer the context half of the requests with retrieval + the local model; grade them.
 3. **Router.** *(Done 2026-11-29: `results/findings-milestone-3.md`; 86% on the Mac, 0 personal requests off it, general grade 4.04 vs 3.40 local-only.)* One interface over local model / Apple Foundation Models / cloud; a simple rule first (needs personal data → stay local; long reasoning → cloud), then measure the scorecard.
-4. **Built for the hardware.** Fine-tune the small model (LoRA in MLX) on the requests it got wrong; then write one Metal kernel (matrix multiply, as in Bare Metal Bard) and compare it with MLX's.
+4. **Built for the hardware.** *(Fine-tune done 2026-11-29, a negative result: `results/findings-milestone-4a.md`; the Metal kernel is still to do.)* Fine-tune the small model (LoRA in MLX) on the requests it got wrong; then write one Metal kernel (matrix multiply, as in Bare Metal Bard) and compare it with MLX's.
 5. **Retire the dependency.** Re-run the scorecard after each improvement; plot the on-device share going up over time. That chart is the project's result.
 
 ## Decisions (2026-11-29, delegated to me by the founder)

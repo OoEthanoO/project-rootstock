@@ -2,6 +2,7 @@
 
     .venv/bin/python router/quality.py answer   # local and Apple answers to all 25 general requests (no cloud)
     .venv/bin/python router/quality.py cloud    # Claude's answers to the same 25 (needs the key)
+    .venv/bin/python router/quality.py answer-ft  # the fine-tuned 3B (milestone 4) on the same 25
     .venv/bin/python router/quality.py judge    # Claude grades every answer 1-5, blind to which backend wrote it
 
 The judge sees only the general request and one answer at a time, with no
@@ -48,9 +49,15 @@ def main() -> None:
     step = sys.argv[1]
     data = load()
     requests = general_requests()
-    if step == "answer":
-        from backends import Apple, Local, LocalModel
-        backends = {"local-3B": Local(LocalModel()), "apple": Apple()}
+    if step in ("answer", "answer-ft"):
+        from backends import ADAPTER, Apple, Local, LocalModel
+        if step == "answer-ft":  # milestone 4: a fine-tuned 3B, graded on the same held-out questions
+            # Optional: an adapter folder and a name, e.g. answer-ft finetune/adapters-180 local-3B-ft180
+            adapter = ROOT / sys.argv[2] if len(sys.argv) > 2 else ADAPTER
+            name = sys.argv[3] if len(sys.argv) > 3 else "local-3B-ft"
+            backends = {name: Local(LocalModel(adapter=adapter))}
+        else:
+            backends = {"local-3B": Local(LocalModel()), "apple": Apple()}
         for name, backend in backends.items():
             for r in requests:
                 a = backend.answer(r)
@@ -70,7 +77,8 @@ def main() -> None:
         load_env()
         import anthropic
         client = anthropic.Anthropic()
-        jobs = [(r, name) for r in requests for name in data["answers"].get(r, {})]
+        jobs = [(r, name) for r in requests for name in data["answers"].get(r, {})
+                if name not in data["grades"].get(r, {})]  # grade only what hasn't been graded
         random.Random(0).shuffle(jobs)  # mixes backends so the judge never sees them grouped
         for r, name in jobs:
             response = client.beta.messages.create(

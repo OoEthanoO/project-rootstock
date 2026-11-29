@@ -6,3 +6,5 @@ data/
 results/context-answers-*.json
 results/router-run.json
 .env
+finetune/adapters*/
+finetune/*.log

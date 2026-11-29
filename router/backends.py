@@ -41,10 +41,14 @@ def load_env() -> None:
             os.environ["ANTHROPIC_API_KEY"] = line.split("=", 1)[1].strip().strip('"').strip("'")
 
 
+ADAPTER = ROOT / "finetune/adapters"
+
+
 class LocalModel:
-    def __init__(self, model_id: str = LOCAL_MODEL):
+    def __init__(self, model_id: str = LOCAL_MODEL, adapter: Path | None = None):
+        """adapter: a LoRA adapter from milestone 4 (finetune/adapters), or None for the base model."""
         from mlx_lm import load
-        self.model, self.tokenizer = load(model_id)
+        self.model, self.tokenizer = load(model_id, adapter_path=str(adapter) if adapter else None)
 
     def generate(self, prompt: str, max_tokens: int = 400) -> str:
         from mlx_lm import stream_generate
