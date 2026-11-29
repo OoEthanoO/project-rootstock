@@ -1,0 +1,139 @@
+{
+  "machine": "Apple M2 Pro, 16 GB, macOS 27.2.1",
+  "mlx": "0.32.5",
+  "date": "2026-11-29 15:05",
+  "runs": [
+    {
+      "model": "mlx-community/Qwen2.5-0.5B-Instruct-4bit",
+      "load_s": 6.12,
+      "tasks": {
+        "short question": {
+          "prompt_tokens": 40,
+          "time_to_first_token_s": 0.107,
+          "prompt_tokens_per_s": 375.4,
+          "generated_tokens": 77,
+          "generation_tokens_per_s": 284.7,
+          "peak_memory_gb": 0.365,
+          "answer": "A GPU register is a data structure within the GPU that stores and manages the data of a particular operation. It is a specialized memory unit that is designed to be highly efficient for performing arithmetic and logical operations on data. The GPU register is responsible for managing the data flow and ensuring that the correct data is loaded and processed in the correct order for the GPU to execute the correct operation."
+        },
+        "long context": {
+          "prompt_tokens": 1542,
+          "time_to_first_token_s": 0.362,
+          "prompt_tokens_per_s": 4262.6,
+          "generated_tokens": 4,
+          "generation_tokens_per_s": 362.2,
+          "peak_memory_gb": 1.225,
+          "answer": "142"
+        },
+        "reasoning": {
+          "prompt_tokens": 56,
+          "time_to_first_token_s": 0.027,
+          "prompt_tokens_per_s": 2079.8,
+          "generated_tokens": 256,
+          "generation_tokens_per_s": 282.7,
+          "peak_memory_gb": 0.385,
+          "answer": "To determine the number of handshakes in a class of 16 students where each pair shakes hands once, we can use the formula for calculating combinations of \\( n \\) items taken \\( 2 \\) at a time, which is given by:\n\n\\[\n\\binom{n}{2} = \\frac{n(n-1)}{2}\n\\]\n\nIn this case, \\( n = 16 \\). So we need to calculate:\n\n\\[\n\\binom{16}{2} = \\frac{16 \\times 15}{2}\n\\]\n\nLet's calculate this step-by-step.\n\n\\[\n\\binom{16}{2} = \\frac{16 \\times 15}{2} = \\frac{240}{2} = 120\n\\]\n\nSo, there are 120 handshakes in a class of 16 students.\n\nTo verify, we can list out all the handshakes:\n\n1. Student A shakes hands with Student B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X"
+        }
+      }
+    },
+    {
+      "model": "mlx-community/Qwen2.5-1.5B-Instruct-4bit",
+      "load_s": 0.67,
+      "tasks": {
+        "short question": {
+          "prompt_tokens": 40,
+          "time_to_first_token_s": 0.06,
+          "prompt_tokens_per_s": 671.5,
+          "generated_tokens": 31,
+          "generation_tokens_per_s": 157.9,
+          "peak_memory_gb": 1.003,
+          "answer": "A GPU register stores data that a GPU can use to perform computations. It acts as a temporary storage location for information that the GPU needs to process."
+        },
+        "long context": {
+          "prompt_tokens": 1542,
+          "time_to_first_token_s": 1.09,
+          "prompt_tokens_per_s": 1415.9,
+          "generated_tokens": 4,
+          "generation_tokens_per_s": 182.7,
+          "peak_memory_gb": 1.816,
+          "answer": "142"
+        },
+        "reasoning": {
+          "prompt_tokens": 56,
+          "time_to_first_token_s": 0.063,
+          "prompt_tokens_per_s": 899.8,
+          "generated_tokens": 256,
+          "generation_tokens_per_s": 138.2,
+          "peak_memory_gb": 1.1,
+          "answer": "To determine the number of handshakes in a class where each pair of students shakes hands exactly once, we can use the concept of combinations. Specifically, we need to calculate the number of ways to choose 2 students out of 16 to shake hands.\n\nThis is a combination problem, where the order of selection does not matter. The formula for combinations is:\n\n\\[\nC(n, k) = \\frac{n!}{k!(n-k)!}\n\\]\n\nHere, \\( n \\) is the total number of students, which is 16, and \\( k \\) is the number of students to choose at a time, which is 2. Plugging in the values:\n\n\\[\nC(16, 2) = \\frac{16!}{2!(16-2)!} = \\frac{16!}{2! \\cdot 14!}\n\\]\n\nWe can simplify this by canceling out the \\( 14! \\) in the numerator and the denominator:\n\n\\[\nC(16, 2) = \\frac{16 \\times 15 \\times 14!}{2 \\times 1 \\times 14!} = \\frac{16 \\"
+        }
+      }
+    },
+    {
+      "model": "mlx-community/Qwen2.5-3B-Instruct-4bit",
+      "load_s": 23.68,
+      "tasks": {
+        "short question": {
+          "prompt_tokens": 40,
+          "time_to_first_token_s": 0.114,
+          "prompt_tokens_per_s": 353.5,
+          "generated_tokens": 45,
+          "generation_tokens_per_s": 89.4,
+          "peak_memory_gb": 1.942,
+          "answer": "A GPU register is a small piece of hardware that temporarily stores data or instructions for the Graphics Processing Unit (GPU), facilitating fast data transfer and processing between the CPU and the GPU, enabling more efficient rendering and computation tasks."
+        },
+        "long context": {
+          "prompt_tokens": 1542,
+          "time_to_first_token_s": 2.122,
+          "prompt_tokens_per_s": 726.9,
+          "generated_tokens": 4,
+          "generation_tokens_per_s": 106.3,
+          "peak_memory_gb": 2.476,
+          "answer": "142"
+        },
+        "reasoning": {
+          "prompt_tokens": 56,
+          "time_to_first_token_s": 0.116,
+          "prompt_tokens_per_s": 484.9,
+          "generated_tokens": 256,
+          "generation_tokens_per_s": 88.0,
+          "peak_memory_gb": 2.021,
+          "answer": "To determine the number of handshakes among 16 students where each pair of students shakes hands once, we need to calculate the number of ways to choose 2 students out of 16. This is a combination problem, specifically \"16 choose 2,\" which is denoted as \\( \\binom{16}{2} \\).\n\nThe formula for combinations is:\n\\[\n\\binom{n}{r} = = = \\frac{n!}{r!(n-r)!}\n\\]\nwhere \\( n \\) is the total number of items to choose from, \\( r \\) is the number of items to choose, and \\( ! \\) denotes factorial, which is the product of all positive integers up to that number.\n\nFor our problem, \\( n = 16 \\) and \\( r = 2 \\). Plugging these values into the combination formula, we get:\n\\[\n\\binom{16}{2} = = \\frac{16!}{2!(16-2)!} = \\frac{16!}{2! \\cdot 14!}\n\\]\n\nWe can simplify this by canceling out the \\( 14! \\) in the numerator and the denominator:\n\\[\n\\"
+        }
+      }
+    },
+    {
+      "model": "mlx-community/Qwen2.5-7B-Instruct-4bit",
+      "load_s": 53.37,
+      "tasks": {
+        "short question": {
+          "prompt_tokens": 40,
+          "time_to_first_token_s": 0.243,
+          "prompt_tokens_per_s": 165.3,
+          "generated_tokens": 63,
+          "generation_tokens_per_s": 43.1,
+          "peak_memory_gb": 4.484,
+          "answer": "A GPU register is a small block of storage within the GPU's memory hierarchy, used to hold data temporarily during the execution of a program or shader, allowing for quick access and processing of that data. It facilitates efficient data manipulation and storage close to the processing units, enhancing the performance of graphics and computational tasks."
+        },
+        "long context": {
+          "prompt_tokens": 1542,
+          "time_to_first_token_s": 4.726,
+          "prompt_tokens_per_s": 326.3,
+          "generated_tokens": 4,
+          "generation_tokens_per_s": 53.6,
+          "peak_memory_gb": 5.194,
+          "answer": "142"
+        },
+        "reasoning": {
+          "prompt_tokens": 56,
+          "time_to_first_token_s": 0.247,
+          "prompt_tokens_per_s": 227.5,
+          "generated_tokens": 256,
+          "generation_tokens_per_s": 42.0,
+          "peak_memory_gb": 4.532,
+          "answer": "To determine the number of handshakes in a class of 16 students where each pair of students shakes hands once, we can use the concept of combinations. Specifically, we need to find the number of ways to choose 2 students out of 16 to shake hands.\n\nThe number of ways to choose 2 students out of 16 is given by the combination formula:\n\n\\[\n\\binom{n}{k} = \\frac{n!}{k!(n-k)!}\n\\]\n\nwhere \\( n \\) is the total number of students, \\( k \\) is the number of students to choose, and \\( ! \\) denotes factorial. In this case, \\( n = 16 \\) and \\( k = 2 \\).\n\nSo, we calculate:\n\n\\[\n\\binom{16}{2} = \\frac{16!}{2!(16-2)!} = \\frac{16!}{2! \\cdot 14!}\n\\]\n\nWe can simplify this by canceling out the \\( 14! \\) in the numerator and the denominator:\n\n\\[\n\\binom{16}{2} = \\frac{16 \\times 15 \\times 14!}{"
+        }
+      }
+    }
+  ]
+}

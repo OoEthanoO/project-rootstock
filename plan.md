@@ -1,0 +1,40 @@
+# Project Rootstock: the miniature
+
+**Founder:** Ethan. **Hardware:** MacBook Pro, M2 Pro, 16 GB.
+
+The pitch (`project.md`) is Apple-scale: Apple's own models, designed for its silicon, with private personal context, and the rented model made swappable and then retired. The miniature builds the same three layers on one Mac and measures them. The headline result is **the share of real requests answered on the device, privately, at acceptable quality**.
+
+## The three layers
+
+| Pitch layer | The miniature | What it proves |
+|---|---|---|
+| A model family built for the hardware | A small open model (about 0.5–3B parameters) run and fine-tuned on Apple silicon with MLX, quantized to fit in memory; later, one hot kernel written in Metal by hand (Bare Metal Bard's lessons, moved from CUDA to Apple's GPU) | How fast and how small a useful model can be on an M2 Pro: tokens per second, memory, quality |
+| A personal context layer | An on-device index of your own data (notes, files, YanReminders tasks, calendar), with embeddings computed locally; nothing leaves the Mac | Answers that need *your* context, which a cloud model can't have |
+| A swappable architecture | A router behind one interface: local model, Apple's on-device Foundation Models, or a cloud model; it decides per request and logs why | The dependency becomes a measured, shrinking share instead of a fixed one |
+
+## The scorecard (the same as the pitch's)
+
+1. **Share answered on device:** the percentage of a fixed set of real requests that never leave the Mac.
+2. **Quality:** each answer graded on the same set against the cloud model's answer.
+3. **Latency and memory:** time to the first token, tokens per second, peak memory.
+4. **Privacy:** what data a request needed, and whether any of it left the Mac (should be none for on-device answers).
+
+## Milestones
+
+1. **Baseline.** *(Done 2026-11-29 except the requests, which are drafted for review: `results/findings-milestone-1.md`.)* Install MLX; run a 4-bit small model on the Mac; record tokens per second and memory. Write 50 real requests from your own life (school, YanLearn, robotics), half of which need personal context.
+2. **Context layer.** Index a folder of your own notes and your reminders locally; answer the context half of the requests with retrieval + the local model; grade them.
+3. **Router.** One interface over local model / Apple Foundation Models / cloud; a simple rule first (needs personal data → stay local; long reasoning → cloud), then measure the scorecard.
+4. **Built for the hardware.** Fine-tune the small model (LoRA in MLX) on the requests it got wrong; then write one Metal kernel (matrix multiply, as in Bare Metal Bard) and compare it with MLX's.
+5. **Retire the dependency.** Re-run the scorecard after each improvement; plot the on-device share going up over time. That chart is the project's result.
+
+## Decisions (2026-11-29, delegated to me by the founder)
+
+- **What it's for:** a portfolio piece and interview material first, then the material for the "On-Device AI & Foundation Models" course. Not a product for now.
+- **Time:** about 3 hours a week in December, about 1 a week in January and February, more from March.
+- **The "rented" stand-in:** Claude, through its API, from milestone 3 on.
+
+## Setup
+
+- `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`
+- Models download into `.hf/` (set `HF_HOME=$PWD/.hf`); neither `.venv` nor `.hf` is committed.
+- Milestone 1: `.venv/bin/python bench/baseline.py` writes `results/baseline.md` and `.json`.
