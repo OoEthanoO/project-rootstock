@@ -1,0 +1,136 @@
+{
+ "device": "Apple M2 Pro (19-core GPU)",
+ "mlx": "0.32.5",
+ "dtype": "float32",
+ "sizes": {
+  "1024": {
+   "mlx matmul": {
+    "ms": 1.653,
+    "gflops": 1299,
+    "share_of_mlx": 1.0
+   },
+   "v1 naive": {
+    "ms": 3.194,
+    "gflops": 672,
+    "relative_error": 0.0,
+    "share_of_mlx": 0.517
+   },
+   "v2 tiled": {
+    "ms": 3.404,
+    "gflops": 631,
+    "relative_error": 0.0,
+    "share_of_mlx": 0.486
+   },
+   "v3 register": {
+    "ms": 1.338,
+    "gflops": 1604,
+    "relative_error": 0.0,
+    "share_of_mlx": 1.235
+   },
+   "v4 simdgroup": {
+    "ms": 8.148,
+    "gflops": 264,
+    "relative_error": 0.0,
+    "share_of_mlx": 0.203
+   },
+   "v5 simdgroup+tg": {
+    "ms": 3.475,
+    "gflops": 618,
+    "relative_error": 0.0,
+    "share_of_mlx": 0.476
+   },
+   "v6 unrolled": {
+    "ms": 0.879,
+    "gflops": 2442,
+    "relative_error": 0.0,
+    "share_of_mlx": 1.88
+   }
+  },
+  "2048": {
+   "mlx matmul": {
+    "ms": 4.121,
+    "gflops": 4169,
+    "share_of_mlx": 1.0
+   },
+   "v1 naive": {
+    "ms": 21.544,
+    "gflops": 797,
+    "relative_error": 0.0,
+    "share_of_mlx": 0.191
+   },
+   "v2 tiled": {
+    "ms": 25.428,
+    "gflops": 676,
+    "relative_error": 0.0,
+    "share_of_mlx": 0.162
+   },
+   "v3 register": {
+    "ms": 9.789,
+    "gflops": 1755,
+    "relative_error": 0.0,
+    "share_of_mlx": 0.421
+   },
+   "v4 simdgroup": {
+    "ms": 71.197,
+    "gflops": 241,
+    "relative_error": 0.0,
+    "share_of_mlx": 0.058
+   },
+   "v5 simdgroup+tg": {
+    "ms": 27.678,
+    "gflops": 621,
+    "relative_error": 0.0,
+    "share_of_mlx": 0.149
+   },
+   "v6 unrolled": {
+    "ms": 5.147,
+    "gflops": 3338,
+    "relative_error": 0.0,
+    "share_of_mlx": 0.801
+   }
+  },
+  "4096": {
+   "mlx matmul": {
+    "ms": 31.486,
+    "gflops": 4365,
+    "share_of_mlx": 1.0
+   },
+   "v1 naive": {
+    "ms": 192.33,
+    "gflops": 715,
+    "relative_error": 0.0,
+    "share_of_mlx": 0.164
+   },
+   "v2 tiled": {
+    "ms": 203.864,
+    "gflops": 674,
+    "relative_error": 0.0,
+    "share_of_mlx": 0.154
+   },
+   "v3 register": {
+    "ms": 81.964,
+    "gflops": 1677,
+    "relative_error": 0.0,
+    "share_of_mlx": 0.384
+   },
+   "v4 simdgroup": {
+    "ms": 555.996,
+    "gflops": 247,
+    "relative_error": 0.0,
+    "share_of_mlx": 0.057
+   },
+   "v5 simdgroup+tg": {
+    "ms": 243.248,
+    "gflops": 565,
+    "relative_error": 0.0,
+    "share_of_mlx": 0.129
+   },
+   "v6 unrolled": {
+    "ms": 47.742,
+    "gflops": 2879,
+    "relative_error": 0.0,
+    "share_of_mlx": 0.66
+   }
+  }
+ }
+}
