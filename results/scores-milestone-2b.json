@@ -1,0 +1,5 @@
+{"date": "2026-11-29", "questions": 25,
+ "3B_v1": {"reminders_avg": 0.55, "reminders_full": 7, "notes_found": 9, "notes_found_and_answered": 9, "median_s": 1.11},
+ "3B_v2": {"reminders_avg": 0.91, "reminders_full": 12, "notes_found": 10, "notes_found_and_answered": 10, "median_s": 1.33},
+ "7B_v1": {"reminders_avg": 0.64, "reminders_full": 8, "notes_found": 9, "notes_found_and_answered": 8, "median_s": 2.59},
+ "7B_v2": {"reminders_avg": 0.94, "reminders_full": 12, "notes_found": 10, "notes_found_and_answered": 9, "median_s": 3.39}}

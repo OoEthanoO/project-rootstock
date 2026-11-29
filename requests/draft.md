@@ -6,31 +6,33 @@ Edit freely: replace any line that isn't something you'd really ask.
 
 ## Personal context (P)
 
-1. When is the first class of my CCC Prep course, and what day of the week does it run?
-2. What's due for me in the next three days?
-3. Which reminders have I marked high priority?
-4. What did I score on my last physics mock, and what were my weak spots?
-5. What room does the coding club meet in, and at what time?
-6. Which coding club lesson is next, and what game does it build?
-7. How many hours has YanLearn taught so far, and how much has it raised for SickKids?
-8. When is the U of T early consideration deadline, and what's still left to submit?
-9. What are my two reasons for choosing U of T?
-10. Which stories did I plan to use for which interview questions?
-11. What's the catapult's "down" position again: wound or released?
-12. Which port is the transfer motor on in the robot's hardware map?
-13. What did I decide about the MacBook money plan, and how much have I saved?
-14. When does the Python Level 2 course start, and how many students are enrolled?
-15. What's left to do on my math IA before the final draft?
-16. Which UT Austin essays are final, and what do I still need to upload?
-17. What's my next Gentoo Robotics competition, and what do we still need to fix?
-18. What did my editor say was wrong with my U of T interview answers?
-19. Which of my projects use Apple silicon, and what did each one measure?
-20. What were the 1.2%-to-95% steps in Bare Metal Bard?
-21. Summarise what I worked on this week, from my notes.
-22. What did Jiayang suggest for Finprint's call-type detection?
-23. What's the Wi-Fi problem with YanVPN at home, and is it fixed?
-24. Which of my apps are waiting on an App Store review?
-25. What should I study tonight, given what's due this week?
+Rewritten 2026-11-29 to ask what Ethan's notes and reminders can actually answer. Questions 1-15 are about reminders: their answers come from due dates, priorities and completion dates, so they are marked exactly (the key is computed from `data/reminders.jsonl` as of 2026-11-29). Questions 16-25 are about notes: they are marked on whether search finds the right note (the key is the note's title), so marking never needs the note's text.
+
+1. What's due for me in the next three days?
+2. When is my acids and bases test?
+3. When is the Bolton qualifier?
+4. Which of my application deadlines are in January?
+5. Which high-priority reminders are due before Christmas?
+6. When is the first class of my Python intermediate course?
+7. When is my math IA final draft due?
+8. What did I finish yesterday?
+9. Which YanLearn tasks are still open?
+10. When is the CCC?
+11. Which interviews do I still have, and when?
+12. What's due next week?
+13. When is the Schulich Leader Scholarship due?
+14. When is the North Scarborough qualifier?
+15. Have I finished my University of Toronto interview?
+16. What did we change on the robot on competition morning?
+17. What's on my upgrade list?
+18. Which universities did I list with probabilities?
+19. What did I write down about models that run locally?
+20. What's in my jot notes to bring up?
+21. What time am I planning to wake up?
+22. What's in my note about school?
+23. What's the Death of a Salesman mini-assignment?
+24. What did I write about buffers?
+25. When did I get my laptop?
 
 ## General (G)
 

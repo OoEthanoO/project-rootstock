@@ -6,7 +6,11 @@ the answer with the titles of the passages it was shown. The passages
 themselves stay in data/ (not committed); results/context-answers.json holds
 only requests, answers, source titles and timings.
 
-    .venv/bin/python context/answer.py [model]
+    .venv/bin/python context/answer.py [model] [v1|v2]
+
+v1: keyword search (BM25) only. v2: the reminders tool for time and status
+questions, plus hybrid search (keywords + local embeddings, recency, saved AI
+chats marked).
 """
 
 import json
@@ -21,9 +25,11 @@ from mlx_lm import load, stream_generate
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from search import BM25, load_passages  # noqa: E402
+import reminders_tool  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 MODEL = sys.argv[1] if len(sys.argv) > 1 else "mlx-community/Qwen2.5-3B-Instruct-4bit"
+MODE = sys.argv[2] if len(sys.argv) > 2 else "v1"
 TOP_K = 5
 
 
@@ -33,27 +39,36 @@ def personal_requests() -> list[str]:
     return [re.sub(r"^\d+\.\s*", "", line).strip() for line in section.splitlines() if re.match(r"^\d+\.", line)]
 
 
-def prompt_for(request: str, passages) -> str:
-    context = "\n\n".join(
-        f"[{i + 1}] ({p.source}, {p.when}) {p.title}\n{p.text}" for i, (_, p) in enumerate(passages)
-    )
+def prompt_for(request: str, passages, tool_result: str | None = None, label=lambda p: p.source) -> str:
+    blocks = [f"[{i + 1}] ({label(p)}, {p.when}) {p.title}\n{p.text}" for i, (_, p) in enumerate(passages)]
+    if tool_result:
+        blocks.insert(0, f"[reminders list]\n{tool_result}")
+    context = "\n\n".join(blocks)
     return (
         f"Today is {date.today():%A, %B %d, %Y}. You answer questions about the user's own notes and reminders.\n"
         "Use ONLY the passages below. If they do not contain the answer, say \"I can't find that in your notes.\"\n"
-        "Answer in at most three sentences.\n\n"
+        "A [reminders list] block, when there is one, is exact and complete: answer from it first and name every item in it.\n"
+        "Otherwise answer in at most three sentences.\n\n"
         f"{context}\n\nQuestion: {request}"
     )
 
 
 def main() -> None:
-    index = BM25(load_passages())
+    if MODE == "v2":
+        from search2 import HybridSearch
+        index = HybridSearch()
+        label = index.label
+    else:
+        index = BM25(load_passages())
+        label = lambda p: p.source  # noqa: E731
     model, tokenizer = load(MODEL)
     results = []
     for request in personal_requests():
         t0 = time.perf_counter()
         found = index.search(request, TOP_K)
+        tool_result = reminders_tool.query(request) if MODE == "v2" else None
         search_ms = (time.perf_counter() - t0) * 1000
-        chat = tokenizer.apply_chat_template([{"role": "user", "content": prompt_for(request, found)}], add_generation_prompt=True)
+        chat = tokenizer.apply_chat_template([{"role": "user", "content": prompt_for(request, found, tool_result, label)}], add_generation_prompt=True)
         start = time.perf_counter()
         answer, first, last = "", None, None
         for response in stream_generate(model, tokenizer, chat, max_tokens=200):
@@ -64,7 +79,7 @@ def main() -> None:
         results.append({
             "request": request,
             "answer": answer.strip(),
-            "sources": [f"{p.source}: {p.title}" for _, p in found],
+            "sources": ([f"tool: {tool_result.splitlines()[0]}"] if tool_result else []) + [f"{p.source}: {p.title}" for _, p in found],
             "search_ms": round(search_ms, 1),
             "prompt_tokens": last.prompt_tokens,
             "time_to_first_token_s": round(first, 2),
@@ -72,8 +87,8 @@ def main() -> None:
         })
         print(f"{len(results):2d}. {request[:60]} -> {round(time.perf_counter() - t0, 1)} s", flush=True)
     name = MODEL.split("/")[1]
-    out = ROOT / "results" / f"context-answers-{name}.json"
-    out.write_text(json.dumps({"model": MODEL, "date": f"{date.today()}", "top_k": TOP_K, "results": results}, indent=2, ensure_ascii=False))
+    out = ROOT / "results" / f"context-answers-{name}-{MODE}.json"
+    out.write_text(json.dumps({"model": MODEL, "mode": MODE, "date": f"{date.today()}", "top_k": TOP_K, "results": results}, indent=2, ensure_ascii=False))
     print(f"-> {out}")
     del model
     mx.clear_cache()
