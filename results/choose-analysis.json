@@ -1,0 +1,135 @@
+{
+ "calibration_questions": 100,
+ "calibration": {
+  "always 3B": {
+   "mean": 3.43,
+   "good": 56,
+   "3B_share": 1.0
+  },
+  "always Apple": {
+   "mean": 3.41,
+   "good": 50,
+   "3B_share": 0.0
+  },
+  "neighbours k=3": {
+   "mean": 3.5,
+   "good": 57,
+   "3B_share": 0.63
+  },
+  "neighbours k=5": {
+   "mean": 3.51,
+   "good": 57,
+   "3B_share": 0.61
+  },
+  "neighbours k=9": {
+   "mean": 3.54,
+   "good": 58,
+   "3B_share": 0.6
+  },
+  "neighbours k=15": {
+   "mean": 3.57,
+   "good": 58,
+   "3B_share": 0.61
+  },
+  "confidence >= -2.5": {
+   "mean": 3.43,
+   "good": 56,
+   "3B_share": 1.0
+  },
+  "confidence >= -2.0": {
+   "mean": 3.43,
+   "good": 56,
+   "3B_share": 0.97
+  },
+  "confidence >= -1.5": {
+   "mean": 3.39,
+   "good": 51,
+   "3B_share": 0.6
+  },
+  "confidence >= -1.2": {
+   "mean": 3.45,
+   "good": 54,
+   "3B_share": 0.39
+  },
+  "confidence >= -0.8": {
+   "mean": 3.43,
+   "good": 51,
+   "3B_share": 0.11
+  },
+  "neighbours k=5 + confidence -2.0": {
+   "mean": 3.51,
+   "good": 57,
+   "3B_share": 0.61
+  },
+  "neighbours k=5 + confidence -1.5": {
+   "mean": 3.52,
+   "good": 58,
+   "3B_share": 0.58
+  },
+  "neighbours k=9 + confidence -2.0": {
+   "mean": 3.54,
+   "good": 58,
+   "3B_share": 0.6
+  },
+  "neighbours k=9 + confidence -1.5": {
+   "mean": 3.54,
+   "good": 58,
+   "3B_share": 0.6
+  },
+  "oracle (best of the two, known in hindsight)": {
+   "mean": 3.71,
+   "good": 65,
+   "3B_share": 0.8
+  }
+ },
+ "chosen_method": "neighbours k=15",
+ "test": {
+  "chosen": {
+   "mean": 3.24,
+   "good": 11,
+   "3B_share": 0.56
+  },
+  "always 3B": {
+   "mean": 3.4,
+   "good": 12,
+   "3B_share": 1.0
+  },
+  "always Apple": {
+   "mean": 3.44,
+   "good": 13,
+   "3B_share": 0.0
+  },
+  "oracle": {
+   "mean": 3.88,
+   "good": 18,
+   "3B_share": 0.64
+  }
+ },
+ "test_picks": {
+  "Explain how a GPU hides memory latency with many threads.": "3B",
+  "What's the difference between LoRA fine-tuning and full fine-tuning?": "Apple",
+  "Derive the moment of inertia of a uniform rod about its end.": "Apple",
+  "Why does an adiabatic expansion cool a gas?": "Apple",
+  "How many handshakes happen among 16 people, each shaking hands once?": "3B",
+  "What is the pKa of ethanoic acid, and what does it mean?": "3B",
+  "Explain SQL injection and how parameterised queries prevent it.": "3B",
+  "What's the time complexity of Dijkstra's algorithm with a binary heap?": "3B",
+  "Write a Python function that checks whether a string is a palindrome.": "3B",
+  "Explain what a 4-bit quantised model is, in two sentences.": "3B",
+  "Summarise the main themes of Death of a Salesman in three bullet points.": "3B",
+  "Estimate how many cups of coffee Toronto drinks in a day.": "Apple",
+  "What's the efficiency limit of a heat engine between 600 K and 300 K?": "Apple",
+  "Explain the difference between TCP and UDP.": "3B",
+  "Give me three practice questions on related rates.": "Apple",
+  "What does a Kalman filter do, in plain words?": "3B",
+  "Translate \"where is the library?\" into French.": "3B",
+  "What is the derivative of x^x?": "Apple",
+  "Explain how binary search works to a ten-year-old.": "Apple",
+  "Write a regex that matches a Canadian postal code.": "3B",
+  "What causes the seasons on Earth?": "Apple",
+  "Compare MLX and PyTorch for running models on a Mac.": "3B",
+  "What's a good way to structure a two-minute interview answer?": "Apple",
+  "How does public-key cryptography let two strangers share a secret?": "3B",
+  "Give me a 20-minute warm-up for a programming contest.": "Apple"
+ }
+}

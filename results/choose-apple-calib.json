@@ -1,0 +1,502 @@
+{
+ "What's the difference between a permutation and a combination?": {
+  "text": "A permutation considers the order of elements, while a combination does not. For example, selecting 2 students from 3 (e.g., Alice and Bob) is a combination, but arranging them (Alice first, Bob second) is a permutation.",
+  "seconds": 2.77,
+  "grade": 4
+ },
+ "Can you walk me through how to calculate the final pressure of a gas if 2.0 L at 100 kPa is compressed to 0.5 L at constant temperature?": {
+  "text": "Use Boyle’s Law: \\( P_1 V_1 = P_2 V_2 \\).\n\nGiven:\n- \\( P_1 = 100 \\, \\text{kPa} \\)\n- \\( V_1 = 2.0 \\, \\text{L} \\)\n- \\( V_2 = 0.5 \\, \\text{L} \\)\n\nSolve for \\( P_2 \\):\n\\[\nP_2 = \\frac{P_1 V_1}{V_2} = \\frac{100 \\, \\text{kPa} \\times 2.0 \\, \\text{L}}{0.5 \\, \\text{L}} = 400 \\, \\text{kPa}\n\\]\n\nFinal pressure: \\( 400 \\, \\text{kPa} \\).",
+  "seconds": 3.1,
+  "grade": 5
+ },
+ "What should I wear to a part-time job interview at a coffee shop?": {
+  "text": "Wear professional yet comfortable attire. A tailored blazer or button-down shirt with dress pants or a knee-length skirt is appropriate. Pair with clean, neutral shoes. Avoid overly casual or overly formal clothing. If unsure, opt for a conservative outfit that conveys reliability and attention to detail.",
+  "seconds": 1.65,
+  "grade": 3
+ },
+ "How does the TCP three-way handshake work, and why does it need three steps instead of two?": {
+  "text": "The TCP three-way handshake establishes a reliable connection by synchronizing sequence numbers and acknowledgments. Here’s how it works:\n\n1. **Client sends a SYN (Synchronize) packet**: Initiates connection and includes a sequence number.\n2. **Server replies with SYN+ACK (Synchronize+Acknowledge)**: Confirms receipt and acknowledges the client’s sequence number.\n3. **Client sends ACK (Acknowledge)**: Confirms receipt of the server’s response.\n\nIt uses three steps instead of two to ensure both parties agree on the sequence number and confirm the handshake, preventing data loss and ensuring order in data transmission.",
+  "seconds": 3.14,
+  "grade": 3
+ },
+ "Why is Atticus Finch considered a moral center in To Kill a Mockingbird, and do modern critics still see him that way?": {
+  "text": "Atticus Finch is seen as a moral center in *To Kill a Mockingbird* because he embodies integrity, justice, and empathy, consistently defending equality and challenging prejudice. His calm, principled stance and commitment to teaching his children moral values make him a guiding figure.\n\nModern critics largely agree with this view, though some note that his portrayal can seem outdated or idealized. Many still view him as a powerful symbol of ethical leadership and the importance of standing up for what is right, especially in discussions of racial injustice.",
+  "seconds": 2.84,
+  "grade": 3
+ },
+ "Do I need to know calculus and linear algebra to get into machine learning, or can I start without them?": {
+  "text": "You can start learning machine learning without needing calculus or linear algebra. Many introductory resources cover the necessary concepts with a focus on programming and data. However, a basic understanding of linear algebra can help, especially for understanding algorithms and model training. Calculus is less critical for beginners but may be useful for advanced topics.",
+  "seconds": 1.71,
+  "grade": 4
+ },
+ "Why is the pH at the equivalence point not 7 when you titrate a weak acid with a strong base?": {
+  "text": "At the equivalence point, the pH is not 7 when titrating a weak acid with a strong base because the weak acid and its conjugate base coexist. The conjugate base from the weak acid hydrolyzes in water, producing hydroxide ions (\\( \\text{OH}^- \\)). This increases the pH above 7. If the weak acid were a strong acid, the conjugate base would not hydrolyze, and the pH would equal 7.",
+  "seconds": 1.96,
+  "grade": 3
+ },
+ "Why does my game run at a higher frame rate when I lower the resolution?": {
+  "text": "Lowering the resolution reduces the number of pixels the GPU needs to render, freeing up processing power. This allows the game to process frames faster, resulting in a higher frame rate.",
+  "seconds": 1.11,
+  "grade": 4
+ },
+ "Can you write a Python function that finds the largest number in a list without using max()?": {
+  "text": "```python\ndef find_largest(numbers):\n    if not numbers:\n        return None\n    largest = numbers[0]\n    for num in numbers[1:]:\n        if num > largest:\n            largest = num\n    return largest\n```",
+  "seconds": 1.08,
+  "grade": 5
+ },
+ "Can you show me step by step how to integrate x·e^x using integration by parts?": {
+  "text": "To integrate \\( x \\cdot e^x \\) using integration by parts, use the formula:\n\n\\[\n\\int u \\, dv = uv - \\int v \\, du\n\\]\n\n1. Let \\( u = x \\), so \\( du = dx \\).  \n2. Let \\( dv = e^x \\, dx \\), so \\( v = e^x \\).  \n\nApply the formula:\n\n\\[\n\\int x \\cdot e^x \\, dx = x \\cdot e^x - \\int e^x \\, dx\n\\]\n\n3. Integrate \\( \\int e^x \\, dx = e^x \\).  \n\nResult:\n\n\\[\nx \\cdot e^x - e^x + C = (x - 1) \\cdot e^x + C\n\\]",
+  "seconds": 2.98,
+  "grade": 5
+ },
+ "Why does Orwell end Nineteen Eighty-Four with Winston loving Big Brother?": {
+  "text": "Orwell ends *Nineteen Eighty-Four* with Winston loving Big Brother to emphasize the psychological manipulation of totalitarian regimes. By portraying Winston’s acceptance of love for Big Brother, Orwell highlights how love is redefined to serve oppressive ideologies. This conclusion underscores the theme of individuality being eroded, illustrating that even personal desires are controlled by the state. The ambiguous nature of Winston’s love suggests that true freedom is unattainable under such systems.",
+  "seconds": 2.68,
+  "grade": 3
+ },
+ "Why does my Wi-Fi get slower when lots of people in my house are using it at the same time?": {
+  "text": "Your Wi-Fi slows down when multiple devices use it simultaneously because the signal is shared among them, leading to congestion. Each device consumes bandwidth, and when many devices are active at once, the available data capacity is reduced. This is especially common in homes with older routers or limited wireless signals.",
+  "seconds": 1.64,
+  "grade": 4
+ },
+ "Can you write a short CUDA program that adds two vectors together and explain each part?": {
+  "text": "```cuda\n#include <cublas.h>\n\n__global__ void vectorAdd(float *a, float *b, float *c, int n) {\n    int idx = blockIdx.x * blockDim.x + threadIdx.x;\n    if (idx < n) {\n        c[idx] = a[idx] + b[idx];\n    }\n}\n\nint main() {\n    int n = 1000;\n    float a[n], b[n], c[n];\n\n    // Initialize vectors\n    for (int i = 0; i < n; ++i) {\n        a[i] = static_cast<float>(i);\n        b[i] = static_cast<float>(i * 2);\n    }\n\n    // Launch kernel\n    vectorAdd<<<1, 64>>>(a, b, c, n);\n\n    // Output result\n    for (int i = 0; i < n; ++i) {\n        std::cout << c[i] << \" \";\n    }\n    return 0;\n}\n```\n\n**Explanation:**\n- `vectorAdd`: Kernel that adds corresponding elements of vectors `a` and `b` into `c`.\n  - `blockIdx.x * blockDim.x + threadIdx.x`: Index calculation.\n  - `if (idx < n)`: Avoids accessing out-of-bounds.\n- `main`: Initializes vectors, launches the kernel, and prints results.\n- `<<<1, 64>>>`: 1 thread-block with 64 threads.\n- `cublas.h`: Include for CUDA library.",
+  "seconds": 7.14,
+  "grade": 2
+ },
+ "Could you write a Python function that calculates the final velocities of two objects after a one-dimensional elastic collision?": {
+  "text": "```python\ndef elastic_collision(m1, v1, m2, v2):\n    # Calculate final velocities\n    v1_final = ((m1 - m2) * v1 + 2 * m2 * v2) / (m1 + m2)\n    v2_final = ((m2 - m1) * v2 + 2 * m1 * v1) / (m1 + m2)\n    return v1_final, v2_final\n\n# Example usage:\n# m1 = 2, v1 = 3, m2 = 3, v2 = 1\n# v1_final, v2_final = elastic_collision(2, 3, 3, 1)\n# print(v1_final, v2_final)\n```",
+  "seconds": 3.16,
+  "grade": 5
+ },
+ "How much work is done when I push a 10 kg box 5 m across a floor with a 40 N force at 30° below the horizontal?": {
+  "text": "Work is calculated as \\( W = F \\cdot d \\cdot \\cos(\\theta) \\), where \\( F \\) is the force, \\( d \\) is the displacement, and \\( \\theta \\) is the angle with the direction of displacement.\n\nHere:\n- \\( F = 40 \\, \\text{N} \\)\n- \\( d = 5 \\, \\text{m} \\)\n- \\( \\theta = 30^\\circ \\)\n\nThe horizontal component of the force is \\( F_x = 40 \\cdot \\cos(30^\\circ) = 40 \\cdot \\frac{\\sqrt{3}}{2} \\approx 34.64 \\, \\text{N} \\).\n\nWork done:\n\\[ W = 34.64 \\cdot 5 \\approx 173.2 \\, \\text{J} \\]\n\nApproximately 173 J of work is done.",
+  "seconds": 3.34,
+  "grade": 5
+ },
+ "Are regular expressions related to the \"regular languages\" I might learn about in computer science theory?": {
+  "text": "Yes. Regular expressions are related to \"regular languages\" in computer science theory. Both are used to define patterns for data processing, but regular expressions are a practical tool for recognizing sequences of characters that belong to regular languages.",
+  "seconds": 1.16,
+  "grade": 3
+ },
+ "Can you write a simple frequency analysis program in Python to help crack a substitution cipher?": {
+  "text": "```python\nfrom collections import Counter\nimport string\n\ndef frequency_analysis(text):\n    # Normalize text: lowercase and remove non-alphabetic characters\n    text = text.lower().translate(str.maketrans('', '', string.punctuation + string.digits + ' '))\n    # Count character frequencies\n    counts = Counter(text)\n    # Sort by frequency (descending)\n    sorted_counts = sorted(counts.items(), key=lambda x: x[1], reverse=True)\n    # Return most common characters\n    return [char for char, _ in sorted_counts[:10]]\n\n# Example usage\ntext = \"HELLO WORLD\"\nprint(frequency_analysis(text))\n```",
+  "seconds": 3.03,
+  "grade": 3
+ },
+ "What does the \"def\" keyword do in Python?": {
+  "text": "The `def` keyword in Python defines a function.",
+  "seconds": 0.54,
+  "grade": 4
+ },
+ "Is the composition of two functions commutative?": {
+  "text": "Yes, the composition of two functions is commutative.",
+  "seconds": 0.5,
+  "grade": 1
+ },
+ "Can you walk me through the birthday problem and explain why only 23 people are needed for a better than 50% chance of a shared birthday?": {
+  "text": "The birthday problem calculates the probability of shared birthdays in a group. For 23 people, the probability of at least two sharing a birthday exceeds 50%.\n\nHere’s the breakdown:\n1. Probability no shared birthday in 23 people:  \n   \\( 365 - 1 \\times \\frac{364}{365} \\times \\cdots \\times \\frac{365 - 22}{365} \\)\n2. Calculate:  \n   \\( \\approx 0.507 \\)\n\nThis means the probability of at least one shared birthday is:  \n\\( 1 - 0.507 = 0.493 \\)\n\nWait—let’s correct the calculation. The correct probability is:  \n\\( 1 - (365 - 1) \\times \\frac{364}{365} \\times \\cdots \\times \\frac{365 - 22}{365} \\approx 0.507 \\)\n\nThus, the probability of at least one shared birthday is approximately 50.7%, so 23 people are needed for a better-than-50% chance.",
+  "seconds": 4.76,
+  "grade": 2
+ },
+ "Can you write a short program that calculates pH from any given hydrogen ion concentration and tells me if it's acidic, basic, or neutral?": {
+  "text": "```swift\nimport Foundation\n\nfunc calculatePH(hionConcentration: Double) -> (pH: Double, isAcidic: Bool) {\n    let ph = -log10(hionConcentration)\n    let isAcidic = hionConcentration < 1e-7\n    return (ph, isAcidic)\n}\n\n// Example usage\nlet concentration = 1e-3 // Example value\nlet result = calculatePH(hionConcentration: concentration)\nprint(\"pH: \\(result.ph), \\(result.isAcidic ? \"acidic\" : \"basic\") or neutral\")\n```",
+  "seconds": 2.74,
+  "grade": 2
+ },
+ "What's the best way to study for math compared to studying for English?": {
+  "text": "The best study approach for math and English depends on personal learning styles and goals. For math:\n\n- **Practice problems** regularly to build intuition and problem-solving skills.\n- **Review concepts** and seek clarification when stuck.\n- **Use visual aids** (e.g., diagrams, videos) for complex topics.\n\nFor English:\n\n- **Read widely** to enhance vocabulary and comprehension.\n- **Analyze texts** by breaking down structures and themes.\n- **Practice writing** to refine expression and style.\n\nBoth subjects benefit from structured time management, active engagement, and feedback. Tailor methods to your preferences and needs.",
+  "seconds": 2.9,
+  "grade": 4
+ },
+ "What does *args mean in a function definition?": {
+  "text": "*args is a parameter in a function definition that accepts a variable number of positional arguments.",
+  "seconds": 0.62,
+  "grade": 4
+ },
+ "What's a conjugate base?": {
+  "text": "A conjugate base is a substance formed when an acid donates a proton (H⁺).",
+  "seconds": 0.68,
+  "grade": 4
+ },
+ "Why does water boil at a lower temperature on top of a mountain?": {
+  "text": "Water boils at a lower temperature on top of a mountain because atmospheric pressure is lower at higher altitudes. Boiling occurs when a liquid's vapor pressure equals the surrounding air pressure. Since there is less air pressure at the top of a mountain, water requires a lower temperature to reach this balance.",
+  "seconds": 1.47,
+  "grade": 5
+ },
+ "What does \"nanometer\" mean when people say a chip is made on a 3nm process?": {
+  "text": "A \"nanometer\" (nm) refers to the scale of a semiconductor process. When a chip is made on a 3nm process, it means the manufacturing process is capable of producing transistors and other components at a size of 3 nanometers. This indicates a higher level of miniaturization, which generally improves performance and energy efficiency.",
+  "seconds": 1.64,
+  "grade": 2
+ },
+ "How do I calculate the moment of inertia of a solid disc about its central axis, and where does the ½MR² come from?": {
+  "text": "To calculate the moment of inertia of a solid disc about its central axis, use the formula:\n\n\\[ I = \\frac{1}{2}MR^2 \\]\n\nHere’s where \\(\\frac{1}{2}MR^2\\) comes from:\n\n1. **Consider infinitesimal mass elements** in the disc.\n2. The moment of inertia \\( dI \\) for a thin ring of radius \\( r \\) and thickness \\( dr \\) is:\n   \\[\n   dI = r^2 \\cdot dm\n   \\]\n3. The mass element \\( dm \\) is:\n   \\[\n   dm = \\sigma \\cdot \\text{Area} = \\sigma \\cdot 2\\pi r \\, dr\n   \\]\n   where \\(\\sigma\\) is the surface density.\n4. Substitute \\( dm \\) into \\( dI \\):\n   \\[\n   dI = r^2 \\cdot \\sigma \\cdot 2\\pi r \\, dr = 2\\pi \\sigma \\cdot r^3 \\, dr\n   \\]\n5. Integrate from \\( 0 \\) to \\( R \\):\n   \\[\n   I = \\int_0^R 2\\pi \\sigma r^3 \\, dr = 2\\pi \\sigma \\left[\\frac{r^4}{4}\\right]_0^R = 2\\pi \\sigma \\frac{R^4}{4}\n   \\]\n6. The surface density \\(\\sigma\\) is related to the total mass \\( M \\) and area \\( \\pi R^2 \\):\n   \\[\n   \\sigma = \\frac{M}{\\pi R^2}\n   \\]\n7. Substitute \\(\\sigma\\) into \\( I \\):\n   \\[\n   I = 2\\pi \\left(\\frac{M}{\\pi R^2}\\right) \\frac{R^4}{4} = \\frac{1}{2}MR^2\n   \\]\n\nThus, the factor \\(\\frac{1}{2}\\) arises from the geometry of the disc.",
+  "seconds": 7.59,
+  "grade": 5
+ },
+ "What's the difference between \\w and [a-zA-Z]?": {
+  "text": "The difference is that `\\w` matches any alphanumeric character (`a-z`, `A-Z`, `0-9`) plus underscores (`_`), while `[a-zA-Z]` matches only uppercase and lowercase English letters.",
+  "seconds": 1.37,
+  "grade": 4
+ },
+ "What is a Fermi problem, and why is it named after Enrico Fermi?": {
+  "text": "A Fermi problem is a problem that asks for an estimate of an impossible-to-measure quantity. It is named after physicist Enrico Fermi because he famously used estimation to address unquantifiable problems, such as estimating the number of atoms in the universe.",
+  "seconds": 1.36,
+  "grade": 3
+ },
+ "Is it more likely to get at least one six in four rolls of a die or at least one double six in 24 rolls of two dice?": {
+  "text": "Calculate the probabilities:\n\n1. **At least one six in 4 rolls of a single die**:\n   - Probability of no six: \\( \\frac{5}{6} \\).\n   - Probability of at least one six: \\( 1 - \\left(\\frac{5}{6}\\right)^4 \\approx 0.457 \\).\n\n2. **At least one double six in 24 rolls of two dice**:\n   - Probability of no double six: \\( \\left(\\frac{5}{6}\\right)^4 \\).\n   - Probability of at least one double six: \\( 1 - \\left(\\frac{5}{6}\\right)^4 \\approx 0.457 \\).\n\nBoth probabilities are approximately the same: **45.7%**.",
+  "seconds": 2.97,
+  "grade": 1
+ },
+ "Could you write Python code that uses the quadratic formula to solve for x in an ICE table problem instead of using the small x approximation?": {
+  "text": "```python\nimport math\n\ndef quadratic_formula(a, b, c):\n    discriminant = b**2 - 4*a*c\n    if discriminant < 0:\n        return []\n    root1 = (-b + math.sqrt(discriminant)) / (2*a)\n    root2 = (-b - math.sqrt(discriminant)) / (2*a)\n    return [root1, root2]\n\n# Example: Solve 2x^2 + 3x - 5 = 0\ncoefficients = [2, 3, -5]\nsolutions = quadratic_formula(*coefficients)\nprint(solutions)\n```",
+  "seconds": 2.63,
+  "grade": 3
+ },
+ "Can you show me a recursive function that calculates the factorial of a number?": {
+  "text": "```swift\nfunc factorial(_ n: Int) -> Int {\n    guard n > 1 else { return 1 }\n    return n * factorial(n - 1)\n}\n```",
+  "seconds": 0.95,
+  "grade": 4
+ },
+ "Could you write a function that counts how many vowels are in a sentence?": {
+  "text": "```swift\nfunc countVowels(in sentence: String) -> Int {\n    let vowels = Set(\"aeiouAEIOU\")\n    return sentence.filter { vowels.contains($0) }.count\n}\n```",
+  "seconds": 1.06,
+  "grade": 5
+ },
+ "How many hours of sleep do I need the night before an exam to perform well?": {
+  "text": "The amount of sleep needed varies by individual, but generally, aiming for **7–9 hours** the night before an exam is recommended to support optimal focus and performance.",
+  "seconds": 1.04,
+  "grade": 4
+ },
+ "What is interleaving, and why is it supposed to work better than studying one topic at a time?": {
+  "text": "Interleaving is the practice of alternating between different topics or types of problems during study. It is supposed to work better than studying one topic at a time because it enhances cognitive flexibility and problem-solving skills. By switching between topics, the brain processes information more efficiently, reduces reliance on rote memorization, and strengthens connections between concepts, leading to improved retention and comprehension.",
+  "seconds": 1.78,
+  "grade": 3
+ },
+ "What is a loss function?": {
+  "text": "A loss function measures the difference between predicted and actual values in machine learning. It quantifies how well a model’s output aligns with the target. Common examples include mean squared error (MSE) and binary cross-entropy. Lower values indicate better model performance.",
+  "seconds": 1.39,
+  "grade": 4
+ },
+ "How does static friction allow a car to accelerate, when friction usually opposes motion?": {
+  "text": "Static friction prevents slipping by resisting the relative motion between the car’s tires and the road. When the engine applies a force to the tires, static friction generates an equal and opposite force that propels the car forward without causing sliding. This force accelerates the car, as long as it remains within the maximum static friction limit.",
+  "seconds": 1.69,
+  "grade": 3
+ },
+ "Why is it called a \"neural\" network if it doesn't really work like a brain?": {
+  "text": "The term \"neural\" in neural networks refers to the layered, interconnected structure inspired by biological neural networks. While they don't replicate brain function, the architecture mirrors how information is processed in hierarchical layers, similar to the brain's structure. The analogy helps conceptualize the model's ability to learn patterns and adapt, even if the underlying mechanisms differ.",
+  "seconds": 1.98,
+  "grade": 3
+ },
+ "What's the difference between active recall and passive review?": {
+  "text": "Active recall involves actively retrieving information, such as answering questions or solving problems, to reinforce learning. Passive review, in contrast, involves passively reviewing material, such as rereading notes or watching videos, without active engagement. Active recall tends to enhance memory retention and problem-solving skills more effectively than passive review.",
+  "seconds": 1.53,
+  "grade": 4
+ },
+ "How does backpropagation actually work? Can you do one step by hand with a tiny network?": {
+  "text": "Backpropagation updates weights by propagating errors backward through the network. Here's a simplified step-by-step example with a single-layer network (input → neuron → output):\n\n1. **Compute the output error**:  \n   Error = Actual output − Predicted output.\n\n2. **Calculate gradient**:  \n   Gradient = Error × Output derivative.\n\n3. **Update weights**:  \n   New weight = Old weight − Learning rate × Gradient.\n\nExample:  \n- Input: [1, 2]  \n- Neuron output: 3  \n- Actual output: 2  \n- Error: 1  \n- Gradient: 1 × 1 = 1  \n- Old weight: 0.5  \n- New weight: 0.5 − 0.1 × 1 = 0.4\n\nThis is one step. Adjust layers/activations for more complexity.",
+  "seconds": 4.22,
+  "grade": 2
+ },
+ "Could you write a simple JavaScript function that takes a list of estimated factors and returns the product in scientific notation?": {
+  "text": "```javascript\nfunction productInScientificNotation(factors) {\n  return Math.pow(10, factors.reduce((acc, num) => acc * num, 1));\n}\n```",
+  "seconds": 1.09,
+  "grade": 1
+ },
+ "Can you walk me through what actually happens when I type google.com into my browser and press Enter?": {
+  "text": "When you type `google.com` into your browser and press Enter, the following occurs:\n\n1. **Request Initiation**: Your browser sends an HTTP GET request to `www.google.com` via the DNS resolver.\n2. **Domain Resolution**: DNS resolves `google.com` to an IP address.\n3. **Connection Establishment**: Your browser connects to the server.\n4. **Request Parsing**: The browser parses the request.\n5. **Response Retrieval**: The server responds with the HTML page for `google.com`.\n6. **Rendering**: Your browser renders the webpage.\n\nThe process involves networking protocols (TCP, DNS, HTTP) and your device’s operating system.",
+  "seconds": 3.17,
+  "grade": 2
+ },
+ "Why does temperature change the value of K but concentration doesn't?": {
+  "text": "The equilibrium constant \\( K \\) depends on the Gibbs free energy change (\\( \\Delta G^\\circ \\)) of the reaction, which is influenced by temperature. Temperature affects \\( \\Delta G^\\circ \\) because it alters the entropy and enthalpy terms in the equation. Concentration affects the position of equilibrium but not the value of \\( K \\), which is a constant at a given temperature.",
+  "seconds": 1.95,
+  "grade": 3
+ },
+ "Can you trace through insertion sort step by step on the array [5, 2, 4, 6, 1]?": {
+  "text": "```\nPass 1: [5, 2, 4, 6, 1]\n- Compare 5 and 2 → swap → [2, 5, 4, 6, 1]\n- Compare 5 and 4 → swap → [2, 4, 5, 6, 1]\n- Compare 5 and 1 → swap → [2, 4, 1, 6, 5]\n\nPass 2: [2, 4, 1, 6, 5]\n- Compare 4 and 1 → swap → [2, 1, 4, 6, 5]\n- Compare 4 and 5 → no swap\n\nPass 3: [2, 1, 4, 6, 5]\n- Compare 2 and 1 → swap → [1, 2, 4, 6, 5]\n- Compare 2 and 5 → no swap\n\nResult: [1, 2, 4, 5, 6]\n```",
+  "seconds": 3.88,
+  "grade": 1
+ },
+ "How do I solve the inequality (x - 2)(x + 5) / (x - 1) ≥ 0 and express the answer in interval notation?": {
+  "text": "1. Identify critical points: \\( x = 2 \\), \\( x = -5 \\), and \\( x = 1 \\).\n\n2. Determine intervals: \\( (-\\infty, -5) \\), \\( (-5, 1) \\), \\( (1, 2) \\), \\( (2, \\infty) \\).\n\n3. Test sign in each interval:\n\n   - \\( (-\\infty, -5) \\): \\( \\text{negative} \\)\n   - \\( (-5, 1) \\): \\( \\text{positive} \\)\n   - \\( (1, 2) \\): \\( \\text{negative} \\)\n   - \\( (2, \\infty) \\): \\( \\text{positive} \\)\n\n4. Include endpoints:\n\n   - \\( x = -5 \\): \\( 0 \\) (included)\n   - \\( x = 2 \\): \\( 0 \\) (included)\n   - \\( x = 1 \\): undefined (excluded)\n\n5. Combine results: \\( [-5, 1) \\cup [2, \\infty) \\).",
+  "seconds": 4.0,
+  "grade": 4
+ },
+ "Can you explain u-substitution using the integral of 2x·cos(x^2) as an example?": {
+  "text": "Certainly. To evaluate \\(\\int 2x \\cdot \\cos(x^2) \\, dx\\) using \\(u\\)-substitution:\n\n1. Let \\(u = x^2\\). Then, \\(du = 2x \\, dx\\).\n2. Substitute: \\(\\int \\cos(u) \\, du\\).\n3. Integrate: \\(\\sin(u) + C\\).\n4. Substitute back: \\(\\sin(x^2) + C\\).\n\nThus, \\(\\int 2x \\cdot \\cos(x^2) \\, dx = \\sin(x^2) + C\\).",
+  "seconds": 2.62,
+  "grade": 4
+ },
+ "How do I find the average rate of change of f(x) = x² + 2x between x = 1 and x = 4, and how is that different from the instantaneous rate of change?": {
+  "text": "To find the average rate of change of \\( f(x) = x^2 + 2x \\) between \\( x = 1 \\) and \\( x = 4 \\):\n\n1. Compute \\( f(4) = 4^2 + 2(4) = 16 + 8 = 24 \\).\n2. Compute \\( f(1) = 1^2 + 2(1) = 1 + 2 = 3 \\).\n3. Average rate of change: \\( \\frac{f(4) - f(1)}{4 - 1} = \\frac{24 - 3}{3} = \\frac{21}{3} = 7 \\).\n\nThe average rate of change is 7.\n\nThe instantaneous rate of change is the derivative of \\( f(x) \\), which is \\( f'(x) = 2x + 2 \\). At \\( x = 2 \\):\n\n\\[ f'(2) = 2(2) + 2 = 6. \\]\n\nThe instantaneous rate of change at \\( x = 2 \\) is 6, which differs from the average rate of change of 7.",
+  "seconds": 4.34,
+  "grade": 3
+ },
+ "Is kinetic energy a vector or a scalar?": {
+  "text": "Kinetic energy is a scalar.",
+  "seconds": 0.38,
+  "grade": 5
+ },
+ "How do I write a regex to validate a strong password with at least one number, one uppercase letter, and one symbol?": {
+  "text": "Use the regex pattern:\n\n```regex\n^(?=.*[0-9])(?=.*[A-Z])(?=.*[!@#$%^&*()_+~])(?=.{8,})[A-Za-z0-9!@#$%^&*()_+~]{8,}$\n```\n\n- `^(?=.*[0-9])`: Ensures at least one number.\n- `(?=.*[A-Z])`: Ensures at least one uppercase letter.\n- `(?=.*[!@#$%^&*()_+~])`: Ensures at least one symbol.\n- `(?=.{8,})`: Ensures at least 8 characters.\n- `[A-Za-z0-9!@#$%^&*()_+~]{8,}$`: Matches at least 8 alphanumeric characters (letters and numbers) and symbols.",
+  "seconds": 3.5,
+  "grade": 4
+ },
+ "What is the first law of thermodynamics in simple terms?": {
+  "text": "The first law of thermodynamics states that energy cannot be created or destroyed—it can only be transferred or transformed. In simpler terms, the total energy in a closed system remains constant.",
+  "seconds": 1.05,
+  "grade": 4
+ },
+ "Why do neural networks need activation functions? Wouldn't they work without them?": {
+  "text": "Neural networks need activation functions to introduce non-linearity, enabling the model to learn complex patterns. Without them, networks would behave linearly, meaning they couldn't capture intricate relationships in data. Activation functions also help propagate meaningful information through layers and prevent vanishing gradients, which is crucial for learning.",
+  "seconds": 1.58,
+  "grade": 3
+ },
+ "Can you write a simple Python script that checks whether a website is reachable and prints how long the response took?": {
+  "text": "```python\nimport requests\nimport time\n\ndef check_website(url):\n    start_time = time.time()\n    try:\n        response = requests.get(url, timeout=5)\n        duration = time.time() - start_time\n        print(f\"Website reachable: {response.status_code}\")\n        print(f\"Response time: {duration:.2f} seconds\")\n    except requests.exceptions.RequestException as e:\n        print(f\"Error: {e}\")\n\n# Example usage\ncheck_website(\"https://example.com\")\n```",
+  "seconds": 2.29,
+  "grade": 5
+ },
+ "What is a binary search tree?": {
+  "text": "A binary search tree (BST) is a data structure where each node contains a value, and for any given node:  \n- All values in the left subtree are less than the node’s value.  \n- All values in the right subtree are greater than the node’s value.  \nThe structure ensures efficient searching, insertion, and deletion operations.",
+  "seconds": 1.65,
+  "grade": 4
+ },
+ "Why does my function return None when I forgot to write a return statement?": {
+  "text": "Your function returns `None` because Python defaults to returning `None` when no return statement is explicitly defined.",
+  "seconds": 0.7,
+  "grade": 4
+ },
+ "Why does a horizontal asymptote exist for some rational functions but not others?": {
+  "text": "A horizontal asymptote exists for some rational functions because the degrees of the numerator and denominator determine the behavior of the function as \\( x \\to \\pm\\infty \\).  \n\n- If the degree of the numerator equals the degree of the denominator, the horizontal asymptote is \\( y = \\frac{a}{b} \\), where \\( a \\) and \\( b \\) are leading coefficients.  \n- If the degree of the numerator is less than the degree of the denominator, the horizontal asymptote is \\( y = 0 \\).  \n- If the degree of the numerator is greater than the degree of the denominator, there is no horizontal asymptote (though an oblique asymptote may exist).",
+  "seconds": 2.49,
+  "grade": 4
+ },
+ "Could you write a short Python program that uses scikit-learn to classify the iris dataset?": {
+  "text": "```python\nfrom sklearn import datasets\nfrom sklearn.model_selection import train_test_split\nfrom sklearn.svm import SVC\nfrom sklearn.metrics import accuracy_score\n\n# Load the iris dataset\ndata = datasets.load_iris()\nX = data.data\ny = data.target\n\n# Split the data\nX_train, X_test, y_train, y_test = train_test_split(X, y, test_size=0.2, random_state=42)\n\n# Train a Support Vector Classifier\nmodel = SVC()\nmodel.fit(X_train, y_train)\n\n# Evaluate the model\npredictions = model.predict(X_test)\nscore = accuracy_score(y_test, predictions)\n\nprint(f\"Accuracy: {score:.2f}\")\n```",
+  "seconds": 3.29,
+  "grade": 5
+ },
+ "A ladder 10 m long is sliding down a wall at 0.5 m/s. How fast is the bottom moving away from the wall when the top is 6 m high?": {
+  "text": "Let \\( x \\) be the distance from the wall to the bottom of the ladder, and \\( y \\) be the height of the top. The ladder forms a right triangle:\n\n\\[\nx^2 + y^2 = 10^2\n\\]\n\nDifferentiate with respect to time:\n\n\\[\n2x \\frac{dx}{dt} + 2y \\frac{dy}{dt} = 0\n\\]\n\nGiven:\n- \\( \\frac{dy}{dt} = -0.5 \\, \\text{m/s} \\) (top moving down)\n- \\( y = 6 \\, \\text{m} \\)\n\nFind \\( x \\) when \\( y = 6 \\):\n\n\\[\nx^2 + 6^2 = 100 \\implies x^2 = 44 \\implies x = \\sqrt{44}\n\\]\n\nSubstitute:\n\n\\[\n2\\sqrt{44} \\frac{dx}{dt} + 2 \\cdot 6 \\cdot (-0.5) = 0\n\\]\n\n\\[\n2\\sqrt{44} \\frac{dx}{dt} - 6 = 0\n\\]\n\n\\[\n\\frac{dx}{dt} = \\frac{6}{2\\sqrt{44}} = \\frac{3}{\\sqrt{44}}\n\\]\n\nSimplify:\n\n\\[\n\\frac{dx}{dt} = \\frac{3}{\\sqrt{44}} \\approx 0.447 \\, \\text{m/s}\n\\]\n\nThe bottom is moving away from the wall at approximately \\( 0.447 \\, \\text{m/s} \\).",
+  "seconds": 6.04,
+  "grade": 2
+ },
+ "Can you write a simple Pomodoro timer in Python that beeps when it's time for a break?": {
+  "text": "```python\nimport time\nimport winsound\n\ndef beep():\n    winsound.Beep(1000, 500)\n\ndef pomodoro():\n    work_duration = 25 * 60  # 25 minutes\n    break_duration = 5 * 60  # 5 minutes\n    \n    print(\"Starting work...\")\n    for _ in range(work_duration // 60):\n        print(\".\", end=\"\")\n        time.sleep(1)\n        if len(print(..)) >= 10:\n            print(\"\\nBreak time!\")\n            beep()\n            time.sleep(break_duration)\n        else:\n            print(\"\\nWork completed!\")\n            time.sleep(work_duration)\n\npomodoro()\n```",
+  "seconds": 3.46,
+  "grade": 2
+ },
+ "Why does a salt like sodium acetate make water slightly basic?": {
+  "text": "Sodium acetate makes water slightly basic because it dissociates in water into sodium ions (Na⁺) and acetate ions (CH₃COO⁻). The acetate ion undergoes partial hydrolysis:\n\n\\[ \\text{CH}_3\\text{COO}^- + \\text{H}_2\\text{O} \\rightleftharpoons \\text{CH}_3\\text{COOH} + \\text{OH}^- \\]\n\nThis reaction produces hydroxide ions (OH⁻), increasing the pH and making the solution slightly basic.",
+  "seconds": 2.0,
+  "grade": 4
+ },
+ "How do I make a study schedule that actually works when I have five exams in two weeks?": {
+  "text": "Prioritize your study time by focusing on high-impact topics for each exam. Here’s a simple approach:\n\n1. **Assess priorities**: Identify the hardest or most time-consuming topics for each exam.\n2. **Allocate time**: Dedicate 1–2 hours daily to each exam, adjusting based on difficulty.\n3. **Use a planner**: Block time for studying, breaks, and review.\n4. **Review weekly**: Adjust based on progress and any new material.\n5. **Stay flexible**: Adjust if you need extra time for tricky sections.\n\nStart now to avoid last-minute stress.",
+  "seconds": 2.81,
+  "grade": 3
+ },
+ "Why is quicksort usually faster than bubble sort?": {
+  "text": "Quicksort is faster than bubble sort because it has an average and worst-case time complexity of \\(O(n \\log n)\\), while bubble sort has a time complexity of \\(O(n^2)\\). Quicksort uses recursion and partitions the array to reduce the problem size, whereas bubble sort repeatedly swaps adjacent elements, leading to inefficient performance for larger datasets.",
+  "seconds": 1.58,
+  "grade": 3
+ },
+ "How do I decide whether to round a number like 3 to 1 or to 10 when working in powers of ten?": {
+  "text": "Consider the context and the desired precision. Rounding to 1 retains the original scale (e.g., 3 = 3 × 10⁰), while rounding to 10 simplifies calculations (e.g., 3 = 3 × 10¹). Choose 1 for exact representation of the number's magnitude or 10 if simplifying arithmetic is prioritized.",
+  "seconds": 1.96,
+  "grade": 2
+ },
+ "Why do hash tables sometimes have collisions, and how are they handled?": {
+  "text": "Hash tables sometimes have collisions because the hash function may not distribute keys uniformly, causing multiple keys to map to the same index. Collisions are handled primarily through:\n\n1. **Rehashing**: Adding a new key to an existing key's slot and resizing the table if necessary.\n2. **Chaining**: Storing multiple keys in a linked list at the collision index.\n3. **Open Addressing**: Using probing (e.g., linear or quadratic) to find an empty slot.",
+  "seconds": 2.53,
+  "grade": 3
+ },
+ "Can you explain why O(n log n) is better than O(n²) using actual numbers?": {
+  "text": "Yes. Consider sorting 100 elements:\n\n- **O(n²)**: \\(100 \\times 100 = 10,000\\) operations.\n- **O(n \\log n)**: \\(100 \\times \\log_2(100) \\approx 100 \\times 6.64 = 664\\) operations.\n\nThe \\(O(n \\log n)\\) approach is roughly 15 times faster.\n\nThis efficiency gap grows with larger datasets. For example, with 1,000 elements:\n\n- **O(n²)**: \\(1,000 \\times 1,000 = 1,000,000\\) operations.\n- **O(n \\log n)**: \\(1,000 \\times \\log_2(1,000) \\approx 1,000 \\times 9.96 = 9,960\\) operations.\n\nThe \\(O(n \\log n)\\) method saves approximately 900,000 operations.\n\nThus, \\(O(n \\log n)\\) is superior for large datasets.",
+  "seconds": 4.87,
+  "grade": 4
+ },
+ "What does it mean when a limit gives you 0/0, and how does L'Hôpital's rule help?": {
+  "text": "When a limit results in 0/0, it indicates an indeterminate form, meaning the limit's exact value is unclear. L'Hôpital's rule helps by allowing you to differentiate the numerator and denominator separately to simplify the expression, provided certain conditions are met. This process can resolve the indeterminacy and yield a determinate limit.",
+  "seconds": 1.61,
+  "grade": 4
+ },
+ "Can you explain gradient descent using an analogy, like walking down a hill blindfolded?": {
+  "text": "Imagine you’re walking down a hill blindfolded. The hill represents a function, and the bottom of the hill is the optimal solution. Each step you take is like adjusting your model’s parameters. If you step downhill, you’re moving toward better accuracy; if you step uphill, you’re moving away. Gradient descent is like making small, repeated adjustments based on the slope (gradient) to gradually reach the lowest point—the optimal solution.",
+  "seconds": 2.21,
+  "grade": 4
+ },
+ "Could you write a function that reverses a string without using slicing?": {
+  "text": "```swift\nfunc reverseString(_ str: String) -> String {\n    var reversed = \"\"\n    for char in str.reversed() {\n        reversed.append(char)\n    }\n    return reversed\n}\n```",
+  "seconds": 0.99,
+  "grade": 4
+ },
+ "What's the difference between classification and regression?": {
+  "text": "Classification predicts discrete categories (e.g., \"yes\" or \"no\"), while regression predicts continuous values (e.g., temperature or sales).",
+  "seconds": 0.85,
+  "grade": 4
+ },
+ "Can you walk me through finding the acceleration of two blocks connected by a string over a frictionless pulley, with masses 3 kg and 5 kg?": {
+  "text": "To find the acceleration of the blocks, use Newton’s second law. Let \\( m_1 = 3 \\, \\text{kg} \\) and \\( m_2 = 5 \\, \\text{kg} \\). The net force is \\( F = m_2 g - m_1 g = (m_2 - m_1)g \\), where \\( g = 9.8 \\, \\text{m/s}^2 \\).\n\n\\[\nF = (5 - 3) \\times 9.8 = 19.6 \\, \\text{N}\n\\]\n\nTotal mass: \\( m_1 + m_2 = 8 \\, \\text{kg} \\)\n\nAcceleration: \n\n\\[\na = \\frac{F}{m_1 + m_2} = \\frac{19.6}{8} = 2.45 \\, \\text{m/s}^2\n\\]\n\nThe acceleration is \\( 2.45 \\, \\text{m/s}^2 \\).",
+  "seconds": 3.88,
+  "grade": 4
+ },
+ "What's the difference between a vertical stretch and a horizontal compression?": {
+  "text": "A vertical stretch enlarges the vertical dimensions of a graph, while a horizontal compression shortens the horizontal dimensions. For example, a vertical stretch multiplies the y-values by a factor greater than 1, making the graph taller. A horizontal compression multiplies the x-values by a factor less than 1, squeezing the graph horizontally.",
+  "seconds": 1.43,
+  "grade": 4
+ },
+ "How does a GPU actually turn 3D triangles into pixels on my screen?": {
+  "text": "A GPU processes 3D triangles by performing several key steps:\n\n1. **Vertex Processing**: Converts 3D coordinates into 2D screen coordinates using transformations (translation, rotation, scaling).\n\n2. **Rasterization**: Determines which pixels a triangle intersects, using algorithms like scan conversion.\n\n3. **Fragment Processing**: Applies shaders to each pixel, calculating colors based on vertex data, texture data, and lighting.\n\n4. **Output**: Sends processed pixels to the display buffer, which renders them on the screen.\n\nThese steps occur in parallel, leveraging the GPU’s architecture to handle millions of triangles efficiently.",
+  "seconds": 2.98,
+  "grade": 3
+ },
+ "Can you explain why 0! is defined as 1?": {
+  "text": "The definition of 0! = 1 arises from the factorial function's properties and historical context. Factorials are defined for non-negative integers as the product of all positive integers up to that number. For 0!, there are no positive integers to multiply, so the product is conventionally set to 1 to maintain consistency with the factorial function's behavior, such as the binomial theorem and recursive definitions. This ensures the function remains mathematically consistent, particularly in combinatorics and other areas.",
+  "seconds": 2.22,
+  "grade": 3
+ },
+ "Why is any number raised to the power of zero equal to 1?": {
+  "text": "Raising a non-zero number to the power of zero equals 1 because it simplifies expressions and maintains consistency in mathematical operations. For example, in the expression \\(a^0\\), multiplying \\(a\\) by itself zero times is equivalent to leaving \\(a\\) unchanged. This rule extends naturally to all non-zero bases, ensuring clarity and predictability in exponentiation.",
+  "seconds": 1.69,
+  "grade": 2
+ },
+ "What is the geometric mean, and why is it useful for estimating when I only know an upper and lower bound?": {
+  "text": "The geometric mean is the nth root of the product of n numbers, often expressed as \\((x_1 \\cdot x_2 \\cdot \\ldots \\cdot x_n)^{1/n}\\). It is useful for estimating values when you only know an upper and lower bound because it provides a balanced measure of central tendency, especially for multiplicative processes (e.g., growth, resource allocation). Unlike the arithmetic mean, it is less affected by extreme values, making it more reliable when the range is skewed.",
+  "seconds": 2.32,
+  "grade": 3
+ },
+ "What does the ping command do, and what does \"TTL\" mean in the output?": {
+  "text": "The `ping` command sends ICMP echo requests to a specified host or IP address and measures the round-trip time (RTT) for replies.\n\nIn the output, `\"TTL\"` (Time-to-Live) indicates the number of hops (network segments) that the packet is allowed to traverse. It prevents the packet from circulating indefinitely in the network.",
+  "seconds": 1.92,
+  "grade": 4
+ },
+ "What's the difference between re.match and re.search in Python?": {
+  "text": "`re.match` checks if a pattern matches the beginning of a string. It returns a match object if a match is found at the start, otherwise `None`.  \n\n`re.search` searches the entire string for a match and returns a match object if any match is found, or `None` if no match exists.",
+  "seconds": 1.59,
+  "grade": 4
+ },
+ "What does the Fundamental Theorem of Calculus actually say in plain English?": {
+  "text": "The Fundamental Theorem of Calculus connects two key ideas: finding the area under a curve and finding the derivative of a function. In plain English, it says:\n\n1. If you know the area under a curve (integral), you can find the slope of the function (derivative).\n2. If you know the slope of the function, you can find the area under the curve.\n\nEssentially, it tells you how to switch between adding (area) and measuring change (derivative) using a function.",
+  "seconds": 2.23,
+  "grade": 3
+ },
+ "Why do companies like Google and consulting firms ask Fermi questions in job interviews?": {
+  "text": "Companies like Google and consulting firms use Fermi questions in job interviews to assess a candidate’s problem-solving skills, analytical thinking, and ability to think critically under uncertainty. These questions encourage candidates to estimate and reason about complex, ambiguous scenarios—mirroring real-world challenges. By evaluating how candidates approach uncertainty and break down information, employers gauge their potential to handle difficult, unstructured problems.",
+  "seconds": 2.08,
+  "grade": 4
+ },
+ "Can you show me how to make a practice test from my biology notes, with an example question for each type of recall?": {
+  "text": "Here’s a simple way to create a practice test from your biology notes:\n\n1. **Identify Key Topics**: List main topics (e.g., cell structure, photosynthesis).\n2. **Create Recall Questions**:\n   - **Definition**: \"What is the function of mitochondria?\"\n   - **Structure**: \"Describe the cell membrane’s components.\"\n   - **Example**: \"List three organelles involved in protein synthesis.\"\n3. **Select Questions**: Choose 3–5 questions per topic.\n4. **Format**: Use a table or list with topics, questions, and answers.\n\n**Example Question (Definition)**:  \n\"What is the role of ribosomes in a cell?\"\n\nRepeat for structure and example questions. Adjust based on your notes.",
+  "seconds": 3.39,
+  "grade": 3
+ },
+ "Why do we feel pushed outward on a merry-go-round if there's no real outward force?": {
+  "text": "The sensation of being pushed outward on a merry-go-round comes from the centripetal force. While there’s no outward force, the seat and your body are pushed inward by the centripetal force provided by the circular motion. This inward force creates an outward sensation due to the body’s inertia, which resists the change in direction.",
+  "seconds": 1.61,
+  "grade": 3
+ },
+ "What are some real-world examples of where algorithms like these are used in apps I use every day?": {
+  "text": "Algorithms like recommendation engines are used in apps you use daily, such as:\n\n1. **YouTube** – Suggesting videos based on your watch history.\n2. **Netflix** – Recommending movies or shows.\n3. **Spotify** – Suggesting music tracks.\n4. **Amazon** – Recommending products.",
+  "seconds": 1.51,
+  "grade": 3
+ },
+ "How would I write a regex to find all words that start with a capital letter?": {
+  "text": "Use the regex:\n\n```regex\n\\b[A-Z][a-zA-Z]*\n```\n\nExplanation:\n- `\\b`: Word boundary.\n- `[A-Z]`: First character must be uppercase.\n- `[a-zA-Z]*`: Followed by zero or more lowercase or uppercase letters.",
+  "seconds": 1.86,
+  "grade": 4
+ },
+ "Can you explain pipelining in a CPU using a laundry analogy and then show how it applies to fetch, decode, and execute?": {
+  "text": "Imagine a CPU like a laundry line with three stages: washing (fetch), drying (decode), and ironing (execute).  \n\n1. **Fetch**: Clothes (instructions) are picked up from the washer (memory).  \n2. **Decode**: The clothes are read (decoded) for the right setting.  \n3. **Execute**: The setting is applied (executed) to the clothes.  \n\nIn pipelining, each stage works on the next instruction while the current one is processed. For example:  \n- While the first instruction is being fetched, the second is decoded, and the third is fetched.  \n- The decoded instruction is executed as the first is washed and dried.  \n\nThis overlap speeds up processing, like washing, drying, and ironing simultaneously.",
+  "seconds": 3.42,
+  "grade": 2
+ },
+ "What are tensor cores, and how are they different from regular CUDA cores?": {
+  "text": "Tensor cores are specialized processing units designed for accelerating deep learning and AI workloads. They differ from regular CUDA cores in their architecture and focus: CUDA cores handle general-purpose computation, while tensor cores optimize operations involving tensors (e.g., matrix multiplications). Tensor cores are optimized for tasks like neural network inference, whereas CUDA cores support broader applications.",
+  "seconds": 1.89,
+  "grade": 3
+ },
+ "Can you explain what a clock cycle is and how clock speed relates to actual performance?": {
+  "text": "A clock cycle is the basic timing unit in a processor, representing one complete process of fetching, decoding, and executing an instruction. Clock speed, measured in gigahertz (GHz), indicates how many clock cycles a processor can complete per second.\n\nHowever, clock speed alone does not directly determine performance. Performance depends on factors like instruction-level parallelism, memory bandwidth, and architectural efficiency. A high clock speed can lead to faster execution if the design optimizes for parallelism and resource utilization; otherwise, it may not translate to better performance.",
+  "seconds": 2.61,
+  "grade": 3
+ },
+ "What is the pH of a 0.025 M HCl solution, and can you show the steps?": {
+  "text": "The pH of a 0.025 M HCl solution is 1.74.\n\nHCl is a strong acid, so it fully dissociates:  \n\\[ \\text{HCl} \\rightarrow \\text{H}^+ + \\text{Cl}^- \\]\n\nThe concentration of \\(\\text{H}^+\\) is 0.025 M.  \n\\[ [\\text{H}^+] = 0.025 \\, \\text{M} \\]\n\nCalculate pH:  \n\\[ \\text{pH} = -\\log_{10}(0.025) \\]  \n\\[ \\text{pH} = -\\log_{10}(2.5 \\times 10^{-2}) \\]  \n\\[ \\text{pH} = -(\\log_{10}(2.5) + \\log_{10}(10^{-2})) \\]  \n\\[ \\text{pH} = -(0.401 + (-2)) \\]  \n\\[ \\text{pH} = 1.74 \\]",
+  "seconds": 3.93,
+  "grade": 2
+ },
+ "How long is a Pomodoro session supposed to be?": {
+  "text": "A Pomodoro session is supposed to be 25 minutes long.",
+  "seconds": 0.54,
+  "grade": 5
+ },
+ "What does it mean for a hash function to be collision-resistant, and how does the birthday paradox relate to that?": {
+  "text": "A hash function is collision-resistant if it is computationally infeasible to find two distinct inputs that produce the same hash output.\n\nThe birthday paradox illustrates this by showing that, with a large number of random inputs, the probability of two colliding hashes (producing the same output) grows rapidly. This highlights the difficulty of achieving collision-resistance, as the birthday paradox demonstrates how quickly collisions become likely with sufficient input size.",
+  "seconds": 2.16,
+  "grade": 3
+ },
+ "What does the learning rate do, and what happens if it's too big or too small?": {
+  "text": "The learning rate controls how much the model adjusts its parameters during training. \n\n- **Too big**: The model may overshoot optimal values, leading to oscillations or failure to converge.  \n- **Too small**: The model learns very slowly, leading to underfitting or prolonged training.",
+  "seconds": 1.6,
+  "grade": 4
+ },
+ "Can you write a Python script that plots a titration curve for a weak acid with a strong base?": {
+  "text": "```python\nimport numpy as np\nimport matplotlib.pyplot as plt\n\n# Parameters\nKa = 1e-5  # Acid dissociation constant\nvolume_base = 100  # mL\ninitial_concentration = 0.1  # M\nconcentration_base = 0.1  # M\n\n# Create data\nvolumes = np.linspace(0, volume_base, 100)\nconcentration_acid = initial_concentration * (1 - volumes / volume_base)\nconcentration_base = concentration_base * (volumes / volume_base)\npH = -np.log10(concentration_acid / (concentration_base + concentration_acid))\n\n# Plot\nplt.figure(figsize=(8, 6))\nplt.plot(volumes, pH, label='Titration curve')\nplt.xlabel('Volume of base (mL)')\nplt.ylabel('pH')\nplt.title('Titration Curve: Weak Acid + Strong Base')\nplt.legend()\nplt.grid(True)\nplt.show()\n```",
+  "seconds": 4.39,
+  "grade": 2
+ },
+ "What does the area under a force-versus-displacement graph represent?": {
+  "text": "The area under a force-versus-displacement graph represents the work done.",
+  "seconds": 0.5,
+  "grade": 5
+ },
+ "Can you explain Bayes' theorem using an example about medical testing and false positives?": {
+  "text": "Sure. Suppose a medical test has a sensitivity of 90% (true positives) and a false positive rate of 10%.\n\n**Example:** A patient has a disease with a 1% prevalence.\n\n- **True positive probability:** \\( P(\\text{disease} \\mid \\text{positive}) = 0.9 \\times 0.01 = 0.009 \\)\n- **False positive probability:** \\( P(\\text{positive} \\mid \\text{no disease}) = 0.1 \\)\n\n**Conditional probability:**  \n\\( P(\\text{disease} \\mid \\text{positive}) = \\frac{P(\\text{positive} \\mid \\text{disease}) \\times P(\\text{disease})}{P(\\text{positive})} \\)\n\nWhere \\( P(\\text{positive}) = 0.9 \\times 0.01 + 0.1 = 0.099 \\).\n\nResult:  \n\\( P(\\text{disease} \\mid \\text{positive}) = \\frac{0.009}{0.099} \\approx 0.091 \\)\n\nThus, even with a positive test, the disease probability is only ~9.1%.",
+  "seconds": 5.04,
+  "grade": 2
+ },
+ "What is the factored form of x³ - 27?": {
+  "text": "The factored form of \\( x^3 - 27 \\) is:\n\n\\[\n(x - 3)(x^2 + 3x + 9)\n\\]",
+  "seconds": 0.79,
+  "grade": 5
+ },
+ "How do I use the binomial theorem to find the coefficient of x^4 in (2x - 3)^7?": {
+  "text": "To find the coefficient of \\(x^4\\) in \\((2x - 3)^7\\) using the binomial theorem:\n\nThe binomial theorem states:  \n\\[\n(a + b)^n = \\sum_{k=0}^{n} \\binom{n}{k} a^{n-k} b^k\n\\]\n\nHere, \\(a = 2x\\), \\(b = -3\\), and \\(n = 7\\). We want the term where the power of \\(x\\) is 4:\n\n\\[\n(2x)^4 = 2^4 x^4\n\\]\n\nSet the exponent of \\(x\\) to 4:  \n\\[\n4 = 4 \\implies n-k = 4 \\implies k = 3\n\\]\n\nThe term is:  \n\\[\n\\binom{7}{3} (2x)^4 (-3)^3 = \\binom{7}{3} \\cdot 16x^4 \\cdot (-27)\n\\]\n\nCalculate:  \n\\[\n\\binom{7}{3} = 35, \\quad 16 \\cdot (-27) = -432\n\\]\n\n\\[\n35 \\cdot (-432) = -15,120\n\\]\n\nThe coefficient of \\(x^4\\) is \\(-15,120\\).",
+  "seconds": 5.09,
+  "grade": 5
+ },
+ "What is recursion, and when should I use it instead of a loop?": {
+  "text": "Recursion is a programming technique where a function calls itself to solve a problem, often breaking it into smaller, overlapping subproblems. You should use recursion when:\n\n1. The problem can be defined recursively (e.g., calculating factorials or traversing trees).\n2. A recursive approach is simpler or more intuitive than an iterative loop.\n3. The problem naturally fits a recursive structure (e.g., sorting or searching).\n\nAvoid recursion when:\n- The problem has a high risk of stack overflow (deep recursion).\n- Iterative solutions are clearer or more efficient.",
+  "seconds": 2.67,
+  "grade": 3
+ },
+ "What is two-factor authentication, and why is an authenticator app safer than SMS codes?": {
+  "text": "Two-factor authentication (2FA) adds an extra security layer by requiring two forms of verification, such as something you know (e.g., a password) and something you have (e.g., an app or device). An authenticator app is safer than SMS codes because:\n\n1. **Direct access**: Apps send codes directly to your device, bypassing carrier interception.\n2. **Location independence**: Codes are tied to your device, not a location-dependent service like SMS.\n3. **Reduced risk**: Apps can be updated to fix vulnerabilities, unlike SMS, which is limited by network and infrastructure.",
+  "seconds": 2.9,
+  "grade": 3
+ },
+ "How did Fermi estimate the yield of the first atomic bomb test using scraps of paper?": {
+  "text": "Fermi estimated the yield of the first atomic bomb test, Trinity, using a simple calculation based on the mass of the uranium and the energy released. He estimated the mass of the uranium to be 20 kg and calculated the energy released as 20 kg × 20 MeV/u × 93,100 eV/MeV = 2.0 × 10^13 joules, which corresponds to about 15 kilotons. This estimate relied on scraps of paper to record his calculations.",
+  "seconds": 3.45,
+  "grade": 1
+ },
+ "Does listening to music while studying help or hurt concentration?": {
+  "text": "Listening to music while studying can help or hurt concentration, depending on the type of music and individual preference. Instrumental music, such as classical or ambient tracks, may enhance focus for some students by reducing cognitive load. In contrast, lyrics or complex music might distract certain individuals. It’s often best to experiment with different genres and volumes to see what works best for your personal study environment.",
+  "seconds": 1.92,
+  "grade": 4
+ },
+ "A spherical balloon is being inflated at 100 cm³/s. How fast is the radius increasing when the radius is 5 cm?": {
+  "text": "The volume \\( V \\) of a sphere is given by:\n\n\\[\nV = \\frac{4}{3} \\pi r^3\n\\]\n\nDifferentiating with respect to time \\( t \\):\n\n\\[\n\\frac{dV}{dt} = 4 \\pi r^2 \\frac{dr}{dt}\n\\]\n\nGiven \\( \\frac{dV}{dt} = 100 \\, \\text{cm}^3/\\text{s} \\) and \\( r = 5 \\, \\text{cm} \\):\n\n\\[\n100 = 4 \\pi (5)^2 \\frac{dr}{dt}\n\\]\n\n\\[\n100 = 100 \\pi \\frac{dr}{dt}\n\\]\n\n\\[\n\\frac{dr}{dt} = \\frac{100}{100 \\pi} = \\frac{1}{\\pi} \\, \\text{cm/s}\n\\]\n\nThus, the radius is increasing at \\( \\frac{1}{\\pi} \\, \\text{cm/s} \\).",
+  "seconds": 3.84,
+  "grade": 5
+ },
+ "Why does the change of base formula for logarithms work?": {
+  "text": "The change of base formula works because it expresses logarithms in terms of a common base, simplifying calculations. Starting with:\n\n\\[\n\\log_b(x) = \\frac{\\log_k(x)}{\\log_k(b)}\n\\]\n\nwhere \\( \\log_k \\) is any new base, the formula arises from the definition of logarithms. The numerator \\( \\log_k(x) \\) converts the logarithm to the new base, and the denominator adjusts for the original base \\( b \\). This transformation is valid because the logarithm function is one-to-one, preserving the ratio between \\( x \\) and \\( b \\).",
+  "seconds": 2.72,
+  "grade": 2
+ }
+}
