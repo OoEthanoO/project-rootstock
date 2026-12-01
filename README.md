@@ -42,6 +42,7 @@ The chart that is the project's result, grade against share kept on the Mac as t
 
 - **Fine-tuning on distilled answers** lowered quality (above).
 - **Choosing between the 3B and Apple's model per request** (milestone 5b): they fail on different questions, and picking the better one each time would give 3.88. But no chooser learned from the question beat simply always using one model on the test set (3.24 against 3.40–3.44).
+- **A learned difficulty signal** (milestone 6): on 386 graded questions, five confidence signals together beat the least confident token alone (AUROC 0.81 against 0.75, a gain that survives a bootstrap), and the question alone, before answering, reaches only 0.69. But the 25 test questions are too few to confirm it, and at 18 kept on the Mac nothing learned beat the word rules. The router stays as it is until a bigger test set settles it.
 - **Local verifiers** (milestone 5c): a 3B judge comparing both answers reached 3.48, a small gain for 3–4 s more per request. Agreement and self-checks were weak. The router stays word rules + confidence.
 
 ## Caveats
@@ -52,7 +53,7 @@ The chart that is the project's result, grade against share kept on the Mac as t
 
 ## What I would do next
 
-- A difficulty signal learned from more graded answers, to replace the word rules.
+- A fresh test set of 150–200 questions, big enough to confirm milestone 6's five-signal confidence model before the router adopts it.
 - The 7B for general requests when the Mac is idle, and a narrow-format fine-tune graded by answers, not loss.
 - Double buffering and wider loads in the Metal kernel.
 
@@ -63,7 +64,7 @@ The chart that is the project's result, grade against share kept on the Mac as t
 | `bench/` | Speed and memory baseline |
 | `ingest/` | Export notes (JXA) and reminders to `data/` (gitignored, personal) |
 | `context/` | Search, reminders tool, answering, grading |
-| `router/` | Backends, routing, confidence, chooser, verifiers, Apple FM bridge |
+| `router/` | Backends, routing, confidence, learned difficulty, chooser, verifiers, Apple FM bridge |
 | `finetune/` | LoRA data and training (adapters gitignored) |
 | `metal/` | The hand-written matmul |
 | `results/` | Findings per milestone (`findings-milestone-*.md`), numbers, chart |

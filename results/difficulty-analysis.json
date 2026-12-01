@@ -1,0 +1,161 @@
+{
+ "train_questions": 386,
+ "train_good": 196,
+ "test_questions": 25,
+ "test_local_good": 12,
+ "models": {
+  "min_logprob only (milestone 5a)": {
+   "l2": 0.01,
+   "cv_auroc": 0.753,
+   "test_auroc": 0.673,
+   "test_at_70": {
+    "on_device": 9,
+    "mean_grade": 4.48,
+    "good": 22,
+    "train_share_kept": 0.47
+   },
+   "test_at_80": {
+    "on_device": 5,
+    "mean_grade": 4.72,
+    "good": 24,
+    "train_share_kept": 0.28
+   },
+   "test_grade_at_k": {
+    "5": 4.72,
+    "10": 4.4,
+    "15": 4.04,
+    "18": 3.8,
+    "20": 3.68
+   }
+  },
+  "question: surface words": {
+   "l2": 0.001,
+   "cv_auroc": 0.664,
+   "test_auroc": 0.407,
+   "test_at_70": {
+    "on_device": 25,
+    "mean_grade": 3.4,
+    "good": 12,
+    "train_share_kept": 0.28
+   },
+   "test_at_80": {
+    "on_device": 20,
+    "mean_grade": 3.72,
+    "good": 15,
+    "train_share_kept": 0.12
+   },
+   "test_grade_at_k": {
+    "5": 4.64,
+    "10": 4.16,
+    "15": 3.96,
+    "18": 3.88,
+    "20": 3.72
+   },
+   "cv_auroc_minus_min_logprob_95ci": [
+    -0.155,
+    -0.015
+   ]
+  },
+  "question: embedding + surface": {
+   "l2": 1.0,
+   "cv_auroc": 0.689,
+   "test_auroc": 0.641,
+   "test_at_70": {
+    "on_device": 9,
+    "mean_grade": 4.44,
+    "good": 21,
+    "train_share_kept": 0.36
+   },
+   "test_at_80": {
+    "on_device": 4,
+    "mean_grade": 4.64,
+    "good": 23,
+    "train_share_kept": 0.16
+   },
+   "test_grade_at_k": {
+    "5": 4.64,
+    "10": 4.44,
+    "15": 4.12,
+    "18": 3.84,
+    "20": 3.72
+   },
+   "cv_auroc_minus_min_logprob_95ci": [
+    -0.126,
+    -0.002
+   ]
+  },
+  "answer: all confidence signals": {
+   "l2": 0.001,
+   "cv_auroc": 0.806,
+   "test_auroc": 0.628,
+   "test_at_70": {
+    "on_device": 16,
+    "mean_grade": 4.0,
+    "good": 18,
+    "train_share_kept": 0.6
+   },
+   "test_at_80": {
+    "on_device": 10,
+    "mean_grade": 4.36,
+    "good": 21,
+    "train_share_kept": 0.41
+   },
+   "test_grade_at_k": {
+    "5": 4.8,
+    "10": 4.36,
+    "15": 4.04,
+    "18": 3.84,
+    "20": 3.72
+   },
+   "cv_auroc_minus_min_logprob_95ci": [
+    0.024,
+    0.085
+   ]
+  },
+  "both: embedding + surface + confidence": {
+   "l2": 0.1,
+   "cv_auroc": 0.759,
+   "test_auroc": 0.744,
+   "test_at_70": {
+    "on_device": 15,
+    "mean_grade": 4.16,
+    "good": 19,
+    "train_share_kept": 0.51
+   },
+   "test_at_80": {
+    "on_device": 11,
+    "mean_grade": 4.52,
+    "good": 22,
+    "train_share_kept": 0.32
+   },
+   "test_grade_at_k": {
+    "5": 4.64,
+    "10": 4.6,
+    "15": 4.16,
+    "18": 4.0,
+    "20": 3.76
+   },
+   "cv_auroc_minus_min_logprob_95ci": [
+    -0.049,
+    0.06
+   ]
+  }
+ },
+ "reference": {
+  "all_local": {
+   "on_device": 25,
+   "mean_grade": 3.4,
+   "good": 12
+  },
+  "all_cloud": {
+   "on_device": 0,
+   "mean_grade": 4.92,
+   "good": 25
+  },
+  "word_rules_milestone_3": {
+   "on_device": 18,
+   "mean_grade": 4.04,
+   "good": 18
+  }
+ }
+}

@@ -27,6 +27,8 @@ The pitch (`project.md`) is Apple-scale: Apple's own models, designed for its si
 4. **Built for the hardware.** *(Done 2026-11-29: fine-tune a negative result, `results/findings-milestone-4a.md`; Metal matmul at 66-81% of MLX, `results/findings-milestone-4b.md`.)* Fine-tune the small model (LoRA in MLX) on the requests it got wrong; then write one Metal kernel (matrix multiply, as in Bare Metal Bard) and compare it with MLX's.
 5. **Retire the dependency.** *(Part 1 done 2026-11-29, confidence routing: `results/findings-milestone-5a.md`, chart `results/confidence-curve.svg`. Part 2, choosing 3B vs Apple per request: a negative result, `results/findings-milestone-5b.md`. Part 3, verifiers on the answers (3B judge, agreement, self-check): small gain, not worth the latency, `results/findings-milestone-5c.md`.)* Re-run the scorecard after each improvement; plot the on-device share going up over time. That chart is the project's result.
 
+6. **A learned difficulty signal.** *(Done 2026-12-01: `results/findings-milestone-6.md`.)* 286 more graded questions (386 in all); five confidence signals together beat min_logprob in cross-validation (0.81 vs 0.75 AUROC), the question alone reaches 0.69; the 25 test questions are too few to confirm it, so the router is unchanged. Next: a fresh 150–200-question test set.
+
 ## Decisions (2026-11-29, delegated to me by the founder)
 
 - **What it's for:** a portfolio piece and interview material first, then the material for the "On-Device AI & Foundation Models" course. Not a product for now.
