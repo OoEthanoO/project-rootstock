@@ -29,6 +29,8 @@ The pitch (`project.md`) is Apple-scale: Apple's own models, designed for its si
 
 6. **A learned difficulty signal.** *(Done 2026-12-01: `results/findings-milestone-6.md`.)* 286 more graded questions (386 in all); five confidence signals together beat min_logprob in cross-validation (0.81 vs 0.75 AUROC), the question alone reaches 0.69; the 25 test questions are too few to confirm it, so the router is unchanged. Next: a fresh 150–200-question test set.
 
+7. **A fresh test set.** *(Done 2026-12-01: `results/findings-milestone-7.md`, pre-registered in `results/milestone-7-prereg.md`.)* 191 new questions, milestone 6's models frozen: five signals 0.72 vs min_logprob 0.68, interval touching zero, so the router keeps min_logprob. Word rules held up best at their own share (78%, 3.61); a perfect router would reach 3.84, the cloud 4.95. Next: a better local model.
+
 ## Decisions (2026-11-29, delegated to me by the founder)
 
 - **What it's for:** a portfolio piece and interview material first, then the material for the "On-Device AI & Foundation Models" course. Not a product for now.

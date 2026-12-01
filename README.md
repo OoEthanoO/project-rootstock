@@ -42,7 +42,7 @@ The chart that is the project's result, grade against share kept on the Mac as t
 
 - **Fine-tuning on distilled answers** lowered quality (above).
 - **Choosing between the 3B and Apple's model per request** (milestone 5b): they fail on different questions, and picking the better one each time would give 3.88. But no chooser learned from the question beat simply always using one model on the test set (3.24 against 3.40–3.44).
-- **A learned difficulty signal** (milestone 6): on 386 graded questions, five confidence signals together beat the least confident token alone (AUROC 0.81 against 0.75, a gain that survives a bootstrap), and the question alone, before answering, reaches only 0.69. But the 25 test questions are too few to confirm it, and at 18 kept on the Mac nothing learned beat the word rules. The router stays as it is until a bigger test set settles it.
+- **A learned difficulty signal** (milestone 6): on 386 graded questions, five confidence signals together beat the least confident token alone (AUROC 0.81 against 0.75, a gain that survives a bootstrap), and the question alone, before answering, reaches only 0.69. Milestone 7 tested it on 191 fresh questions with the decision rule committed in advance: the five-signal model was ahead again (0.72 against 0.68), but its 95% interval touched zero, so the router keeps the single signal. On those fresh questions the hand-written word rules scored best at their own share (78% on the Mac, 3.61), and even a perfect router would reach only 3.84 there against the cloud's 4.95: the local model, not the router, is the bottleneck.
 - **Local verifiers** (milestone 5c): a 3B judge comparing both answers reached 3.48, a small gain for 3–4 s more per request. Agreement and self-checks were weak. The router stays word rules + confidence.
 
 ## Caveats
@@ -53,7 +53,7 @@ The chart that is the project's result, grade against share kept on the Mac as t
 
 ## What I would do next
 
-- A fresh test set of 150–200 questions, big enough to confirm milestone 6's five-signal confidence model before the router adopts it.
+- A better local model: on fresh questions the 3B answers only 41% well, which caps every router. Newer small models, or the 7B when the Mac is idle, would move every number more than routing can.
 - The 7B for general requests when the Mac is idle, and a narrow-format fine-tune graded by answers, not loss.
 - Double buffering and wider loads in the Metal kernel.
 

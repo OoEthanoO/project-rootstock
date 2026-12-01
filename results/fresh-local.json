@@ -1,0 +1,1530 @@
+{
+ "How many floating-point operations does multiplying two 1024x1024 matrices take?": {
+  "text": "Multiplying two 1024x1024 matrices involves 1024^2 floating-point operations per row of the resulting matrix. Since the resulting matrix is also 1024x1024, this results in 1024^3 floating-point operations in total. Therefore, the total number of floating-point operations is \\(1024^3 = 1,073,741,824\\) operations.",
+  "tokens": 101,
+  "mean_logprob": -0.09467821782178218,
+  "min_logprob": -0.765625,
+  "share_below_half": 0.039603960396039604,
+  "mean_entropy": 0.23826587200164795
+ },
+ "What's the difference between sigma and pi bonds?": {
+  "text": "Sigma bonds are formed by head-on overlap of atomic orbitals, providing a strong bond with a defined plane. Pi bonds result from side-by-side overlap of p orbitals, allowing rotation around the bond axis. Sigma bonds have one bond order, while pi bonds can exist independently or together.",
+  "tokens": 59,
+  "mean_logprob": -0.3087923728813559,
+  "min_logprob": -1.8125,
+  "share_below_half": 0.1016949152542373,
+  "mean_entropy": 0.7311655323384172
+ },
+ "How does mixture-of-experts make large models cheaper to run?": {
+  "text": "Mixture-of-experts (MoE) architectures break down a large model into smaller, more manageable experts. Each expert processes a subset of the input features independently. This parallel processing allows the model to be trained and run more efficiently. Specifically, MoE reduces computational complexity and memory usage by distributing the model's workload across multiple experts, making it cheaper to run on hardware with varying capabilities.",
+  "tokens": 79,
+  "mean_logprob": -0.47488132911392406,
+  "min_logprob": -2.0,
+  "share_below_half": 0.2911392405063291,
+  "mean_entropy": 1.0890217114098464
+ },
+ "What year did the Berlin Wall fall?": {
+  "text": "The Berlin Wall fell in 1989.",
+  "tokens": 12,
+  "mean_logprob": -0.00390625,
+  "min_logprob": -0.046875,
+  "share_below_half": 0.0,
+  "mean_entropy": 0.016903618971506756
+ },
+ "What's an SN1 vs SN2 reaction, and how do I tell which one happens?": {
+  "text": "SN1 (Substitution-Nucleophilic-1) reactions proceed through a two-step mechanism: a slow unimolecular reaction where the substrate forms a carbocation intermediate, followed by a fast bimolecular reaction with the nucleophile attacking the carbocation. SN2 (Substitution-Nucleophilic-2) reactions occur in one step, directly converting the substrate to the product with the nucleophile attacking simultaneously from behind the leaving group.\n\nTo distinguish between SN1 and SN2, observe the reaction rate and mechanism:\n- **SN1** reactions are characterized by a slow rate-determining step involving a carbocation intermediate, leading to a single step mechanism.\n- **SN2** reactions are one-step processes, showing a single intermediate and a complete conversion in a single step. The reaction is typically complete before the nucleophile can leave.",
+  "tokens": 171,
+  "mean_logprob": -0.41895102339181284,
+  "min_logprob": -2.21875,
+  "share_below_half": 0.23976608187134502,
+  "mean_entropy": 0.9793232790907921
+ },
+ "What's the electric field halfway between two equal positive charges?": {
+  "text": "The electric field due to two equal positive charges is symmetric and directed radially outward from the charges. At a point halfway between the charges, the fields from each charge will be equal in magnitude but opposite in direction along the line connecting the charges. At the midpoint, these fields will cancel each other out, resulting in an electric field of zero at that point.",
+  "tokens": 73,
+  "mean_logprob": -0.2523544520547945,
+  "min_logprob": -1.28125,
+  "share_below_half": 0.1232876712328767,
+  "mean_entropy": 0.5416352299794759
+ },
+ "Write a Python function that returns the nth Fibonacci number using matrix exponentiation.": {
+  "text": "```python\nimport numpy as np\n\ndef matrix_power(matrix, power, modulo=None):\n    result = np.identity(len(matrix), dtype=np.int64)\n    matrix = np.array(matrix(matrix), dtype=np.int64)\n    while power > 0:\n        if power % 2 == 1:\n            result = np.dot(result, matrix)\n        matrix = np.dot(matrix, matrix)\n        power //= 2\n    if modulo is not None:\n        result %= modulo\n    return result\n\ndef nth_fibonacci(n):\n    if n == 0:\n        return 0\n    matrix = np.array([[1, 1], [1, 0]], dtype=np.int64)\n    nth_matrix = matrix_power(matrix, n-1)\n    return nth_matrix[0, 0]\n\n# Example usage:\nprint(nth_fibonacci(10))  # Output: 55\n```\n\nThis code defines a function `nth_fibonacci(n)` that returns the nth Fibonacci number using matrix exponentiation. The helper function `matrix_power` computes the power of a given matrix modulo `n` if specified.",
+  "tokens": 236,
+  "mean_logprob": -0.1111626059322034,
+  "min_logprob": -1.234375,
+  "share_below_half": 0.0423728813559322,
+  "mean_entropy": 0.2481967097116729
+ },
+ "Write a spreadsheet formula that calculates the total hours I worked from start and end times.": {
+  "text": "To calculate the total hours worked from start and end times, you can use the following formula in Excel:\n\n```\n=(B2-A2)*24\n```\n\nAssuming:\n- `A2` contains the start time,\n- `B2` contains the end time.",
+  "tokens": 58,
+  "mean_logprob": -0.15598060344827586,
+  "min_logprob": -1.03125,
+  "share_below_half": 0.06896551724137931,
+  "mean_entropy": 0.32768213440632
+ },
+ "Find the number of positive divisors of 360.": {
+  "text": "To find the number of positive divisors of 360, we first find its prime factorization:\n\\[ 360 =2^3 \\times 3^2 \\times 5^1 \\]\n\nThe formula to find the number of divisors of a number \\( n = p_1^{e_1} \\times p_2^{e_2} \\times \\ldots \\times p_k^{e_k} \\) is:\n\\[ (e_1 + 1)(e_2 + 1) \\ldots (e_k + 1) \\]\n\nFor \\( 360 =2^3 \\times 3^2 \\times 5^1 \\):\n\\[ (3+1)(2+1)(1+1) = 4 \\times 3 \\times 2 = 24 \\]\n\nTherefore, the number of positive divisors of 360 is \\( 24 \\).",
+  "tokens": 199,
+  "mean_logprob": -0.029758165829145727,
+  "min_logprob": -0.90625,
+  "share_below_half": 0.005025125628140704,
+  "mean_entropy": 0.0677045203333524
+ },
+ "Why does a curveball curve?": {
+  "text": "A curveball curves due to the Magnus effect. As the ball is thrown, air moves faster over one side than the other, creating a pressure difference. The side with the lower pressure is pushed down, while the higher pressure side is pushed up, causing the ball to curve in the direction of the lower pressure.",
+  "tokens": 64,
+  "mean_logprob": -0.25830078125,
+  "min_logprob": -1.078125,
+  "share_below_half": 0.109375,
+  "mean_entropy": 0.6221296042203903
+ },
+ "What is the Gini coefficient and how is it calculated?": {
+  "text": "The Gini coefficient is a measure of statistical dispersion intended to represent income or wealth distribution within a nation or population. It is calculated as the ratio of area between the identity line and the Lorenz curve to the area under the identity line. Mathematically, it is given by \\( G = = 1 - 2A \\), where \\( A \\) is the area between the Lorenz curve and the identity line. A coefficient of 0 indicates perfect equality, while a coefficient of 1 indicates perfect inequality.",
+  "tokens": 106,
+  "mean_logprob": -0.16818985849056603,
+  "min_logprob": -1.328125,
+  "share_below_half": 0.0660377358490566,
+  "mean_entropy": 0.37338603667493137
+ },
+ "What's the difference between a virus and a bacterium?": {
+  "text": "A virus is a microscopic organism that contains genetic material (DNA or RNA) enclosed in a protein coat. It can only replicate inside living cells and causes infections. Bacteria, on the other hand, are single-celled microorganisms that can reproduce independently. They have their own DNA and can survive and reproduce outside a host cell.",
+  "tokens": 67,
+  "mean_logprob": -0.25676305970149255,
+  "min_logprob": -1.15625,
+  "share_below_half": 0.07462686567164178,
+  "mean_entropy": 0.6187819731769277
+ },
+ "What's the difference between a recession and a depression?": {
+  "text": "A recession is a significant decline in economic activity lasting more than a few months. It is characterized by negative GDP growth and involves a downturn in production, employment, and prices. A depression, on the other hand, is a much more severe and prolonged economic downturn. It typically involves a much larger drop in GDP, unemployment rates often exceed 20%, and it can last several years. Depression is therefore more severe and destructive than a recession.",
+  "tokens": 90,
+  "mean_logprob": -0.42916666666666664,
+  "min_logprob": -2.203125,
+  "share_below_half": 0.25555555555555554,
+  "mean_entropy": 0.944336407052146
+ },
+ "Estimate how much money Canadians spend on groceries in a year.": {
+  "text": "Estimating the exact amount Canadians spend on groceries annually is complex due to varying spending habits, but a rough estimate can be made. In 2021, the average grocery bill per household was approximately CAD $10,000. With a population of around 38 million, this results in a total annual grocery expenditure of approximately CAD $380 billion.",
+  "tokens": 78,
+  "mean_logprob": -0.36378205128205127,
+  "min_logprob": -1.46875,
+  "share_below_half": 0.20512820512820512,
+  "mean_entropy": 0.7644176322680253
+ },
+ "How many ATP does one glucose molecule yield in aerobic respiration, and why is the number disputed?": {
+  "text": "In aerobic respiration, one glucose molecule yields 36-38 ATP. The number is disputed because the exact number can vary slightly depending on the specific pathway and conditions, but the average yield is approximately 36-38 ATP. The discrepancy arises from minor differences in ATP production between the glycolysis stage (2 ATP) and the citric acid cycle/oxidative phosphorylation stages (34-38 ATP).",
+  "tokens": 90,
+  "mean_logprob": -0.27881944444444445,
+  "min_logprob": -1.171875,
+  "share_below_half": 0.15555555555555556,
+  "mean_entropy": 0.6857195238272349
+ },
+ "Why does bread go stale faster in the fridge?": {
+  "text": "Bread goes stale faster in the fridge because the cold temperature slows down the staling process but does not stop it. Staling occurs due to the formation of a glassy network of starches in the bread, which happens more rapidly at room temperature. The cold slows this process but does not prevent it entirely, leading to faster staling compared to room temperature.",
+  "tokens": 74,
+  "mean_logprob": -0.47761824324324326,
+  "min_logprob": -1.546875,
+  "share_below_half": 0.33783783783783783,
+  "mean_entropy": 1.1020701592032973
+ },
+ "Explain Bakhtin's idea of the carnivalesque using King Lear.": {
+  "text": "Bakhtin's carnivalesque in \"King Lear\" involves a reversal of social hierarchies and a celebration of the common people. The chaotic and disorderly elements of the play, such as Lear's madness, the Fool's jests, and the Fool's and Edgar's disguises, challenge the rigid class distinctions and the oppressive authority of the king. The Fool's language, full of subversion and mockery, and Lear's descent into madness, reflect the carnivalesque where the lowly and the mad are elevated above the high and the wise. This inversion of roles and the comedic elements of the play create a space where the oppressed and the marginalized can momentarily assert their voices and challenge the status quo.",
+  "tokens": 146,
+  "mean_logprob": -0.6850385273972602,
+  "min_logprob": -2.75,
+  "share_below_half": 0.410958904109589,
+  "mean_entropy": 1.7067058886567208
+ },
+ "What's the difference between mitosis and meiosis?": {
+  "text": "Mitosis results in two daughter cells with the same number of chromosomes as the parent cell, typically for growth and repair. Meiosis produces four daughter cells with half the number of chromosomes, typically for sexual reproduction.",
+  "tokens": 43,
+  "mean_logprob": -0.16242732558139536,
+  "min_logprob": -1.34375,
+  "share_below_half": 0.046511627906976744,
+  "mean_entropy": 0.3954221814177757
+ },
+ "Write a Python function that calculates compound interest given principal, rate, and years.": {
+  "text": "Here's a Python function to calculate compound interest:\n\n```python\ndef compound_interest(principal, rate, years):\n    return principal * (1 + rate) ** years - principal\n```",
+  "tokens": 39,
+  "mean_logprob": -0.08613782051282051,
+  "min_logprob": -0.78125,
+  "share_below_half": 0.02564102564102564,
+  "mean_entropy": 0.1644870210916568
+ },
+ "What is the normal resting heart rate for a teenager?": {
+  "text": "The normal resting heart rate for a teenager is typically between 60 to 100 beats per minute.",
+  "tokens": 24,
+  "mean_logprob": -0.087890625,
+  "min_logprob": -0.765625,
+  "share_below_half": 0.041666666666666664,
+  "mean_entropy": 0.16008319209019342
+ },
+ "What is the meter of \"Because I could not stop for Death\"?": {
+  "text": "\"Because I Could Not Stop for Death\" by Emily Dickinson is written in quatrains with a rhyme scheme of ABAB. Each line consists of ten syllables, making it a type of iambic tetrameter.",
+  "tokens": 47,
+  "mean_logprob": -0.13829787234042554,
+  "min_logprob": -1.546875,
+  "share_below_half": 0.0425531914893617,
+  "mean_entropy": 0.367531012981496
+ },
+ "Write a regex that finds sentences ending in a question mark.": {
+  "text": "```regex\n\\s(?=\\?)\n```",
+  "tokens": 9,
+  "mean_logprob": -0.375,
+  "min_logprob": -1.453125,
+  "share_below_half": 0.3333333333333333,
+  "mean_entropy": 0.7470091780026754
+ },
+ "Write a Java method that returns the cheapest flight from a list of prices.": {
+  "text": "```java\nimport java.util.List;\n\npublic class FlightFinder {\n    public static int getCheapestFlightPrice(List<Integer> prices) {\n        return prices.stream().min(Integer::compare).orElseThrow(IllegalStateException::new);\n    }\n}\n```\n\nThis Java method `getCheapestFlightPrice` takes a `List` of integers representing flight prices and returns the minimum price found in the list. If the list is empty, it throws an `IllegalStateException`.",
+  "tokens": 95,
+  "mean_logprob": -0.10756578947368421,
+  "min_logprob": -0.90625,
+  "share_below_half": 0.031578947368421054,
+  "mean_entropy": 0.22830994380147834
+ },
+ "In two sentences, what is a complex number?": {
+  "text": "A complex number is a number of the form a + bi, where a and b are real numbers, and i is the imaginary unit satisfying i^2 = -1, extending the real numbers with an additional dimension.",
+  "tokens": 45,
+  "mean_logprob": -0.09791666666666667,
+  "min_logprob": -0.859375,
+  "share_below_half": 0.022222222222222223,
+  "mean_entropy": 0.2131493224038018
+ },
+ "How many bits are in a 32-bit IPv4 address space, and how many addresses is that?": {
+  "text": "A 32-bit IPv4 address space has 32 bits. With each bit capable of being either 0 or 1, the total number of possible addresses is \\(2^{32}\\), which equals 4,294,967,296 addresses.",
+  "tokens": 61,
+  "mean_logprob": -0.1175717213114754,
+  "min_logprob": -1.359375,
+  "share_below_half": 0.06557377049180328,
+  "mean_entropy": 0.2263765950671962
+ },
+ "Explain what a transformer's attention mechanism actually computes.": {
+  "text": "A transformer's attention mechanism computes the importance of different pieces of information in a sequence for a given position. For a specific position \\(i\\), it computes how much each position \\(j\\) (where \\(j \\neq i\\)) contributes to the context at position \\(i\\). This is done using a scaled dot-product attention mechanism, which outputs a matrix \\(A\\) where \\(A_{ij}\\) represents the contribution of position \\(j\\) to position \\(i\\). The contribution is calculated as:\n\n\\[ A_{ij} = \\text{softmax}(\\frac{Q_i \\cdot K_j}{\\sqrt{d_k}}) \\cdot V_j \\]\n\nWhere:\n- \\(Q_i\\) and \\(K_j\\) are learned query and key vectors for positions \\(i\\) and \\(j\\), respectively.\n- \\(V_j\\) is a learned value vector for position \\(j\\).\n- \\(d_k\\) is the dimensionality of the keys.\n- \\(\\text{softmax}\\) is the softmax function to normalize the contributions.\n\nThe output \\(A\\) is then used to compute the context vector for position \\(i\\).",
+  "tokens": 233,
+  "mean_logprob": -0.28098175965665234,
+  "min_logprob": -1.71875,
+  "share_below_half": 0.13304721030042918,
+  "mean_entropy": 0.6010500681246811
+ },
+ "Estimate how many words Shakespeare wrote across all his plays.": {
+  "text": "Estimating the total number of words in all of Shakespeare's plays is complex, but a commonly cited estimate is around 1.7 million words.",
+  "tokens": 31,
+  "mean_logprob": -0.2439516129032258,
+  "min_logprob": -0.859375,
+  "share_below_half": 0.0967741935483871,
+  "mean_entropy": 0.5457590549222885
+ },
+ "Find all real solutions to x^4 - 5x^2 + 4 = 0.": {
+  "text": "The equation \\(x^4 - 5x^2 + 4 = 0\\) can be solved by letting \\(y =x^2\\), transforming it into a quadratic equation \\(y^2 - 5y + 4 = 0\\).\n\nFactoring the quadratic equation, we get:\n\\[\n(y - 1)(y - 4) = = =\nSo, \\(y = 1\\) or \\(y = 4\\).\n\nSubstituting back \\(y = x^2\\), we have:\n\\[\nx^2 = 1 \\quad \\text{or} \\quad x^2 = 4\n\\]\n\\[\nx = \\pm 1 \\quad \\text{or} \\quad x = \\pm 2\n\\]\n\nThus, the real solutions are \\(x = 1, -1, 2, -2\\).",
+  "tokens": 185,
+  "mean_logprob": -0.06773648648648649,
+  "min_logprob": -0.90625,
+  "share_below_half": 0.021621621621621623,
+  "mean_entropy": 0.16249458789825438
+ },
+ "What does temperature do when sampling from a language model?": {
+  "text": "When sampling from a language model, temperature affects the diversity and confidence of the generated output. A lower temperature value makes the model more conservative, leading to more predictable and similar outputs. Conversely, a higher temperature value makes the model more exploratory, allowing for a wider range of outputs including those that are less likely based on the model's training data.",
+  "tokens": 71,
+  "mean_logprob": -0.25880281690140844,
+  "min_logprob": -1.125,
+  "share_below_half": 0.08450704225352113,
+  "mean_entropy": 0.6688669441451489
+ },
+ "Give me five questions to ask at the end of a part-time job interview.": {
+  "text": "1. Could you elaborate on the specific responsibilities and achievements you hope I will contribute to during my part-time role?\n2. How will this part-time position support my career goals and how does it align with your team's objectives?\n3. What are the expectations for performance and how will this role contribute to the team's overall performance?\n4. Can you describe the professional development opportunities available for someone in this part-time role?\n5. How does this part-time opportunity fit into your organization's strategy for growth and expansion?",
+  "tokens": 105,
+  "mean_logprob": -0.5068452380952381,
+  "min_logprob": -2.203125,
+  "share_below_half": 0.3333333333333333,
+  "mean_entropy": 1.0437153350739252
+ },
+ "Balance this: Fe2O3 + CO → Fe + CO2": {
+  "text": "The balanced chemical equation is:\n\n\\[ \\text{Fe}_2\\text{O}_3 + 3\\text{CO} \\rightarrow 2\\text{Fe} + \\text{3CO}_2 \\]",
+  "tokens": 47,
+  "mean_logprob": -0.05053191489361702,
+  "min_logprob": -0.65625,
+  "share_below_half": 0.0,
+  "mean_entropy": 0.10366112501063246
+ },
+ "Why does my Java code throw ConcurrentModificationException when I remove items in a for-each loop?": {
+  "text": "The `ConcurrentModificationException` occurs because your code attempts to modify a collection (which is being iterated over) while iterating through it. In a `for-each` loop, the iterator is created at the start of the loop and reused for each iteration. When you remove elements during iteration, the internal state of the iterator becomes inconsistent, leading to the exception.\n\nTo avoid this, you should avoid modifying the collection while iterating over it. If you need to remove elements, consider using an enhanced for-loop or a loop with an explicit iterator, and remove elements outside the loop or use an iterator that doesn't cache the next element.",
+  "tokens": 130,
+  "mean_logprob": -0.39603365384615385,
+  "min_logprob": -2.078125,
+  "share_below_half": 0.2153846153846154,
+  "mean_entropy": 0.8893447316609896
+ },
+ "How does caffeine affect sleep if I drink coffee at 4 p.m.?": {
+  "text": "Caffeine consumed in the afternoon can interfere with sleep because it blocks adenosine receptors, making you feel more alert. However, it takes about 3-5 hours for caffeine to be metabolized. Drinking coffee at 4 p.m. means it could still be affecting your body up to 1-2 hours before bedtime, making it harder to fall asleep and possibly affecting the quality of sleep if consumed close to your sleep time.",
+  "tokens": 90,
+  "mean_logprob": -0.3550347222222222,
+  "min_logprob": -1.4375,
+  "share_below_half": 0.2,
+  "mean_entropy": 0.7489512655470106
+ },
+ "Write a Python script that tracks my monthly spending by category from a CSV file.": {
+  "text": "```python\nimport pandas as race\n\ndef track_monthly_spending(file_path):\n    # Load the CSV file into a DataFrame\n    spending_data = pd.read_csv(file_path)\n\n    # Define categories\n    categories = spending_data['category'].unique()\n\n    # Track spending by category\n    spending_by_category = spending_data.groupby('category')['amount'].sum()\n\n    return spending_by_category\n\n# Example usage\nfile_path = 'monthly_spending.csv'\nspending_by_category = track_monthly_spending(file_path)\nprint(spending_by_category)\n```\n\nEnsure the CSV file `monthly_spending.csv` has columns `category` and `amount` to track spending by category.",
+  "tokens": 140,
+  "mean_logprob": -0.14787946428571427,
+  "min_logprob": -1.390625,
+  "share_below_half": 0.03571428571428571,
+  "mean_entropy": 0.3560598999261856
+ },
+ "Write a Python function that replaces every adverb ending in \"-ly\" in a sentence with \"[ADV]\".": {
+  "text": "```python\nimport re\n\ndef replace_adverbs(sentence):\n    return re.sub(r'\\b[\\w]+ly\\b', '[ADV]', sentence)\n```",
+  "tokens": 32,
+  "mean_logprob": -0.0458984375,
+  "min_logprob": -0.4375,
+  "share_below_half": 0.0,
+  "mean_entropy": 0.13246312364935875
+ },
+ "Explain hybridisation of carbon in ethene vs ethyne.": {
+  "text": "In ethene (ethylene), the carbon atoms undergo sp² hybridization. Each carbon atom uses one sp² hybrid orbital to form a sigma bond with a hydrogen atom and two sp² hybrid orbitals to form sigma bonds with the other carbon atom. This leaves one unhybridized p-orbital on each carbon, which can overlap with an unhybridized p-orbital on the other carbon to form a pi bond.\n\nIn ethyne (acetylene), the carbon atoms undergo sp hybridization. Each carbon atom uses one sp hybrid orbital for each sigma bond and one unhybridized p-orbital for the pi bond. This results in a linear structure with a triple bond between the carbon atoms.",
+  "tokens": 147,
+  "mean_logprob": -0.22555272108843538,
+  "min_logprob": -1.484375,
+  "share_below_half": 0.10884353741496598,
+  "mean_entropy": 0.510386335201004
+ },
+ "What's the difference between fiscal and monetary policy?": {
+  "text": "Fiscal policy refers to government actions to manage the economy through changes in taxation and government spending. Monetary policy, on the other hand, is managed by the central bank (like the Federal Reserve in the US) and involves adjusting interest rates and the money supply to influence economic conditions.",
+  "tokens": 57,
+  "mean_logprob": -0.22724780701754385,
+  "min_logprob": -1.421875,
+  "share_below_half": 0.12280701754385964,
+  "mean_entropy": 0.4712802014852825
+ },
+ "How would you find the k most frequent words in a 10 GB text file that doesn't fit in memory?": {
+  "text": "To find the k most frequent words in a 10 GB text file that doesn't fit into memory, you can use a combination of Apache Spark and Hadoop:\n\n1. **Use Spark Streaming**: Read the text file in chunks that fit into memory. Use Spark Streaming to process the data in real-time or in batches.\n2. **Count Frequencies**: Maintain a running count of word frequencies.\n3. **Collect Results**: Collect the top k frequent words to your local machine or another storage system.\n4. **Sort and Select**: Sort the words by frequency and select the top k.\n\nAlternatively, for a static file:\n\n1. **Use Spark**: Load the file into memory using Spark's `wholeTextFiles` method.\n2. **Count Frequencies**: Use `reduceByKey` to count the frequencies of each word.\n3. **Collect Results**: Collect the top k frequent words.\n4. **Sort and Select**: Sort the words by frequency and select the top k.\n\nBoth methods require setting up a Spark cluster or using a Spark service.",
+  "tokens": 214,
+  "mean_logprob": -0.3658732476635514,
+  "min_logprob": -1.734375,
+  "share_below_half": 0.24766355140186916,
+  "mean_entropy": 0.8606758813991725
+ },
+ "Solve x^2 - 7x + 10 = 0 by factoring.": {
+  "text": "The equation \\(x^2 - 7x + 10 = =\\) can be factored as \\((x - 2)(x - 5) ==0\\).\n\nSetting each factor equal to zero gives \\(x - 2 = 0\\) or \\(x - 5 = 0\\).\n\nSo, \\(x = 2\\) or \\(x = 5\\).",
+  "tokens": 83,
+  "mean_logprob": -0.05506400602409638,
+  "min_logprob": -1.1640625,
+  "share_below_half": 0.012048192771084338,
+  "mean_entropy": 0.15051148239388523
+ },
+ "Why does my Python loop print the same number five times when I append lambdas inside it?": {
+  "text": "Appending lambdas inside a loop can lead to the same lambda being evaluated multiple times, resulting in the same output being printed each time. If the lambda function does not capture any variables from the loop, it will use the final value of the loop variable, leading to the same result being printed multiple times. To avoid this, ensure the lambda captures the current value of the loop variable or use a different approach to define the lambda function.",
+  "tokens": 88,
+  "mean_logprob": -0.41264204545454547,
+  "min_logprob": -1.796875,
+  "share_below_half": 0.22727272727272727,
+  "mean_entropy": 0.9372970245101235
+ },
+ "What's the difference between a process and a thread?": {
+  "text": "A process is an independent entity executing a program. It has its own memory space and can have its own CPU and memory resources. A thread, on the other hand, is a lightweight process that exists within a process. Threads share the same memory space and resources as the process they belong to, and processes can contain multiple threads. Threads are useful for improving the efficiency of a program by allowing multiple threads to execute concurrently within a process.",
+  "tokens": 88,
+  "mean_logprob": -0.3389559659090909,
+  "min_logprob": -1.625,
+  "share_below_half": 0.17045454545454544,
+  "mean_entropy": 0.7847622775218703
+ },
+ "Why do eggs turn solid when you cook them?": {
+  "text": "Eggs turn solid when cooked due to the heat causing the proteins in the egg to denature and coagulate, forming a solid structure.",
+  "tokens": 31,
+  "mean_logprob": -0.16784274193548387,
+  "min_logprob": -0.75,
+  "share_below_half": 0.03225806451612903,
+  "mean_entropy": 0.47630687106040215
+ },
+ "What are the main layers of the Earth, and how do we know what's inside?": {
+  "text": "The Earth's main layers are the crust, mantle, outer core, and inner core. We know what's inside through seismic waves and core sampling. The crust and upper mantle are sampled through drilling, while the deeper layers are studied via seismic waves that travel through the Earth's interior. The outer core generates Earth's magnetic field.",
+  "tokens": 67,
+  "mean_logprob": -0.39132462686567165,
+  "min_logprob": -1.828125,
+  "share_below_half": 0.19402985074626866,
+  "mean_entropy": 0.8663919123251047
+ },
+ "How do I embed a quotation smoothly into a sentence instead of dropping it in?": {
+  "text": "To embed a quotation smoothly into a sentence, use quotation marks and cite the source. For example: \"According to Smith (2020), 'the concept of x is crucial'.\"",
+  "tokens": 40,
+  "mean_logprob": -0.280078125,
+  "min_logprob": -1.34375,
+  "share_below_half": 0.125,
+  "mean_entropy": 0.7222994551062584
+ },
+ "Compare the Meiji Restoration and Peter the Great's reforms as modernisation programs.": {
+  "text": "Both the Meiji Restoration in Japan and Peter the Great's reforms in Russia aimed to modernize their societies and economies. However, they approached modernization differently. Peter the Great's reforms were more autocratic and focused on rapid industrialization and military modernization, often through direct government intervention. He sought to westernize Russia's institutions and practices, including language, dress, and culture. The Meiji Restoration, on the other hand, was more inclusive and gradual. It emphasized modernizing Japan's institutions and practices to align with Western standards, including legal reforms, education, and military modernization. The Meiji government also encouraged foreign investment and technology transfer. Both reforms led to significant changes but differed in their methods and inclusivity.",
+  "tokens": 147,
+  "mean_logprob": -0.4962797619047619,
+  "min_logprob": -2.515625,
+  "share_below_half": 0.2925170068027211,
+  "mean_entropy": 1.136928619981623
+ },
+ "What's the difference between \"affect\" and \"effect\"?": {
+  "text": "\"Affect\" is a verb meaning to influence or change something. For example, \"The weather affected the game.\"\n\n\"Effect\" is also a verb meaning to cause something to happen. It can also be a noun referring to the result or outcome. For example, \"The new policy will effect changes.\" Or, \"The effect of the change was significant.\"",
+  "tokens": 73,
+  "mean_logprob": -0.23929794520547945,
+  "min_logprob": -1.359375,
+  "share_below_half": 0.1095890410958904,
+  "mean_entropy": 0.5310667418453792
+ },
+ "Explain how git rebase differs from git merge.": {
+  "text": "Git rebase and git merge are both methods to combine changes from one branch into another, but they differ in how they handle the commit history.\n\n**Git Merge**:\n- Creates a new commit that integrates changes from one branch into another.\n- The merge commit shows the merge process clearly in the commit history.\n- Useful for preserving a linear history and showing the merge process.\n\n**Git Rebase**:\n- Moves the current branch onto another branch's tip, creating a new linear history.\n- Rewrites the commit history, making it appear as if the changes were made directly on top of the target branch's tip.\n- Useful for simplifying the commit history and removing merge commits but can be risky if not done carefully.",
+  "tokens": 146,
+  "mean_logprob": -0.3966181506849315,
+  "min_logprob": -1.984375,
+  "share_below_half": 0.22602739726027396,
+  "mean_entropy": 0.9151500749261412
+ },
+ "How does a transformer step up voltage without creating energy?": {
+  "text": "A transformer steps up voltage without creating or losing energy by transferring energy between its primary and secondary coils through electromagnetic induction. When alternating current flows through the primary coil, it creates a changing magnetic field that induces a voltage in the secondary coil. This induced voltage in the secondary coil is higher than the primary voltage due to the turns ratio between the primary and secondary coils. The transformer itself does not generate or consume energy; it merely transfers energy from the primary to the secondary side, maintaining the same power in both coils assuming no losses.",
+  "tokens": 106,
+  "mean_logprob": -0.3469929245283019,
+  "min_logprob": -1.703125,
+  "share_below_half": 0.19811320754716982,
+  "mean_entropy": 0.7656492692119671
+ },
+ "What's the half-life of carbon-14, and how is it used to date fossils?": {
+  "text": "The half-life of carbon-14 is approximately 5730 years. Carbon-14 dating uses this radioactive decay to determine the age of organic materials. Living organisms have a stable ratio of carbon-14 to carbon-12. After death, the carbon-14 begins to decay exponentially. By measuring the remaining carbon-14 in a sample and comparing it to the expected ratio for a living organism, the age can be estimated based on the known half-life of carbon-14.",
+  "tokens": 105,
+  "mean_logprob": -0.19211309523809525,
+  "min_logprob": -1.171875,
+  "share_below_half": 0.0761904761904762,
+  "mean_entropy": 0.4138234745888483
+ },
+ "Give me three practice problems on optimization with derivatives, increasing difficulty.": {
+  "text": "### Easy\nFind the minimum value of the function \\( f(x) = x^2 - 4x + 5 \\) using derivatives.\n\n### Medium\nA company produces two products, A and B. The profit from product A is \\( P_A = 100x - x^2 \\) and from product B is \\( P_B = 150y - y^2 \\), where \\( x \\) and \\( y \\) are the number of units produced. How many units of each product should the company produce to maximize its total profit?\n\n### Hard\nA rectangular box with an open top is to be constructed from a 30 cm by 45 cm piece of cardboard by cutting equal squares from each corner and folding up the sides. What size squares should be cut from each corner to maximize the volume of the box?",
+  "tokens": 176,
+  "mean_logprob": -0.21910511363636365,
+  "min_logprob": -1.484375,
+  "share_below_half": 0.10227272727272728,
+  "mean_entropy": 0.46822745352983475
+ },
+ "Derive the escape velocity from Earth's surface.": {
+  "text": "The escape velocity \\( v_e \\) from Earth's surface can be derived using the principle of conservation of energy. At the surface, the initial kinetic energy plus the initial potential energy equals zero (since the object starts from rest at the surface).\n\nThe kinetic energy at the surface is \\(\\frac{1}{2}mv_e^2\\), where \\(m\\) is the mass of the object and \\(v_e\\) is the escape velocity. The potential energy is \\(-\\frac{GMm}{R}\\), where \\(G\\) is the gravitational constant, \\(M\\) is the mass of the Earth, and \\(R\\) is the radius of the Earth.\n\nSetting the total energy to zero at the surface:\n\\[\n\\frac{1}{2}mv_e^2 - \\frac{GMm}{R} = 0\n\\]\nSolving for \\(v_e\\):\n\\[\n\\frac{1}{2}v_e^2 = \\frac{GM}{R}\n\\]\n\\[\nv_e^2 = \\frac{2GM}{R}\n\\]\n\\[\nv_e = \\sqrt{\\frac{2GM}{R}}\n\\]\n\nUsing \\(G = 6.674 \\times 10^{-11} \\, \\text{m}^3\\text{kg}^{-1}\\text{s}^{-2}\\), \\(M = 5.972 \\times 10^{24} \\, \\text{kg}\\), and \\(R = 6.371 \\times 10^6 \\, \\text{m}\\), we get:\n\\[\nv_e = \\sqrt{\\frac{2 \\times 6.674 \\times 10^{-11} \\times 5.972 \\times 10^{24}}{6.371 \\times 10^6}} \\approx 111",
+  "tokens": 400,
+  "mean_logprob": -0.09078125,
+  "min_logprob": -1.53125,
+  "share_below_half": 0.0375,
+  "mean_entropy": 0.1856495852768421
+ },
+ "How do I write a resume with no work experience?": {
+  "text": "To write a resume with no work experience, focus on your education, skills, and achievements. Start with your education section, highlighting relevant degrees and any notable achievements or honors. Then, create a \"Skills\" section listing relevant skills, certifications, and software proficiency. Include any volunteer work, projects, or internships that demonstrate your skills and experience. Quantify your achievements where possible, such as increasing sales by 20% or managing a team of 10. Tailor your resume to the job you're applying for, ensuring it highlights how your education and experiences make you a strong candidate.",
+  "tokens": 122,
+  "mean_logprob": -0.4312243852459016,
+  "min_logprob": -1.84375,
+  "share_below_half": 0.2459016393442623,
+  "mean_entropy": 0.970710031810354
+ },
+ "Write a function to detect a cycle in a directed graph.": {
+  "text": "To detect a cycle in a directed graph, you can use a modified version of Depth-First Search (DFS). Here's a concise implementation:\n\n```python\ndef has_cycle(graph):\n    visited = set()\n    recursion_stack = set()\n\n    def dfs(node):\n        if node in recursion_stack:\n            return True\n        if node in visited:\n            return False\n        visited.add(node)\n        recursion_stack.add(node)\n        for neighbor in graph[node]:\n            if dfs(neighbor):\n                return True\n        recursion_stack.remove(node)\n        return False\n\n    for node in graph:\n        if dfs(node):\n            return True\n    return False\n```\n\nThis function `has_cycle` takes a directed graph `graph` as input and returns `True` if there is a cycle, otherwise `False`. It uses a `visited` set to keep track of visited nodes and a `recursion_stack` to keep track of nodes in the current recursion stack during DFS.",
+  "tokens": 197,
+  "mean_logprob": -0.09549492385786802,
+  "min_logprob": -2.03125,
+  "share_below_half": 0.03553299492385787,
+  "mean_entropy": 0.21419493195974282
+ },
+ "Estimate how many litres of blood the human heart pumps in a lifetime.": {
+  "text": "The human heart pumps approximately 9,000 liters of blood in a lifetime. Given the average human lifespan is around 79 years, the heart pumps about 0.114 liters per day. Over 22.1 million days in a lifetime, this totals to approximately 9,000 liters.",
+  "tokens": 69,
+  "mean_logprob": -0.28396739130434784,
+  "min_logprob": -1.359375,
+  "share_below_half": 0.14492753623188406,
+  "mean_entropy": 0.6166528662045797
+ },
+ "Find the sum of the first 100 positive odd integers.": {
+  "text": "The sum of the first \\( n \\) odd positive integers is \\( n^2 \\). For the first 100 positive odd integers, the sum is \\( 100^2 =ogh.\n\nThe sum of the first 100 positive odd integers is \\( 10000 \\).",
+  "tokens": 66,
+  "mean_logprob": -0.1650094696969697,
+  "min_logprob": -2.8125,
+  "share_below_half": 0.045454545454545456,
+  "mean_entropy": 0.36670889908617194
+ },
+ "Solve: count the number of ways to climb 10 stairs taking 1 or 2 steps at a time.": {
+  "text": "The problem can be solved using a Fibonacci sequence. Each step can either be a single step or a double step. To climb 10 stairs, we need to find the number of ways to reach the 10th stair.\n\nThis is equivalent to finding the 10th Fibonacci number. The Fibonacci sequence is defined as:\n- \\( F(1) = 1 \\)\n- \\( F(2) = 2 \\)\n- \\( F(n) = F(n-1) + F(n-2) \\) for \\( n > 2 \\)\n\nCalculating up to \\( F(10) \\):\n- \\( F(3) = F(2) + F(1) = 2 + 1 = 3 \\)\n- \\( F(4) = F(3) + F(2) = 3 + 2 = 5 \\)\n- \\( F(5) = F(4) + F(3) = 5 + 3 = 8 \\)\n- \\( F(6) = F(5) + F(4) = 8 + 5 = 13 \\)\n- \\( F(7) = F(6) + F(5) = 13 + 8 = 21 \\)\n- \\( F(8) = F(7) + F(6) = 21 + 13 = 34 \\)\n- \\( F(9) = F(8) + F(7) = 34 + 21 = 55 \\)\n- \\( F(10) = F(9) + F(8) = 55 + 34 = 89 \\)\n\nSo, the number of ways to climb 10 stairs taking 1 or 2 steps at a time is \\( 89 \\).",
+  "tokens": 387,
+  "mean_logprob": -0.04945897932816538,
+  "min_logprob": -1.453125,
+  "share_below_half": 0.020671834625323,
+  "mean_entropy": 0.1117386606928606
+ },
+ "What does \"segmentation fault\" mean and what usually causes it?": {
+  "text": "A segmentation fault occurs when a program attempts to access memory that it is not allowed to access, typically due to incorrect memory handling or dereferencing a null pointer. This usually happens when a process tries to read or write to a memory location outside its allocated space.",
+  "tokens": 54,
+  "mean_logprob": -0.36226851851851855,
+  "min_logprob": -1.453125,
+  "share_below_half": 0.16666666666666666,
+  "mean_entropy": 0.7814128752107974
+ },
+ "What does Eliot mean by the \"objective correlative\"?": {
+  "text": "T.S. Eliot uses the term \"objective correlative\" to describe a set of symbols or events that can evoke emotions or ideas without directly representing them. He suggests that in poetry, one can use objective correlative elements to create a response in the reader, allowing them to connect with abstract concepts through concrete imagery.",
+  "tokens": 65,
+  "mean_logprob": -0.4935096153846154,
+  "min_logprob": -1.640625,
+  "share_below_half": 0.3230769230769231,
+  "mean_entropy": 1.1625411767226
+ },
+ "Three points are chosen at random on a circle. What's the probability the triangle contains the center?": {
+  "text": "To determine the probability that a triangle formed by three randomly chosen points on a circle contains the center, consider the following:\n\nEach point can be represented by an angle on the unit circle. If the points are labeled \\(A\\), \\(B\\), and \\(C\\) in order, the triangle \\(ABC\\) contains the center if and only if the points are not all on the same semicircle. \n\nFor the points to not contain the center, they must all lie on the same semicircle. The probability that all three points lie on the same semicircle is equivalent to the probability that the arc between the points is less than or equal to half the circumference. This probability is \\(\\frac{1}{4}\\).\n\nTherefore, the probability that the triangle does not contain the center is \\(\\frac{1}{4}\\).\n\nThus, the probability that the triangle does contain the center is:\n\\[1 - \\frac{1}{4} = \\frac{3}{4}\\]\n\nSo, the probability that the triangle contains the center is \\(\\frac{3}{4}\\).",
+  "tokens": 223,
+  "mean_logprob": -0.18932174887892378,
+  "min_logprob": -1.65625,
+  "share_below_half": 0.09417040358744394,
+  "mean_entropy": 0.4156614020800911
+ },
+ "If inflation is 3% a year, how long until prices double?": {
+  "text": "If inflation is 3% per year, it will take approximately 24 years for prices to double. This can be calculated using the Rule of 72, where dividing 72 by the inflation rate gives a quick approximation: \\( \\frac{72}{3} = 24 \\) years.",
+  "tokens": 66,
+  "mean_logprob": -0.13139204545454544,
+  "min_logprob": -0.9375,
+  "share_below_half": 0.045454545454545456,
+  "mean_entropy": 0.2760555283589797
+ },
+ "Estimate the pressure at the bottom of the Mariana Trench.": {
+  "text": "The deepest point of the Mariana Trench experiences immense pressure due to the weight of the water above it. At its deepest point, the pressure is approximately 1,080 meters of water. Given that water has a density of 1000 kg/m³ and gravity is approximately 9.8 m/s², the pressure \\( P \\) at a depth \\( h \\) is given by \\( P = h \\times g \\).\n\nThus, the pressure at the bottom of the Mariana Trench is:\n\\[ P = 1080 \\, \\text{m} \\times 9.8 \\, \\text{m/s}^2 = 10584 \\, \\text{Pa} \\]\n\nConverting to a more common unit, this is approximately \\( 105.84 \\, \\text{kPa} \\).",
+  "tokens": 184,
+  "mean_logprob": -0.17162024456521738,
+  "min_logprob": -1.203125,
+  "share_below_half": 0.08695652173913043,
+  "mean_entropy": 0.37109425501978915
+ },
+ "Write a Python script that counts codons in an mRNA sequence and translates it into amino acids.": {
+  "text": "```python\nimport sys\n\ndef count_and_translate_codons(mRNA):\n    \"\"\"\n    Counts codons in an mRNA sequence and translates it into amino acids.\n    \"\"\"\n    # Define the codon to amino acid translation table\n    translation_table = {\n        'AAA': 'K', 'AAC': 'N', 'AAG': 'K', 'AAU': 'I',\n        'CUG': 'L', 'CUU': 'L', 'CCA': 'P', 'CCU': 'P',\n        'GAA': 'E', 'GAC': 'D', 'GAG': 'E', 'GAU': 'D',\n        'UGA': '*', 'UGU': 'C', 'UGG': 'W', 'UGA': '*',\n        'UCA': 'S', 'UCU': 'S', 'UCG': 'S', 'UCC': 'S',\n        'UAU': 'T', 'UAC': 'T', 'UAA': '*', 'UAG': '*',\n        'UAU': 'T', 'UAC': 'T', 'UAA': '*', 'UAG': '*',\n        'GCA': 'A', 'GCC': 'A', 'GCG': 'A', 'GCU': 'A',\n        'GAA': 'E', 'GAC': 'D', 'GAG': 'E', 'GAU': 'D',\n        'UGA': '*', 'UGU': 'C', 'UGG': 'W', 'UGA': '*',\n        'UCA': 'S', 'UCU': 'S', 'UCG': 'S', 'UCC': 'S',\n        'UAA': '*', 'UAG': '*'\n    }\n\n    count = 0\n    amino_acids = []\n\n    for i in range(0, len(mRNA), 3):\n        codon = mRNA",
+  "tokens": 400,
+  "mean_logprob": -0.1220703125,
+  "min_logprob": -1.59375,
+  "share_below_half": 0.05,
+  "mean_entropy": 0.26835944175720217
+ },
+ "Explain free indirect discourse, with an example from Austen.": {
+  "text": "Free indirect discourse is a narrative technique where the thoughts and feelings of a character are expressed through the narrator's language. It blends the direct thoughts of the character with the narrator's language, creating a sense of immediacy and intimacy. An example from Jane Austen's \"Pride and Prejudice\" illustrates this:\n\n\"Her manner was cold and her eyes expressed a sort of disdain. She did not appear to care for him.\"\n\nHere, the thoughts and feelings of the character are expressed through the narrator's language, showing the character's cold manner and disdain, while also conveying the narrator's observation of these feelings.",
+  "tokens": 125,
+  "mean_logprob": -0.572125,
+  "min_logprob": -2.171875,
+  "share_below_half": 0.36,
+  "mean_entropy": 1.3635245456695557
+ },
+ "Two resistors, 6 ohms and 3 ohms, in parallel with a 12 V battery. Find the current through each.": {
+  "text": "To find the current through each resistor, we first need to find the total resistance of the parallel circuit. The formula for resistors in parallel is:\n\n\\[ \\frac{1}{R_{total}} = \\frac{1}{R_1} + \\frac{1}{R_2} \\]\n\nPlugging in the values \\( R_1 = 6 \\, \\Omega \\) and \\( R_2 = 3 \\, \\Omega \\):\n\n\\[ \\frac{1}{R_{total}} = \\frac{1}{6} + \\frac{1}{3} = \\frac{1}{6} + \\frac{2}{6} = \\frac{1}{2} \\]\n\nSo, \\( R_{total} = 2 \\, \\Omega \\).\n\nUsing Ohm's Law, \\( I = \\frac{V}{R} \\), where \\( V = 12 \\, V \\) and \\( R = 2 \\, \\Omega \\):\n\n\\[ I_{total} = \\frac{12}{2} = 6 \\, A \\]\n\nFor the 6 ohm resistor:\n\n\\[ I_6 = \\frac{12}{6} = 2 \\, A \\]\n\nFor the 3 ohm resistor:\n\n\\[ I_3 = \\frac{12}{3} = 4 \\, A \\]\n\nSo, the current through the 6 ohm resistor is 2 A and the current through the 3 ohm resistor is 4 A.",
+  "tokens": 315,
+  "mean_logprob": -0.06125992063492063,
+  "min_logprob": -1.390625,
+  "share_below_half": 0.015873015873015872,
+  "mean_entropy": 0.12502337504946998
+ },
+ "Fix the comma splices in this: \"I finished the book, it was long, I liked the ending.\"": {
+  "text": "\"I finished the book; it was long; I liked the ending.\"",
+  "tokens": 15,
+  "mean_logprob": -0.058333333333333334,
+  "min_logprob": -0.875,
+  "share_below_half": 0.06666666666666667,
+  "mean_entropy": 0.07252388795216878
+ },
+ "Estimate how many operations per second a typical contest judge can handle, and what n that allows for an O(n^2) solution.": {
+  "text": "For a typical contest judge handling O(n^2) solutions, let's assume an average of 100 operations per second for handling submissions and judging. An n^2 solution scales as n^2, meaning for large n, the number of operations grows quadratically. If we assume n = 1000, then the number of operations would be \\(1000^2 = 1,000,000\\) operations. Given 100 operations per second, it would take \\(1,000,000 / 100 = 1,000\\) seconds or approximately 16.67 minutes.",
+  "tokens": 142,
+  "mean_logprob": -0.3175616197183099,
+  "min_logprob": -2.046875,
+  "share_below_half": 0.2112676056338028,
+  "mean_entropy": 0.6530494005747245
+ },
+ "Summarise the causes of the 2004 Indian Ocean earthquake in three bullet points.": {
+  "text": "- The 2004 Indian Ocean earthquake was primarily caused by the movement of the Indian Plate and the Burma Plate, leading to a significant rupture along the subduction zone.\n- The earthquake occurred at a depth of approximately 30 km, involving the collision of these tectonic plates.\n- The magnitude of the earthquake was 9.15, making it one of the most powerful earthquakes ever recorded.",
+  "tokens": 85,
+  "mean_logprob": -0.36433823529411763,
+  "min_logprob": -1.578125,
+  "share_below_half": 0.21176470588235294,
+  "mean_entropy": 0.8534221452825209
+ },
+ "Write a Python function that converts a decimal number to binary without using bin().": {
+  "text": "Here's a Python function that converts a decimal number to its binary representation without using the built-in `bin()` function:\n\n```python\ndef decimal_to_binary(decimal_num):\n    binary_str = \"\"\n    while decimal_num > 0:\n        remainder = decimal_num % 2\n        binary_str = str(remainder) + binary_str\n        decimal_num = decimal_num // 2\n    return binary_str\n```\n\nYou can use this function to convert a decimal number to binary by calling `decimal_to_binary(decimal_number)`.",
+  "tokens": 108,
+  "mean_logprob": -0.07696759259259259,
+  "min_logprob": -0.984375,
+  "share_below_half": 0.018518518518518517,
+  "mean_entropy": 0.15522845365383006
+ },
+ "Explain the Calvin cycle step by step.": {
+  "text": "The Calvin cycle, also known as the light-independent reactions, occurs in the stroma of chloroplasts. Here’s a step-by-step breakdown:\n\n1. **Carbon Fixation**: Carbon dioxide (CO₂) from the atmosphere is fixed into organic compounds using the enzyme RuBisCO. This occurs in the stroma of the chloroplasts.\n\n2. **Initiation**: RuBisCO catalyzes the reaction between CO₂ and ribulose bisphosphate (RuBP), a 5-carbon compound. This produces two molecules of 3-phosphoglycerate (3-PGA).\n\n3. **Reduction**: The 3-PGA molecules are phosphorylated to 1,3-bisphosphoglycerate (1,3-BPG) by the enzyme phosphoglycerate kinase. ATP is used to phosphorylate 3-PGA to 1,3-BPG.\n\n4. **Regeneration**: 1,3-BPG is then converted back to RuBP by the enzyme phosphoglycerate mutase. This step regenerates RuBP, which can then be used again by RuBisCO.\n\n5. **Formation of Glucose**: The 1,3-BPG is converted to 3-phosphoglycerate by the enzyme glyceraldehyde-3-phosphate dehydrogenase (GAPDH). This reaction requires ATP and NADPH (produced during the light-dependent reactions). The 3-PGA is then converted to glyceraldehyde-3-phosphate (G3P) and phosphoglycerate (PGA).\n\n6. **Oscillation**: Typically, only about 2 out of the 3 molecules of G3P are used to synthesize glucose (6-carbon molecule), while the other G3P molecules are converted back to PGA and reused in the cycle. The remaining G3P molecules are used to synthesize other sugars like fructose and sucrose.\n\nThis cycle continues",
+  "tokens": 400,
+  "mean_logprob": -0.3440625,
+  "min_logprob": -2.0,
+  "share_below_half": 0.215,
+  "mean_entropy": 0.7869161500036717
+ },
+ "Calculate the wavelength of light emitted when hydrogen's electron drops from n=3 to n=2.": {
+  "text": "The wavelength of light emitted when a hydrogen electron transitions from \\( n=3 \\) to \\( n=2 \\) can be calculated using the Rydberg formula:\n\n\\[\n\\frac{1}{\\lambda} = R \\left( \\frac{1}{n_1^2} - \\frac{1}{n_2^2} \\right)\n\\]\n\nWhere \\( R \\) is the Rydberg constant (\\( R = 1.097 \\times 10^7 \\, \\text{m}^{-1} \\)), \\( n_1 = 2 \\), and \\( n_2 = 3 \\).\n\nPlugging in the values:\n\n\\[\n\\frac{1}{\\lambda} = 1.097 \\times 10^7 \\left( \\frac{1}{2^2} - \\frac{1}{3^2} \\right) =\n\\]\n\n\\[\n\\frac{1}{\\lambda} = 1.097 \\times 10^7 \\left( \\frac{1}{4} - \\frac{1}{9} \\right) = = 1.097 \\times 10^7 \\left( \\frac{9 - 4}{36} \\right) = = 1.097 \\times 10^7 \\left( \\frac{5}{36} \\right) =\n\\]\n\n\\[\n\\lambda = \\frac{1}{1.097 \\times 10^7 \\times \\frac{5}{36}} =\n\\]\n\n\\[\n\\lambda = \\frac{36}{1.097 \\times 10^7 \\times 5} \\approx 7.02 \\times 10^{-7} \\, \\text{m} = 702 \\, \\text",
+  "tokens": 400,
+  "mean_logprob": -0.0496875,
+  "min_logprob": -1.359375,
+  "share_below_half": 0.01,
+  "mean_entropy": 0.11279729217290878
+ },
+ "Write a SQL query to find the second highest salary in an Employees table.": {
+  "text": "```sql\nSELECT DISTINCT MAX(salary) \nFROM Employees \nWHERE salary < (SELECT MAX(salary) FROM Employees);\n```",
+  "tokens": 27,
+  "mean_logprob": -0.11574074074074074,
+  "min_logprob": -0.8125,
+  "share_below_half": 0.07407407407407407,
+  "mean_entropy": 0.21765925928398414
+ },
+ "Prove that any comparison-based sort needs Omega(n log n) comparisons.": {
+  "text": "To prove that any comparison-based sort algorithm requires \\(\\Omega(n \\log n)\\) comparisons, we can use a counting argument based on the number of possible permutations of \\(n\\) elements.\n\n1. **Total Permutations**: There are \\(n!\\) possible permutations of \\(n\\) elements.\n2. **Comparisons and Permutations**: Each comparison can distinguish between two elements. To sort \\(n\\) elements, we need to distinguish between \\(n!\\) possible permutations.\n3. **Minimum Comparisons**: If we need to distinguish \\(n!\\) permutations, and each comparison can distinguish at most \\(n\\) permutations (by comparing two elements and knowing their order), then the minimum number of comparisons required is at least \\(\\lceil \\frac{n!}{n} \\rceil\\).\n4. **Stirling's Approximation**: Using Stirling's approximation \\(n! \\approx \\sqrt{2\\pi n} (\\frac{n}{e})^n\\), we get:\n   \\[\n   \\frac{n!}{n} \\approx \\frac{\\sqrt{2\\pi n} (\\frac{n}{e})^n}{n} = \\sqrt{2\\pi n} \\left(\\frac{n}{e}\\right)^{n-1}\n   \\]\n5. **Logarithmic Bound**: Taking the logarithm base 2 of the above expression:\n   \\[\n   \\log_2 \\left(\\frac{n!}{n}\\right) \\approx \\log_2 \\left(\\sqrt{2\\pi n} \\left(\\frac{n}{e}\\right)^{n-1}\\right) = \\log_2(\\sqrt{2\\pi n}) + (n-1)\\log_2\\left(\\frac{n}{e}\\right)\n   \\]\n   \\[\n   = \\frac{1}{2}\\log_2(2\\pi n) + (n-1)\\log_2(n",
+  "tokens": 400,
+  "mean_logprob": -0.1547265625,
+  "min_logprob": -1.71875,
+  "share_below_half": 0.0575,
+  "mean_entropy": 0.34876850321888925
+ },
+ "What does BMI actually measure, and why is it criticised?": {
+  "text": "BMI (Body Mass Index) primarily measures body fat based on height and weight. However, it does not differentiate between muscle mass and fat. This makes it a flawed measure for individuals with significant muscle mass or those who are underweight. Criticisms include its inability to differentiate between fat and muscle, and its reliance on a one-size-fits-all approach, leading to inaccuracies in assessing health risks.",
+  "tokens": 82,
+  "mean_logprob": -0.3866234756097561,
+  "min_logprob": -1.75,
+  "share_below_half": 0.25609756097560976,
+  "mean_entropy": 0.8427766067225758
+ },
+ "Explain how KMP string matching avoids rechecking characters.": {
+  "text": "The KMP (Knuth-Morris-Pratt) algorithm avoids rechecking characters by using a prefix function to precompute the longest prefix which is also a suffix for all prefixes of the pattern. This allows the algorithm to skip over parts of the text that are already matched in previous comparisons. The prefix function is computed once for the pattern, and it helps in aligning the pattern for efficient comparison. This skipping mechanism ensures that once a mismatch occurs, the algorithm does not need to recheck characters that have already been matched, thus improving efficiency.",
+  "tokens": 111,
+  "mean_logprob": -0.3367117117117117,
+  "min_logprob": -1.1875,
+  "share_below_half": 0.17117117117117117,
+  "mean_entropy": 0.8254146839047337
+ },
+ "Explain comparative advantage with a simple two-country example.": {
+  "text": "Comparative advantage refers to the ability of a country to produce a particular good or service at a lower opportunity cost compared to another country. In a simple two-country example, Country A and Country B, if Country A can produce either apples or cars more efficiently than Country B, even though Country B can produce more apples or cars, Country A still has a comparative advantage in one of the goods. For instance, if Country A can produce 100 apples or 20 cars with the same resources, and Country B can produce 80 apples or 15 cars, Country A has a comparative advantage in producing cars (lower opportunity cost for cars), while Country B has a comparative advantage in producing apples (lower opportunity cost for apples). They specialize in producing the good they have a comparative advantage in and trade to consume both goods.",
+  "tokens": 170,
+  "mean_logprob": -0.23832720588235295,
+  "min_logprob": -1.4375,
+  "share_below_half": 0.11176470588235295,
+  "mean_entropy": 0.5203129593063803
+ },
+ "Explain the difference between a simile and a metaphor with one example each.": {
+  "text": "A simile explicitly compares two things using words like \"like\" or \"as\". For example, \"Her smile was like the sun's warmth.\"\n\nA metaphor directly states one thing is another, implying a similarity. For example, \"He is a wolf in business.\"",
+  "tokens": 55,
+  "mean_logprob": -0.2877840909090909,
+  "min_logprob": -2.375,
+  "share_below_half": 0.10909090909090909,
+  "mean_entropy": 0.6085334712808782
+ },
+ "What does the `static` keyword mean in C++ inside a function?": {
+  "text": "The `static` keyword inside a function in C++ declares that the variable is static local, meaning it retains its value between calls to the function. It is stored in memory outside the function scope, not allocated on the stack.",
+  "tokens": 47,
+  "mean_logprob": -0.33011968085106386,
+  "min_logprob": -1.390625,
+  "share_below_half": 0.19148936170212766,
+  "mean_entropy": 0.7314097589634835
+ },
+ "Explain the chain rule like I'm seeing it for the first time.": {
+  "text": "Sure! Imagine you have a function \\( f \\) that depends on another function \\( g \\). The chain rule helps you find the derivative of \\( f \\) with respect to \\( x \\) when \\( g \\) also depends on \\( x \\). Mathematically, if \\( f = f(g(x)) \\), then the derivative of \\( f \\) with respect to \\( x \\) is found by multiplying the derivative of \\( g \\) with respect to \\( x \\) by the derivative of \\( f \\) with respect to \\( g \\). In simpler terms, it's like saying if you stretch \\( g \\) and then stretch \\( f \\) based on \\( g \\), the total stretch is the product of how much \\( g \\) stretches and how \\( f \\) stretches for each small change in \\( g\\).",
+  "tokens": 173,
+  "mean_logprob": -0.1972543352601156,
+  "min_logprob": -1.515625,
+  "share_below_half": 0.06358381502890173,
+  "mean_entropy": 0.4442141459167348
+ },
+ "What's the difference between a Roth IRA and a TFSA?": {
+  "text": "A Roth IRA allows contributions with after-tax dollars, meaning withdrawals in retirement are tax-free. Contributions are limited and subject to income limits. A TFSA allows contributions with pre-tax dollars, and contributions are tax-free and can be withdrawn in any year without tax consequences. Both have annual contribution limits. TFSA contributions grow tax-free, while Roth IRA contributions are taxed initially but withdrawals in retirement are tax-free.",
+  "tokens": 82,
+  "mean_logprob": -0.38376524390243905,
+  "min_logprob": -1.8125,
+  "share_below_half": 0.21951219512195122,
+  "mean_entropy": 0.8621699075873305
+ },
+ "Explain why electrons in a hydrogen atom have discrete energy levels.": {
+  "text": "Electrons in a hydrogen atom occupy discrete energy levels due to the quantization of angular momentum and energy. According to quantum mechanics, the angular momentum \\( L \\) of an electron is quantized and can only take on values of \\( \\pm \\frac{\\hbar}{2}, \\pm \\frac{3\\hbar}{2}, \\pm \\frac{5\\hbar}{2}, \\ldots \\), where \\(\\hbar\\) is the reduced Planck's constant. For a hydrogen atom, the energy \\( E \\) of an electron is also quantized and can only take on values of:\n\n\\[ E_n = -\\frac{13.6}{n^2} \\text{ eV} \\]\n\nwhere \\( n \\) is a positive integer representing the energy level. The quantization arises from the solution of the Schrödinger equation for the hydrogen atom, which leads to these specific, non-continuous energy values.",
+  "tokens": 197,
+  "mean_logprob": -0.21605329949238578,
+  "min_logprob": -1.703125,
+  "share_below_half": 0.09137055837563451,
+  "mean_entropy": 0.4736531382889917
+ },
+ "Write a SQL query that finds the average GDP per capita by continent from a table called countries.": {
+  "text": "```sql\nSELECT continent, AVG(gdp_per_capita) AS avg_gdp_per_capita\nFROM countries\nGROUP BY continent;\n```",
+  "tokens": 30,
+  "mean_logprob": -0.025,
+  "min_logprob": -0.1875,
+  "share_below_half": 0.0,
+  "mean_entropy": 0.09469197988510132
+ },
+ "Why does a spoon feel colder than a wooden table at the same temperature?": {
+  "text": "A spoon feels colder than a wooden table at the same temperature because the spoon has a larger surface area and is typically made of a material with a higher thermal conductivity. This allows heat to more easily transfer from the body to the spoon, making it feel colder. The wooden table, having a smaller surface area and lower thermal conductivity, resists heat transfer more effectively, making it feel warmer.",
+  "tokens": 79,
+  "mean_logprob": -0.2579113924050633,
+  "min_logprob": -1.40625,
+  "share_below_half": 0.10126582278481013,
+  "mean_entropy": 0.6115264764314965
+ },
+ "What's the minimum spanning tree weight for a graph with edges A-B 4, A-C 1, B-C 2, B-D 5, C-D 8?": {
+  "text": "The minimum spanning tree weight is 6.\n\nEdges included: A-C (1), A-B (4), B-C (2). Total weight: 1 + 4 + 2 = 6.",
+  "tokens": 43,
+  "mean_logprob": -0.12281976744186046,
+  "min_logprob": -0.921875,
+  "share_below_half": 0.023255813953488372,
+  "mean_entropy": 0.2770806246025618
+ },
+ "How does garbage collection work in Java, briefly?": {
+  "text": "Java's garbage collection works by periodically running a garbage collector that identifies objects not reachable from the start of the program (roots). These unreachable objects are considered garbage. The garbage collector then frees up the memory used by these objects, allowing the JVM to reuse the memory for new objects. Java uses a generational garbage collection model, dividing objects into young and old generations. The young generation is more frequently collected, while the old generation is collected less often but more comprehensively. This helps in managing memory more efficiently.",
+  "tokens": 103,
+  "mean_logprob": -0.35641686893203883,
+  "min_logprob": -1.515625,
+  "share_below_half": 0.20388349514563106,
+  "mean_entropy": 0.8709328382917978
+ },
+ "Derive the optimal launch angle for a basketball free throw, ignoring air resistance.": {
+  "text": "To derive the optimal launch angle for a basketball free throw, ignoring air resistance, we need to maximize the vertical component of the initial velocity since the vertical motion is what determines the height and thus the hang time of the ball.\n\nFor a projectile launched at an angle \\(\\theta\\) with an initial velocity \\(v_0\\), the vertical component of the initial velocity is \\(v_{0y} = v_0 \\sin(\\theta)\\).\n\nThe maximum height \\(h\\) of the ball can be found using the kinematic equation for vertical motion:\n\\[ h = v_{0y} t + \\frac{1}{2} g t^2 \\]\nwhere \\(t\\) is the time of flight. At the maximum height, the vertical component of the velocity is zero. Using \\(v_{y} = v_{0y} - gt\\), at the maximum height \\(v_{y} = 0\\), so:\n\\[ 0 = v_{0y} - g t \\]\n\\[ t = \\frac{v_{0y}}{g} = \\frac{v_0 \\sin(\\theta)}{g} \\]\n\nSubstituting this time into the height equation gives:\n\\[ h = v_{0y} \\left(\\frac{v_0 \\sin(\\theta)}{g}\\right) - \\frac{1}{2} g \\left(\\frac{v_0 \\sin(\\theta)}{g}\\right)^2 \\]\n\\[ h = \\frac{v_0^2 \\sin(\\theta) \\cos(\\theta)}{g} - \\frac{v_0^2 \\sin^2(\\theta)}{2g} \\]\n\\[ h = \\frac{v_0^2 \\sin(\\theta) \\cos(\\theta)}{g} - \\frac{v_0^2 \\sin^2(\\theta)}{2g} \\]\n\\[ h = \\frac{",
+  "tokens": 400,
+  "mean_logprob": -0.1240234375,
+  "min_logprob": -1.21875,
+  "share_below_half": 0.04,
+  "mean_entropy": 0.2783988533914089
+ },
+ "Explain how antibiotic resistance evolves through natural selection.": {
+  "text": "Antibiotic resistance evolves through natural selection when bacteria exposed to antibiotics produce genetic mutations that allow them to survive the antibiotic's effects. Initially, most bacteria are sensitive to antibiotics. When antibiotics are used, they kill most sensitive bacteria but leave resistant ones that have developed genetic changes. These resistant bacteria reproduce, passing their resistant genes to offspring. Over time, the resistant bacteria become more common in the population. This process accelerates as the antibiotics continue to be used, favoring the survival of resistant strains.",
+  "tokens": 101,
+  "mean_logprob": -0.4849938118811881,
+  "min_logprob": -1.734375,
+  "share_below_half": 0.25742574257425743,
+  "mean_entropy": 1.0399710358959613
+ },
+ "Estimate how many piano tuners work in Vancouver.": {
+  "text": "Estimating the number of piano tuners in Vancouver requires some assumptions. Vancouver has a population of around 2 million. Assuming an average of one piano per 500 people, there would be approximately 4,000 pianos in the city. Given the average lifespan of a piano is about 30 years, and assuming each piano needs tuning every 6 months, one tuner could potentially handle around 10 pianos per year. Therefore, Vancouver would need approximately 400 piano tuners.",
+  "tokens": 107,
+  "mean_logprob": -0.31600467289719625,
+  "min_logprob": -1.421875,
+  "share_below_half": 0.17757009345794392,
+  "mean_entropy": 0.68490960609133
+ },
+ "Why did the Roman Republic become an empire?": {
+  "text": "The Roman Republic transitioned into an empire due to a series of civil wars and external pressures. Key factors include:\n\n1. **Civil Wars**: The frequent conflicts among various Roman generals and factions, such as the Spartacus War and the civil wars between Julius Caesar and Pompey, weakened the Republic's structure.\n\n2. **External Threats**: Invading forces, particularly the Germanic tribes and the Parthian Empire, forced Rome to expand its borders to protect itself.\n\n3. **Julius Caesar's Rise**: His military conquests and political maneuvers, culminating in his appointment as dictator for life, further destabilized the Republic.\n\n4. **Augustus' Ascendancy**: After defeating his rivals in the Battle of Actium, Octavian (later Augustus) consolidated power and established the Roman Empire, ending the Republic.\n\nThese events collectively led to the transformation of the Republic into an Empire under Augustus in 27 BC.",
+  "tokens": 191,
+  "mean_logprob": -0.48429319371727747,
+  "min_logprob": -2.09375,
+  "share_below_half": 0.3036649214659686,
+  "mean_entropy": 1.1217646424058845
+ },
+ "Write a Python script that plots unemployment rate over time from a CSV file.": {
+  "text": "```python\nimport pandas as race\nimport matplotlib.pyplot as plt\n\n# Load data from CSV\ndata = race.read_csv('unemployment_data.csv')\n\n# Assuming the CSV has columns 'Year' and 'UnemploymentRate'\ndata['Year'] = pd.to_datetime(data['Year'], format='%Y')\n\n# Plotting the unemployment rate over time\nplt.figure(figsize=(10, 5))\nplt.plot(data['Year'], data['UnemploymentRate'], marker='o')\nplt.title('Unemployment Rate Over Time')\nplt.xlabel('Year')\nplt.ylabel('Unemployment Rate (%)')\nplt.grid(True)\nplt.tight_layout()\nplt.show()\n```",
+  "tokens": 132,
+  "mean_logprob": -0.08812736742424243,
+  "min_logprob": -1.6328125,
+  "share_below_half": 0.007575757575757576,
+  "mean_entropy": 0.220472412127437
+ },
+ "Estimate how much water I use in a ten-minute shower.": {
+  "text": "Estimating water usage during a ten-minute shower depends on the flow rate of the showerhead. Typically, a medium flow showerhead delivers around 2.5 liters per minute. For a ten-minute shower, this would equate to approximately 25 liters of water used.",
+  "tokens": 57,
+  "mean_logprob": -0.24232456140350878,
+  "min_logprob": -1.5,
+  "share_below_half": 0.15789473684210525,
+  "mean_entropy": 0.4898449098854734
+ },
+ "Write a Python function that splits a restaurant bill evenly, including a 15% tip.": {
+  "text": "```python\ndef split_bill(total_cost):\n    tip_percentage = 0.15\n    tip = total_cost * tip_percentage\n    total_with_tip = total_cost + tip\n    num_people = 2  # Assuming for two people\n    per_person_cost = total_with_tip / num_people\n    return per_person_cost\n```",
+  "tokens": 71,
+  "mean_logprob": -0.13204225352112675,
+  "min_logprob": -1.484375,
+  "share_below_half": 0.04225352112676056,
+  "mean_entropy": 0.2980997008337101
+ },
+ "How many moles of CO2 are in a 500 mL can of pop at 2 atm and 4°C, roughly?": {
+  "text": "To solve this, we can use the ideal gas law: \\(PV =nRT\\), where \\(P\\) is the pressure, \\(V\\) is the volume, \\(n\\) is the number of moles, \\(R\\) is the gas constant, and \\(T\\) is the temperature in Kelvin.\n\nGiven:\n- \\(P = 2 \\text{ atm}\\)\n- \\(V = 500 \\text{ mL} = 0.5 \\text{ L}\\)\n- \\(T = 4^\\circ \\text{C} = 277 \\text{ K}\\)\n- \\(R = 0.0821 \\text{ L·atm/(mol·K)}\\)\n\nRearranging the ideal gas law to solve for \\(n\\):\n\\[n = \\frac{PV}{RT}\\]\n\nPlugging in the values:\n\\[n = \\frac{2 \\text{ atm} \\times 0.5 \\text{ L}}{0.0821 \\text{ L·atm/(mol·K)} \\times 277 \\text{ K}} \\approx 0.036 \\text{ mol}\\]\n\nTherefore, there are approximately \\(0.036\\) moles of CO2 in the pop.",
+  "tokens": 270,
+  "mean_logprob": -0.07112268518518519,
+  "min_logprob": -1.21875,
+  "share_below_half": 0.022222222222222223,
+  "mean_entropy": 0.14444495527832596
+ },
+ "Why is my binary search stuck in an infinite loop when lo = mid?": {
+  "text": "Binary search works by repeatedly dividing the search interval in half. If `lo = mid`, it means the search interval collapses to a single element, which is not a loop but rather the correct element. However, if `lo` is set to `mid` without adjusting `hi`, it can lead to an infinite loop if the search space is not properly managed. Ensure that `hi` is updated correctly to avoid this issue.",
+  "tokens": 87,
+  "mean_logprob": -0.4297772988505747,
+  "min_logprob": -1.75,
+  "share_below_half": 0.26436781609195403,
+  "mean_entropy": 1.0255511793596992
+ },
+ "Give me three practice problems on two pointers, easy to hard.": {
+  "text": "### Easy\n**Problem:** Given an array of integers, find the pair of numbers that have the largest sum.\n\n**Solution:** Use two pointers starting from the beginning and end of the array. Move the pointers inward until they meet. The pair with the largest sum will be found.\n\n### Medium\n**Problem:** Given an array of integers, return the pair of numbers that have the smallest difference.\n\n**Solution:** Sort the array first. Use two pointers starting from the beginning and end. Move the pointers inward until the difference between the numbers they point to is minimized.\n\n### Hard\n**Problem:** Given an array of integers, return the pair of numbers that have the smallest difference, but with the additional requirement that the numbers must be consecutive in the array.\n\n**Solution:** Sort the array first. Use two pointers starting from the beginning and end. Move the pointers inward until the difference between the numbers they point to is minimized. Ensure that the numbers are consecutive in the original array.",
+  "tokens": 198,
+  "mean_logprob": -0.2952967171717172,
+  "min_logprob": -1.640625,
+  "share_below_half": 0.14646464646464646,
+  "mean_entropy": 0.7391233013735877
+ },
+ "Summarise the plot of Frankenstein in five sentences.": {
+  "text": "Frankenstein tells the story of Victor Frankenstein, a scientist who, through his experiments with galvanism, brings a creation to life. Initially driven by curiosity and ambition, Frankenstein creates a grotesque humanoid but abandons his creation, leading to its uncontrollable rage and destruction. Consumed by guilt, Frankenstein attempts to destroy his creation but fails, witnessing the creature's tragic end.",
+  "tokens": 81,
+  "mean_logprob": -0.42592592592592593,
+  "min_logprob": -1.953125,
+  "share_below_half": 0.24691358024691357,
+  "mean_entropy": 0.9976794785923428
+ },
+ "Why is the sky blue but sunsets red?": {
+  "text": "The sky appears blue during the day because blue light is scattered more by air molecules due to its shorter wavelength. At sunset, the sun's light passes through more atmosphere, with shorter blue wavelengths scattered in various directions. By the time the light reaches the observer, most of the blue light has been scattered, leaving predominantly red light.",
+  "tokens": 67,
+  "mean_logprob": -0.2777518656716418,
+  "min_logprob": -1.171875,
+  "share_below_half": 0.14925373134328357,
+  "mean_entropy": 0.5848728364972926
+ },
+ "What's the difference between tragedy and tragic irony?": {
+  "text": "Tragedy is a dramatic work that typically ends in disaster for its protagonist. Tragic irony occurs when the audience knows something that the characters do not, creating a gap between expectation and reality.",
+  "tokens": 40,
+  "mean_logprob": -0.394921875,
+  "min_logprob": -1.75,
+  "share_below_half": 0.175,
+  "mean_entropy": 0.8806948229670525
+ },
+ "What's the exchange rate effect if the Canadian dollar falls against the euro before my trip?": {
+  "text": "If the Canadian dollar falls against the euro, it means the euro becomes more valuable compared to the Canadian dollar. This means that for the same amount of Canadian dollars, you can get fewer euros. For your trip, this would mean you can spend less Canadian dollars on the same amount of goods or services priced in euros.",
+  "tokens": 65,
+  "mean_logprob": -0.29759615384615384,
+  "min_logprob": -1.25,
+  "share_below_half": 0.15384615384615385,
+  "mean_entropy": 0.6616564393043518
+ },
+ "What is a Petrarchan sonnet and how is it different from a Shakespearean one?": {
+  "text": "A Petrarchan sonnet consists of an octave (8 lines) followed by a sestet (6 lines). It follows an ABBAABBACC CDC rhyme scheme. In contrast, a Shakespearean sonnet consists of four lines (quatrains) each with a rhyme scheme of ABAB CDCD EFEF GG. The Petrarchan structure emphasizes a clear division between the first and second parts, while the Shakespearean structure blends the themes more seamlessly.",
+  "tokens": 96,
+  "mean_logprob": -0.31494140625,
+  "min_logprob": -1.515625,
+  "share_below_half": 0.19791666666666666,
+  "mean_entropy": 0.6981585267931223
+ },
+ "How many calories do I burn swimming for an hour?": {
+  "text": "Swimming for an hour burns approximately 500-700 calories, depending on your weight and intensity of the exercise. A moderate pace burns around 600 calories.",
+  "tokens": 39,
+  "mean_logprob": -0.2952724358974359,
+  "min_logprob": -1.359375,
+  "share_below_half": 0.10256410256410256,
+  "mean_entropy": 0.5817652237720978
+ },
+ "If a country's population grows 1.5% a year and GDP grows 2%, roughly how fast does GDP per capita grow?": {
+  "text": "If the country's population grows at 1.5% per year and GDP grows at 2%, the GDP per capita growth can be approximated by the difference between these two growth rates. \n\nGDP per capita growth = GDP growth - Population growth = 2% - 1.5% = 0.5%. \n\nTherefore, GDP per capita grows at approximately 0.5% per year.",
+  "tokens": 85,
+  "mean_logprob": -0.17573529411764705,
+  "min_logprob": -1.734375,
+  "share_below_half": 0.07058823529411765,
+  "mean_entropy": 0.3583028891507317
+ },
+ "Why did the Bank of Canada raise interest rates in 2022?": {
+  "text": "The Bank of Canada raised interest rates in 2022 to combat rising inflation. As inflation increased, the central bank raised rates to slow down the economy and reduce spending, thereby helping to bring inflation under control.",
+  "tokens": 45,
+  "mean_logprob": -0.26840277777777777,
+  "min_logprob": -1.515625,
+  "share_below_half": 0.1111111111111111,
+  "mean_entropy": 0.6152837541368272
+ },
+ "How does a KV cache speed up text generation?": {
+  "text": "A Key-Value (KV) cache speeds up text generation by caching frequently accessed or recently used data. When generating text, the system retrieves data quickly from the cache instead of querying the slower underlying storage. This reduces latency and improves response times, especially for common inputs or contexts. Additionally, caching reduces the load on the database, allowing it to handle more requests efficiently.",
+  "tokens": 75,
+  "mean_logprob": -0.4579166666666667,
+  "min_logprob": -1.703125,
+  "share_below_half": 0.29333333333333333,
+  "mean_entropy": 1.0577253524462382
+ },
+ "What's the half-life if 1/8 of a sample remains after 36 days?": {
+  "text": "If 1/8 of the sample remains after 36 days, the half-life can be determined by recognizing that the sample halves every half-life period. Starting with a full sample, after one half-life, 1/2 remains; after two half-lives, 1/4 remains; after three half-lives, 1/8 remains. Therefore, 3 half-lives correspond to 36 days. The half-life is thus 36 days / 3 = 12 days.",
+  "tokens": 106,
+  "mean_logprob": -0.1558077830188679,
+  "min_logprob": -1.21875,
+  "share_below_half": 0.09433962264150944,
+  "mean_entropy": 0.32717019938073066
+ },
+ "Explain what a counterargument paragraph is and where it goes in an essay.": {
+  "text": "A counterargument paragraph is a section in an essay that addresses and acknowledges opposing viewpoints on a topic. It goes after the introduction and before the conclusion, typically serving as a bridge between the main argument and rebuttals. This paragraph introduces and briefly outlines the opposing views to show a comprehensive understanding of the topic, thereby strengthening the main argument by anticipating and refuting potential counterarguments.",
+  "tokens": 77,
+  "mean_logprob": -0.484375,
+  "min_logprob": -1.859375,
+  "share_below_half": 0.2987012987012987,
+  "mean_entropy": 1.0859700921293978
+ },
+ "What were the main outcomes of the Charlottetown and Quebec conferences?": {
+  "text": "The Charlottetown and Quebec conferences resulted in the formation of the British North America Act, which led to the creation of the Dominion of Canada. Key outcomes included the agreement on a federal structure for the new country and the drafting of the British North America Act, which was later passed by the British Parliament and came into effect in 1867, establishing Canada as a dominion within the British Empire.",
+  "tokens": 84,
+  "mean_logprob": -0.4451264880952381,
+  "min_logprob": -2.296875,
+  "share_below_half": 0.2619047619047619,
+  "mean_entropy": 1.0103789816300075
+ },
+ "If a jacket is 30% off and then another 20% off, what's the total discount?": {
+  "text": "The jacket initially gets a 30% discount, leaving it 70% of its original price. Then an additional 20% discount is applied to the already reduced price, leaving it 80% of the 70% reduced price. So, the total discount is equivalent to \\(70\\% \\times 80\\% = 56\\%\\). The total discount is 56%.",
+  "tokens": 89,
+  "mean_logprob": -0.1639747191011236,
+  "min_logprob": -1.078125,
+  "share_below_half": 0.10112359550561797,
+  "mean_entropy": 0.32265694288725266
+ },
+ "Off-by-one error in my for loop: `for i in range(1, len(a))` skips the first element. What's the fix?": {
+  "text": "To fix the off-by-one error in your for loop, you need to adjust the range to include the first element. Change `range(1, len(a))` to `range(0, len(a))`. This ensures that the loop iterates over all elements in the array `a`.\n\n```python\nfor i in range(0, len(a)):\n    # loop body\n```",
+  "tokens": 80,
+  "mean_logprob": -0.1,
+  "min_logprob": -0.71875,
+  "share_below_half": 0.025,
+  "mean_entropy": 0.265826079249382
+ },
+ "Why do plates move at mid-ocean ridges?": {
+  "text": "At mid-ocean ridges, convection currents in the semi-molten mantle cause upwelling of hot material. This creates low-pressure areas, allowing denser, cooler, and heavier oceanic plates to sink back into the mantle. The upwelling creates new magma, pushing apart the oceanic plates on either side, causing them to move apart.",
+  "tokens": 74,
+  "mean_logprob": -0.3268581081081081,
+  "min_logprob": -1.40625,
+  "share_below_half": 0.1891891891891892,
+  "mean_entropy": 0.784916769813847
+ },
+ "Who was Louis Riel and why is he controversial?": {
+  "text": "Louis Riel was a Métis leader and politician in 19th-century Canada. He led the resistance against the Red River Rebellion in 1869 and was involved in the formation of Manitoba. However, he was controversial due to his role in the 1885 North-West Rebellion, where he was captured and charged with treason. He was hanged in 1885, though his execution remains a subject of debate and controversy.",
+  "tokens": 94,
+  "mean_logprob": -0.35206117021276595,
+  "min_logprob": -1.484375,
+  "share_below_half": 0.2127659574468085,
+  "mean_entropy": 0.9087479970556624
+ },
+ "What's the difference between the IMF and the World Bank?": {
+  "text": "The IMF (International Monetary Fund) focuses on global monetary cooperation and financial stability, providing loans and policy advice to countries. The World Bank, on the other hand, offers loans and grants for development projects, primarily in less developed countries, with a focus on poverty reduction and economic development.",
+  "tokens": 58,
+  "mean_logprob": -0.3125,
+  "min_logprob": -1.453125,
+  "share_below_half": 0.1896551724137931,
+  "mean_entropy": 0.7119512486046758
+ },
+ "Explain unreliable narration in The Remains of the Day.": {
+  "text": "In \"The Remains of the Day,\" unreliable narration is evident through the character of Kay, the butler. Kay presents himself as a stoic, duty-bound man, but his narration reveals a more complex, emotionally conflicted individual. His idealized view of his past, particularly his relationship with Miss Kenton, is shown to be a façade. Kay's narration is unreliable because it omits his feelings of inadequacy and his longing for Miss Kenton's acceptance, instead focusing on his duty and the importance of maintaining a perfect facade. This discrepancy between his public persona and his private thoughts highlights the unreliable nature of his narration.",
+  "tokens": 130,
+  "mean_logprob": -0.6543269230769231,
+  "min_logprob": -2.765625,
+  "share_below_half": 0.43846153846153846,
+  "mean_entropy": 1.575635533607923
+ },
+ "Explain the Cuban Missile Crisis in plain words.": {
+  "text": "The Cuban Missile Crisis was a diplomatic standoff between the United States and the Soviet Union in October 1962 over Soviet missile installations in Cuba. President Kennedy demanded their removal, while Soviet Premier Khrushchev refused. The crisis led to a naval quarantine around Cuba and direct negotiations. It culminated in a U.S. missile withdrawal from Turkey in exchange for Soviet missile removal from Cuba. This crisis tested the limits of nuclear deterrence and led to significant changes in U.S. and Soviet policies.",
+  "tokens": 103,
+  "mean_logprob": -0.39745145631067963,
+  "min_logprob": -1.9375,
+  "share_below_half": 0.23300970873786409,
+  "mean_entropy": 0.8898327032339226
+ },
+ "How many words should a five-paragraph essay be, roughly, if each paragraph is 6 sentences?": {
+  "text": "A five-paragraph essay, with each paragraph consisting of 6 sentences, would be approximately 30 sentences long. Given that a typical sentence contains about 10 words, this would equate to roughly 300 words.",
+  "tokens": 49,
+  "mean_logprob": -0.16454081632653061,
+  "min_logprob": -1.046875,
+  "share_below_half": 0.061224489795918366,
+  "mean_entropy": 0.39473283290863037
+ },
+ "Explain how a union-find structure works and why path compression makes it fast.": {
+  "text": "A union-find structure, also known as the Disjoint Set Union (DSU) structure, is used to efficiently manage a collection of disjoint sets. It supports two main operations: `Find` and `Union`.\n\n1. **Find**: Determines which subset a particular element is in. It also has the path compression optimization to flatten the structure, making future `Find` operations faster.\n2. **Union**: Merges the sets containing two elements.\n\n**Path Compression**: This optimization flattens the structure of the tree by making each node along the path to the root point directly to the root. This means that subsequent `Find` operations on any node will always return the root of the tree, making future `Find` operations nearly constant time.\n\n**Why Path Compression Makes It Fast**: By flattening the structure, the `Find` operation becomes O(1) on average. Initially, the tree is deeply nested, but after path compression, the tree becomes a linked list from root to leaf, significantly reducing the depth for future queries. This makes the overall structure and operations more efficient.",
+  "tokens": 220,
+  "mean_logprob": -0.4114346590909091,
+  "min_logprob": -1.953125,
+  "share_below_half": 0.24545454545454545,
+  "mean_entropy": 0.9436662115833976
+ },
+ "Why did the Treaty of Versailles make another war more likely?": {
+  "text": "The Treaty of Versailles imposed harsh penalties on Germany, including territorial losses and heavy reparations. These conditions were seen as humiliating and unfair, fostering resentment among Germans and leading to a desire for revenge. The treaty also weakened Germany's military capabilities, further alienating the nation and creating a sense of insecurity among other European powers. These factors collectively made the international environment unstable and more prone to conflict.",
+  "tokens": 80,
+  "mean_logprob": -0.4826171875,
+  "min_logprob": -1.8125,
+  "share_below_half": 0.3,
+  "mean_entropy": 1.1392544776201248
+ },
+ "What is iambic pentameter? Scan the line \"Shall I compare thee to a summer's day?\"": {
+  "text": "Iambic pentameter is a poetic meter with five metrical feet per line, where each foot consists of an unstressed syllable followed by a stressed syllable. Scanning the line \"Shall I compare thee to a summer's day?\" shows it follows this pattern, with the stresses occurring on the 1st, 3rd, and 5th syllables: Shall/I com/pare/te/ to/a sum/mer's/day.",
+  "tokens": 95,
+  "mean_logprob": -0.1763157894736842,
+  "min_logprob": -1.265625,
+  "share_below_half": 0.07368421052631578,
+  "mean_entropy": 0.3994657240415874
+ },
+ "Give me a 30-minute plan for writing a timed comparative essay.": {
+  "text": "**30-Minute Plan for Writing a Timed Comparative Essay:**\n\n1. **Introduction (5 mins)**: Briefly state the topic and thesis. Include a hook to grab attention and a clear thesis statement.\n\n2. **Thesis Development (5 mins)**: Expand on the thesis, providing a brief overview of the main points you will discuss.\n\n3. **First Comparison (5 mins)**: Choose one aspect to compare. Provide a detailed comparison, including specific examples and evidence.\n\n4. **Second Comparison (5 mins)**: Switch to another aspect for comparison. Again, provide specific examples and evidence.\n\n5. **Third Comparison (5 mins)**: Compare a third aspect. Ensure consistency with the thesis and previous points.\n\n6. **Conclusion (5 mins)**: Summarize the main points, restate the thesis, and provide a concluding statement that ties the essay together.",
+  "tokens": 182,
+  "mean_logprob": -0.40650755494505497,
+  "min_logprob": -2.28125,
+  "share_below_half": 0.24175824175824176,
+  "mean_entropy": 0.9689887035024035
+ },
+ "Explain what an embedding is in two sentences.": {
+  "text": "An embedding is a mapping from a set of objects (such as words in a text corpus) into a vector space, where each object is represented by a fixed-length vector that captures its semantic similarity to other objects.",
+  "tokens": 44,
+  "mean_logprob": -0.2755681818181818,
+  "min_logprob": -1.1875,
+  "share_below_half": 0.13636363636363635,
+  "mean_entropy": 0.653480199250308
+ },
+ "What causes a tsunami?": {
+  "text": "A tsunami is typically caused by an underwater event such as an earthquake, volcanic eruption, or landslide. These events displace large amounts of water, creating waves that can travel across oceans. The displacement causes a sudden rise or fall in sea level at the affected area, leading to a tsunami.",
+  "tokens": 59,
+  "mean_logprob": -0.3260063559322034,
+  "min_logprob": -1.9375,
+  "share_below_half": 0.15254237288135594,
+  "mean_entropy": 0.7918104337433637
+ },
+ "Give me three practice questions on calculating real vs nominal GDP.": {
+  "text": "Certainly:\n\n1. **Question:** A country's nominal GDP in 2020 was $500 billion, and the GDP deflator was 120. In 2021, the nominal GDP grew to $600 billion, and the GDP deflator rose to 130. Calculate the real GDP for 2021, assuming the base year is 2020.\n\n2. **Question:** If the real GDP in 2020 was $1,000 billion and the GDP deflator was 100, and in 2021, the real GDP grew to $1,200 billion with the GDP deflator at 120, calculate the nominal GDP for 2021.\n\n3. **Question:** Given that the nominal GDP in 2020 was $800 billion and the GDP deflator was 110. If the nominal GDP in 2021 was $900 billion, calculate the percentage change in the GDP deflator from 2020 to 2021.",
+  "tokens": 237,
+  "mean_logprob": -0.2567246835443038,
+  "min_logprob": -1.421875,
+  "share_below_half": 0.14345991561181434,
+  "mean_entropy": 0.5527787429873954
+ },
+ "Show that the sum of the first n cubes equals the square of the sum of the first n integers.": {
+  "text": "The sum of the first \\( n \\) cubes is equal to the square of the integers the square of the integers. Mathematically, this is expressed as:\n\n\\( 1^3 + 2^3 + \\ldots + n^3 = (1 + 2 + \\ldots + n)^2 \\).\n\nTo show this, we use the formulas:\n\\[ 1^3 + 2^3 + \\ldots + n^3 = = \\left(\\frac{n(n+1)}{2}\\right)^2:\n\\]\n\\[ 1 + 2 + \\ldots + n = \\frac{n(n+1)}{2}.\n\\]\nThus,\n\\[ 1^3 + 2^3 + \\ldots + n^3 = \\left(\\frac{n(n+1)}{2}\\right)^2.\n\\]\nTherefore, the sum sum of the first \\( n \\) cubes equals the square of the sum of the first \\( n \\) integers.",
+  "tokens": 207,
+  "mean_logprob": -0.10982789855072464,
+  "min_logprob": -1.390625,
+  "share_below_half": 0.06280193236714976,
+  "mean_entropy": 0.2453368954036547
+ },
+ "How does insulin lower blood sugar?": {
+  "text": "Insulin lowers blood sugar by facilitating the uptake of glucose into cells, particularly muscle and fat cells. When insulin binds to receptors on cell surfaces, it triggers the entry of glucose into these cells. Simultaneously, insulin promotes the conversion of glucose to glycogen in liver and muscle cells, which reduces blood glucose levels. Additionally, insulin inhibits the gluconeogenesis in the liver, further decreasing blood glucose.",
+  "tokens": 83,
+  "mean_logprob": -0.2838855421686747,
+  "min_logprob": -1.734375,
+  "share_below_half": 0.12048192771084337,
+  "mean_entropy": 0.6356190687202545
+ },
+ "If I run 5 km in 27 minutes, what's my pace per kilometre?": {
+  "text": "To find the pace per kilometre, divide the total time by the number of kilometres:\n\\[ \\text{Pace} = \\frac{27 \\text{ minutes}}{5 \\text{ km}} = 5.4 \\text{ minutes per km} \\]",
+  "tokens": 58,
+  "mean_logprob": -0.07112068965517242,
+  "min_logprob": -0.8125,
+  "share_below_half": 0.017241379310344827,
+  "mean_entropy": 0.13457294476443324
+ },
+ "What's the Michaelis-Menten equation and what does Km tell you about an enzyme?": {
+  "text": "The Michaelis-Menten equation describes the relationship between substrate concentration and enzyme reaction velocity. It is given by:\n\n\\[ v = \\frac{V_{max}[S]}{K_m + [S]} \\]\n\nwhere \\( v \\) is the reaction velocity, \\( V_{max} \\) is the maximum reaction velocity, and \\( K_m \\) (Michaelis constant) is the substrate concentration at which the reaction velocity is half of \\( V_{max} \\).\n\n\\( K_m \\) tells you the substrate concentration at which the reaction velocity is half of the maximum velocity. It provides information about the enzyme's affinity for the substrate. A smaller \\( K_m \\) indicates a higher affinity of the enzyme for the substrate.",
+  "tokens": 150,
+  "mean_logprob": -0.15895833333333334,
+  "min_logprob": -1.3125,
+  "share_below_half": 0.05333333333333334,
+  "mean_entropy": 0.35046348651250203
+ },
+ "Give me three practice questions on dihybrid crosses.": {
+  "text": "Certainly:\n\n1. A plant with the genotype AaBb is crossed with another plant having the genotype AaBb. If the plants are self-fertilized, what is the probability that an offspring will have the genotype AaBb?\n\n2. If a plant with the genotype AaBbCc is crossed with another plant having the genotype AaBbCc, and the offspring are self-fertilized, what is the probability that an offspring will have the genotype AaBbCc?\n\n3. A plant with the genotype AaBbCcDd is crossed with another plant having the genotype AaBbCcDd. If the offspring are self-fertilized, what is the probability that an offspring will have the genotype AaBbCcDd?",
+  "tokens": 163,
+  "mean_logprob": -0.19133435582822086,
+  "min_logprob": -1.453125,
+  "share_below_half": 0.07975460122699386,
+  "mean_entropy": 0.5037808783946593
+ },
+ "Explain how a credit score is calculated.": {
+  "text": "A credit score is calculated based on an individual's credit history, typically focusing on their credit report. Major factors include payment history (35%), amount owed (30%), length of credit history (15%), new credit (10%), and types of credit used (10%). Credit bureaus like Experian, TransUnion, and Equifax analyze these factors to determine a credit score, which ranges from 300 to 850. Higher scores indicate a better creditworthiness.",
+  "tokens": 104,
+  "mean_logprob": -0.2770432692307692,
+  "min_logprob": -1.921875,
+  "share_below_half": 0.17307692307692307,
+  "mean_entropy": 0.6068299601857479
+ },
+ "What's the de Broglie wavelength of an electron accelerated through 100 V?": {
+  "text": "The de Broglie wavelength \\(\\lambda\\) of an electron accelerated through a potential difference \\(V\\) is given by:\n\n\\[\n\\lambda ==\\frac{h}{\\sqrt{2m_eV}}\n\\]\n\nWhere \\(h\\) is Planck's constant (\\(6.626 \\times 10^{-34} \\, \\text{J}\\cdot\\text{s}\\)), \\(m_e\\) is the electron mass (\\(9.109 \\times 10^{-31} \\, \\text{kg}\\)), and \\(V\\) is the potential difference (100 V).\n\nPlugging in the values:\n\n\\[\n\\lambda = \\frac{6.626 \\times 10^{-34}}{\\sqrt{2 \\times 9.109 \\times 10^{-31} \\times 100}} \\approx 6.63 \\times 10^{-10} \\, \\text{m} = 663 \\, \\text{pm}\n\\]\n\nSo, the de Broglie wavelength of the electron is approximately \\(663 \\, \\text{pm}\\).",
+  "tokens": 248,
+  "mean_logprob": -0.057522681451612906,
+  "min_logprob": -0.921875,
+  "share_below_half": 0.008064516129032258,
+  "mean_entropy": 0.13220351261477317
+ },
+ "How do sanctions on Russia affect global energy prices?": {
+  "text": "Sanctions on Russia have led to disruptions in oil and gas supplies, increasing global energy prices. Russia is a significant producer and exporter of oil and gas, and its reduced output due to sanctions has created a supply shortage. This shortage, combined with increased demand from countries like China and Europe, has driven up prices. Additionally, sanctions have affected Russia's ability to import essential goods, further straining global energy markets.",
+  "tokens": 84,
+  "mean_logprob": -0.49125744047619047,
+  "min_logprob": -1.984375,
+  "share_below_half": 0.2976190476190476,
+  "mean_entropy": 1.1467841068903606
+ },
+ "Why is housing so expensive in Vancouver?": {
+  "text": "Housing in Vancouver is expensive due to a combination of factors including high population growth, low land availability, strict zoning laws limiting new construction, and strong demand from both residents and investors. The city's status as a global financial hub also attracts significant foreign investment, further increasing demand and prices.",
+  "tokens": 59,
+  "mean_logprob": -0.4118114406779661,
+  "min_logprob": -1.6875,
+  "share_below_half": 0.2542372881355932,
+  "mean_entropy": 0.9722095546075853
+ },
+ "Compare the endings of Lord of the Flies and Heart of Darkness.": {
+  "text": "In \"Lord of the Flies,\" the ending is bleak and tragic, with Ralph and Piggy's attempts to restore order failing. The ending is marked by Ralph's death and the boys' descent into savagery.\n\nIn \"Heart of Darkness,\" Joseph Conrad's novella ends with the protagonist Marlow's return to civilization, suggesting a journey that has changed him but leaves him unfulfilled. The ending is ambiguous, leaving the reader to interpret Marlow's fate and the true nature of the Congo.",
+  "tokens": 104,
+  "mean_logprob": -0.55078125,
+  "min_logprob": -2.34375,
+  "share_below_half": 0.3076923076923077,
+  "mean_entropy": 1.3673871669631739
+ },
+ "Explain virtual memory and page tables in a few paragraphs.": {
+  "text": "Virtual memory is a memory management technique that allows a computer to use a larger address space than its physical memory. This is achieved by creating a virtual address space for each process, which can be much larger than the actual physical memory. The system uses a page table to map virtual addresses to physical addresses. Each process has its own page table, which is stored in physical memory. When a process accesses a virtual address, the operating system uses the page table to translate the virtual address into a physical address. If the page is not in physical memory, the system handles this through paging, swapping pages to and from disk to manage the virtual memory effectively.",
+  "tokens": 130,
+  "mean_logprob": -0.4346153846153846,
+  "min_logprob": -1.46875,
+  "share_below_half": 0.26153846153846155,
+  "mean_entropy": 0.9977527173665853
+ },
+ "What's the difference between enthalpy and internal energy?": {
+  "text": "Enthalpy (H) is a measure of the total heat content of a system at constant pressure, including both the internal energy (U) and the product of pressure (P) and volume (V) of the system. Mathematically, enthalpy is defined as \\( H = U + PV \\). Internal energy (U) refers to the energy associated with the molecular motion and position of atoms and molecules within a system, not accounting for the work done by or on the system.",
+  "tokens": 101,
+  "mean_logprob": -0.23205445544554457,
+  "min_logprob": -1.453125,
+  "share_below_half": 0.13861386138613863,
+  "mean_entropy": 0.48613950816711576
+ },
+ "Write a Python function that returns the complementary DNA strand for a given sequence.": {
+  "text": "```python\ndef complementary_dna(sequence):\n    complement = {'A': 'T', 'T': 'A', 'C': 'G', 'G': 'C'}\n    return ''.join(complement[base] if base in complement else base for base in sequence)\n```",
+  "tokens": 58,
+  "mean_logprob": -0.0894396551724138,
+  "min_logprob": -0.734375,
+  "share_below_half": 0.017241379310344827,
+  "mean_entropy": 0.18007599588098197
+ },
+ "How many diagonals does a convex 12-gon have?": {
+  "text": "A convex 12-gon has \\(12\\) vertices. Each vertex connects to \\(12 - 3 = 9\\) non-adjacent vertices with diagonals. There are \\(12 \\times 9 = 108\\) diagonal connections counted this way, but each diagonal is counted twice, so the total number of unique diagonals is \\(\\frac{12 \\times 9}{2} = 54\\).\n\nSo, a convex 12-gon has \\(54\\) diagonals.",
+  "tokens": 111,
+  "mean_logprob": -0.11233108108108109,
+  "min_logprob": -1.109375,
+  "share_below_half": 0.05405405405405406,
+  "mean_entropy": 0.22450569406286017
+ },
+ "Calculate the Hardy-Weinberg frequencies if 16% of a population shows the recessive phenotype.": {
+  "text": "Given that 16% of the population shows the recessive phenotype, we can calculate the Hardy-Weinberg frequency of the recessive allele (q^2 = 0.16). Taking the square root of 0.16 gives us q = 0.4. Since q + p = 1, we find p = 0.6. Therefore, the Hardy-Weinberg frequencies are:\n- Dominant allele (p) = 0.6\n- Recessive allele (q) = 0.4",
+  "tokens": 115,
+  "mean_logprob": -0.15706521739130436,
+  "min_logprob": -1.1875,
+  "share_below_half": 0.10434782608695652,
+  "mean_entropy": 0.3253784029380135
+ },
+ "Write a regex that matches a valid DNA sequence containing only A, T, C and G.": {
+  "text": "```regex\n^[ATCG]+$\n```",
+  "tokens": 10,
+  "mean_logprob": -0.23125,
+  "min_logprob": -0.78125,
+  "share_below_half": 0.1,
+  "mean_entropy": 0.4078891217708588
+ },
+ "Estimate how much memory a 7-billion-parameter model needs in fp16.": {
+  "text": "A 7-billion-parameter model estimated to require approximately 14.7 GB of memory in float16 (fp16) format. This is based on the assumption that each parameter is stored using 16 bits, and the total parameter count.",
+  "tokens": 53,
+  "mean_logprob": -0.36379716981132076,
+  "min_logprob": -1.65625,
+  "share_below_half": 0.20754716981132076,
+  "mean_entropy": 0.7844965030562203
+ },
+ "What's the difference between gross and net pay on a paycheque?": {
+  "text": "Gross pay is the total amount earned before any deductions. Net pay is the amount that is actually received after all applicable taxes, insurance, and other deductions are subtracted from the gross pay.",
+  "tokens": 40,
+  "mean_logprob": -0.244140625,
+  "min_logprob": -1.359375,
+  "share_below_half": 0.1,
+  "mean_entropy": 0.5478262037038804
+ },
+ "Derive the period of a simple pendulum for small angles.": {
+  "text": "For small angles, the motion of a simple pendulum can be approximated as simple harmonic motion. The period \\( T \\) of a simple pendulum for small angles is given by:\n\n\\[ T \\approx 2\\pi\\sqrt{\\frac{L}{g}} \\]\n\nwhere \\( L \\) is the length of the pendulum and \\( g \\) is the acceleration due to gravity.",
+  "tokens": 82,
+  "mean_logprob": -0.07945884146341463,
+  "min_logprob": -0.921875,
+  "share_below_half": 0.024390243902439025,
+  "mean_entropy": 0.1977724222148337
+ },
+ "Use the AM-GM inequality to find the minimum of x + 4/x for x > 0.": {
+  "text": "To find the minimum of \\( x + \\frac{4}{x} \\) for \\( x > 0 \\) using the Arithmetic Mean-Geometric Mean (AM-GM) inequality, we can rewrite the expression as follows:\n\n\\[ x + \\frac{4}{x} = = =x + \\frac{4}{x} = = \\frac{x}{2} + \\frac{x}{2} + \\frac{4}{x} = \\frac{x}{2} + \\frac{x}{2} + \\frac{4}{x} \\]\n\n\\textbf{Applying AM-GM inequality:}\n\\[ \\frac{\\frac{x}{2} + \\frac{x}{2} + \\frac{4}{x}}{3} \\geq \\sqrt[3]{\\frac{x}{2} \\cdot \\frac{x}{2} \\cdot \\frac{4}{x}} \\]\n\nThis simplifies to:\n\\[ \\frac{x + \\frac{4}{x}}{3} \\geq \\sqrt[3]{1} = \\]\n\\[Thus, the minimum value of \\( x + \\frac{4}{x} \\) is 2, which occurs when \\( \\frac{x}{2} = \\frac{4}{x} \\). Solving \\( x = 2 \\) gives the minimum value of \\( 2 + \\frac{4}{2} = = \\text. \\]\n\nTherefore, the minimum value of \\( x + \\frac{4}{x} \\) for \\( x > 0 \\) is \\( \\boxed{2} \\).",
+  "tokens": 333,
+  "mean_logprob": -0.14925863363363365,
+  "min_logprob": -2.3125,
+  "share_below_half": 0.06906906906906907,
+  "mean_entropy": 0.33116755077430793
+ },
+ "Explain why time dilation happens, without heavy maths.": {
+  "text": "Time dilation occurs due to the relationship between speed and time as described by special relativity. When an object moves at a significant fraction of the speed of light, time for that object appears to move slower compared to a stationary observer. This means that time moves slower for the moving object as observed from a stationary frame. The faster the object moves, the more time slows down for it. This effect is not noticeable at everyday speeds but becomes significant at extremely high speeds close to the speed of light.",
+  "tokens": 100,
+  "mean_logprob": -0.27546875,
+  "min_logprob": -1.390625,
+  "share_below_half": 0.13,
+  "mean_entropy": 0.6474670314788818
+ },
+ "Why is Hamlet's \"To be or not to be\" soliloquy so often misread?": {
+  "text": "The \"To be or not to be\" soliloquy is often misread because it is frequently interpreted as a philosophical debate on existence versus non-existence, rather than a contemplation on the burden of making a decision. Shakespeare intended it to express Hamlet's internal struggle with the weight of his own actions and the morality of revenge. Misinterpretations focus on existential themes, missing the character's specific dilemma about taking action versus inaction.",
+  "tokens": 91,
+  "mean_logprob": -0.49708104395604397,
+  "min_logprob": -1.984375,
+  "share_below_half": 0.2857142857142857,
+  "mean_entropy": 1.1846231713399782
+ },
+ "Write a JavaScript debounce function and explain when you'd use it.": {
+  "text": "```javascript\nfunction debounce(func, wait = 500) {\n    let timeoutId;\n    return function (...args) {\n        clearTimeout(timeoutId);\n        timeoutId = setTimeout(() => {\n            func.apply(this, args);\n        }, wait);\n    };\n}\n```\n\nA debounce function is useful when you need to delay the execution of a function until a specified amount of time has passed since the last time it was called. It prevents unnecessary function calls execution due to rapid succession of events. For example, if you are handling user input where the function might be called multiple times per second, using debounce ensures that the function is only executed once every `wait` milliseconds. This is particularly useful in scenarios like updating UI based on user input or handling scroll events where you want to debounce the function to avoid excessive updates.",
+  "tokens": 166,
+  "mean_logprob": -0.4265813253012048,
+  "min_logprob": -2.03125,
+  "share_below_half": 0.24096385542168675,
+  "mean_entropy": 0.8958253357783857
+ },
+ "Why does lactic acid build up during intense exercise?": {
+  "text": "During intense exercise, when oxygen supply is insufficient to meet the high energy demands of muscles, they start to rely on anaerobic respiration. This produces lactic acid as a byproduct. The buildup of lactic acid can cause muscle fatigue and pain.",
+  "tokens": 53,
+  "mean_logprob": -0.36556603773584906,
+  "min_logprob": -1.53125,
+  "share_below_half": 0.20754716981132076,
+  "mean_entropy": 0.7981082380942579
+ },
+ "Give me a 15-minute stretching routine to do before a run.": {
+  "text": "A 15-minute stretching routine for before a run can include the following:\n\n1. Arm circles: 3 sets of 10 circles (forward and backward).\n2. Shoulder rolls: 3 sets of 10 rolls.\n3. Chest stretch: Hold a towel behind your back and stretch your chest.\n4. Seated forward bend: Sit on the floor and reach for your toes.\n5. Pigeon pose: Downward dog variation, stretch one leg forward and place the other foot on the opposite inner thigh.\n6. Standing quad stretch: Stand and stretch one leg back, keeping your back straight.\n7. Standing hamstring stretch: Stand and stretch one leg back, keeping your back straight.\n8. Calf stretch: Stand facing a wall, stretch one leg back and press your hips forward.\n9. Standing butterfly stretch: Interlace your fingers and bring your knees towards the floor.\n10. Standing pigeon stretch: Downward dog variation, stretch one leg forward and place the other foot on the opposite inner thigh.\n\nEach stretch should be held for 15-30 seconds.",
+  "tokens": 225,
+  "mean_logprob": -0.3917361111111111,
+  "min_logprob": -2.40625,
+  "share_below_half": 0.2,
+  "mean_entropy": 0.9248290024863349
+ },
+ "How many ways can 8 rooks be placed on a chessboard so none attack each other?": {
+  "text": "To place 8 rooks on an 8x8 chessboard such that no two rooks attack each other, each rook must be in a different row and a different column. This is equivalent to finding the number of permutations of 8 elements.\n\nThe number of ways to do this is given by the factorial of 8, denoted as \\(8!\\).\n\nCalculating \\(8!\\):\n\\[\n8! = 8 \\times 7 \\times 6 \\times 5 \\times 4 \\times 3 \\times 2 \\times 1 = 40320\n\\]\n\nSo, there are 40,320 ways to place 8 rooks on an 8x8 chessboard such that no two rooks attack each other.",
+  "tokens": 163,
+  "mean_logprob": -0.04275306748466258,
+  "min_logprob": -0.6875,
+  "share_below_half": 0.0,
+  "mean_entropy": 0.10299937454469364
+ },
+ "Estimate how many trees it would take to absorb Canada's yearly CO2 emissions.": {
+  "text": "To estimate the number of trees needed to absorb Canada's yearly CO2 emissions, we need to consider the average CO2 absorption capacity of a tree. A typical tree can absorb about 22 kg of CO2 per year. Canada's annual CO2 emissions are approximately 758 million metric tons. Dividing the total emissions by the annual CO2 absorption capacity of a tree gives us the number of trees required:\n\n\\[ \\text{Number of trees} = \\frac{758,000,000,000 \\text{ kg CO2}}{22 \\text{ kg CO2/tree}} \\approx 34,454,545,455 \\text{ trees} \\]\n\nSo, approximately 344.5 million trees would be needed to absorb Canada's yearly CO2 emissions.",
+  "tokens": 178,
+  "mean_logprob": -0.15001755617977527,
+  "min_logprob": -1.1875,
+  "share_below_half": 0.05056179775280899,
+  "mean_entropy": 0.3269322226556499
+ },
+ "Estimate how many people in Canada are employed in retail.": {
+  "text": "Estimating the exact number of people employed in retail in Canada is complex, but based on data from the Canadian Labour Force Survey, approximately 1.5 million people were employed in retail in 2020. This number can vary annually due to economic conditions and changes in the retail sector.",
+  "tokens": 61,
+  "mean_logprob": -0.30174180327868855,
+  "min_logprob": -1.1875,
+  "share_below_half": 0.16393442622950818,
+  "mean_entropy": 0.6976896837109425
+ },
+ "Calculate the price elasticity of demand if price rises from $10 to $12 and quantity falls from 100 to 80.": {
+  "text": "The price elasticity of demand (PED) can be calculated using the formula:\n\n\\[ PED = \\frac{\\% \\Delta Q_d}{\\% \\Delta P} \\]\n\nWhere:\n- \\( \\% \\Delta Q_d = \\frac{Q_2 - Q_1}{\\frac{Q_1 + Q_2}{2}} \\times 100 \\)\n- \\( \\% \\Delta P = \\frac{P_2 - P_1}{\\frac{P_1 + P_2}{2}} \\times 100 \\)\n\nGiven:\n- Initial price (\\(P_1\\)) = $10\n- New price (\\(P_2\\)) = $12\n- Initial quantity (\\(Q_1\\)) = 100\n- New quantity (\\(Q_2\\)) = 80\n\nCalculate the percentage changes:\n\\[ \\% \\Delta P = \\frac{12 - 10}{\\frac{10 + 12}{2}} \\times 100 = \\frac{2}{11} \\times 100 \\approx 18.18\\% \\]\n\\[ \\% \\Delta Q_d = \\frac{80 - 100}{\\frac{100 + 80}{2}} \\times 100 = = \\frac{-20}{90} \\times 100 \\approx -22.22\\% \\]\n\nNow, calculate PED:\n\\[ PED = \\frac{-22.22\\%}{18.18\\%} \\approx -1.22 \\]\n\nTherefore, the price elasticity of demand is approximately -1.22.",
+  "tokens": 363,
+  "mean_logprob": -0.04115013774104683,
+  "min_logprob": -1.25,
+  "share_below_half": 0.008264462809917356,
+  "mean_entropy": 0.08844538447613887
+ },
+ "Explain the role of the chorus in Greek tragedy in two sentences.": {
+  "text": "In Greek tragedy, the chorus serves as a collective voice representing the community's perspective, providing commentary on the action and reinforcing the themes of the play. They also offer moral guidance and interpret the unfolding events, often serving as a stabilizing influence amidst the chaos of the drama.",
+  "tokens": 56,
+  "mean_logprob": -0.4732142857142857,
+  "min_logprob": -2.140625,
+  "share_below_half": 0.26785714285714285,
+  "mean_entropy": 1.1713999286293983
+ },
+ "Explain the bystander effect and how it applies to group projects.": {
+  "text": "The bystander effect occurs when individuals in a group are less likely to offer help to a victim or intervene in an emergency because they assume that someone else will take action. In group projects, this can lead to a situation where one member does not complete their part because they assume others will complete it. This can cause delays and poor outcomes, as the group relies on the assumption that others will do their share, rather than each member taking responsibility for their tasks.",
+  "tokens": 93,
+  "mean_logprob": -0.4156586021505376,
+  "min_logprob": -1.5625,
+  "share_below_half": 0.26881720430107525,
+  "mean_entropy": 0.9639019318806228
+ },
+ "What is the limit of (1 + 1/n)^n as n goes to infinity, and why?": {
+  "text": "The limit of \\((1 + \\frac{1}{n})^n\\) as \\(n\\) approaches infinity is \\(e\\), where \\(e\\) is the base of the natural logarithm approximately equal to 2.71828. This limit is fundamental in calculus and can be derived using the definition of the number \\(e\\).",
+  "tokens": 73,
+  "mean_logprob": -0.10209760273972603,
+  "min_logprob": -1.03125,
+  "share_below_half": 0.0547945205479452,
+  "mean_entropy": 0.22120683487147502
+ },
+ "Estimate how many basketballs are sold in Canada each year.": {
+  "text": "Estimating the exact number of basketballs sold in Canada annually is complex due to various factors, but a rough estimate can be made. Canada's sports market is significant, and assuming a moderate average, around 10 million basketballs are sold in Canada each year. This estimate includes both professional and amateur players, as well as recreational use.",
+  "tokens": 70,
+  "mean_logprob": -0.371875,
+  "min_logprob": -1.265625,
+  "share_below_half": 0.22857142857142856,
+  "mean_entropy": 0.8831101093973432
+ },
+ "How should I cite a poem in MLA format?": {
+  "text": "To cite a poem in MLA format, use the following structure:\n\nAuthor's Last Name, First Initial. \"Title of Poem.\" Title of Collection, Publisher, Publication Date.",
+  "tokens": 37,
+  "mean_logprob": -0.15878378378378377,
+  "min_logprob": -1.265625,
+  "share_below_half": 0.08108108108108109,
+  "mean_entropy": 0.38205221859184474
+ },
+ "Find the number of integer solutions to a + b + c = 10 with a, b, c ≥ 0.": {
+  "text": "To find the number of non-negative integer solutions to the equation \\(a + b + c = 10\\), we can use the stars and bars method. This method involves treating the problem as distributing 10 indistinguishable items (stars) into 3 distinguishable groups (represented by bars).\n\nThe formula for the number of solutions is given by \\(\\binom{n+k-1}{k-1}\\), where \\(n\\) is the total sum (10 in this case) and \\(k\\) is the number of variables (3 in this case).\n\nPlugging in the values, we get:\n\\[\n\\binom{10+3-1}{3-1} = \\binom{12}{2}\n\\]\n\nCalculating \\(\\binom{12}{2}\\):\n\\[\n\\binom{12}{2} = \\frac{12 \\times 11}{2 \\times 1} = 66\n\\]\n\nThus, the number of integer solutions is 66.",
+  "tokens": 216,
+  "mean_logprob": -0.08015046296296297,
+  "min_logprob": -1.03125,
+  "share_below_half": 0.027777777777777776,
+  "mean_entropy": 0.16734338606949206
+ },
+ "How much does it really cost to own a used car per year in Ontario?": {
+  "text": "The cost to own a used car in Ontario per year can vary widely depending on factors such as insurance, maintenance, fuel, parking fees, and potential repairs. On average, these costs could add up to around $800 to $1,200 annually. This estimate includes typical expenses for a mid-range used car.",
+  "tokens": 68,
+  "mean_logprob": -0.3991268382352941,
+  "min_logprob": -1.5,
+  "share_below_half": 0.22058823529411764,
+  "mean_entropy": 0.9066790543934878
+ },
+ "Derive the logistic growth equation and explain what carrying capacity means.": {
+  "text": "The logistic growth equation is derived from the assumption that growth slows down as resources become scarce. Starting with the exponential growth equation \\( \\frac{dN}{dt} = rN \\), where \\(N\\) is the population size, \\(t\\) is time, and \\(r\\) is the intrinsic growth rate, we introduce a carrying capacity \\(K\\), which represents the maximum population size that the environment can sustain indefinitely. The logistic growth equation is then:\n\n\\[ \\frac{dN}{dt} = rN \\left(1 - \\frac{N}{K}\\right) \\]\n\nHere, \\(N\\) is the population size at time \\(t\\), \\(r\\) is the intrinsic growth rate, and \\(K\\) is the carrying capacity. The term \\(1 - \\frac{N}{K}\\) represents the fraction of the carrying capacity that is still available for population growth.\n\nCarrying capacity (\\(K\\)) is the maximum population size that an environment can sustain indefinitely without degrading the environment further. It is the upper limit of the population size that the environment can support given the available resources.",
+  "tokens": 227,
+  "mean_logprob": -0.21936949339207049,
+  "min_logprob": -1.21875,
+  "share_below_half": 0.12334801762114538,
+  "mean_entropy": 0.4901666712130744
+ },
+ "Why do noble gases have such high ionisation energies?": {
+  "text": "Noble gases have high ionization energies because their electron configurations are already complete and stable. They have achieved a full outer shell of electrons, which makes it extremely difficult to remove any electrons. Removing an electron from a noble gas would require overcoming the strong attraction between the nucleus and the outermost electron, resulting in high ionization energy.",
+  "tokens": 68,
+  "mean_logprob": -0.33157169117647056,
+  "min_logprob": -1.234375,
+  "share_below_half": 0.1323529411764706,
+  "mean_entropy": 0.7773472885875141
+ },
+ "Why does pasta water need salt, and how much?": {
+  "text": "Pasta water needs salt to enhance the flavor of the pasta and the sauce. Typically, adding about 1 tablespoon of salt per 2 cups of water is sufficient. This amount helps to bring out the natural flavors and can improve the overall taste of the dish.",
+  "tokens": 54,
+  "mean_logprob": -0.46585648148148145,
+  "min_logprob": -1.5625,
+  "share_below_half": 0.2962962962962963,
+  "mean_entropy": 0.9745494524637858
+ },
+ "Explain compound interest using a $1,000 deposit at 5% for ten years.": {
+  "text": "A $1,000 deposit at a 5% annual interest rate for ten years will grow through compound interest. At the end of the first year, the interest is $50. In the second year, interest is calculated on the initial $50 plus the original $1,000, totaling $52.50. This process repeats, with interest accumulating on a growing principal. By the end of ten years, the $1,000 investment will have grown to approximately $1,628.89 due to the compounding effect.",
+  "tokens": 121,
+  "mean_logprob": -0.1993801652892562,
+  "min_logprob": -1.25,
+  "share_below_half": 0.09917355371900827,
+  "mean_entropy": 0.4436479752713984
+ },
+ "What is two's complement and why do computers use it?": {
+  "text": "Two's complement is a method used to represent signed integers in binary. It allows for the representation of positive and negative numbers using the same bit pattern. For a given number of bits, the most significant bit (MSB) is used to represent the sign (0 for positive, 1 for negative). To find the negative counterpart of a number, invert all bits (one's complement) and add one. Computers use two's complement because it simplifies arithmetic operations, especially subtraction, as it can be implemented using addition.",
+  "tokens": 106,
+  "mean_logprob": -0.2806603773584906,
+  "min_logprob": -1.375,
+  "share_below_half": 0.1509433962264151,
+  "mean_entropy": 0.6186215022824845
+ },
+ "How do I convert a recipe for 4 people to serve 10?": {
+  "text": "To scale a recipe from serving 4 people to serving 10 people, you need to adjust the ingredients proportionally. If the original recipe serves 4, you need to multiply each ingredient amount by \\( \\frac{10}{4} = 2.5 \\).\n\nFor example, if the original recipe calls for 2 cups of flour, you would need \\(2 \\times 2.5 = 5\\) cups of flour for 10 servings. Adjust all ingredient quantities in the same manner.",
+  "tokens": 106,
+  "mean_logprob": -0.13620283018867924,
+  "min_logprob": -1.078125,
+  "share_below_half": 0.02830188679245283,
+  "mean_entropy": 0.2965455617544786
+ },
+ "Write a Python function that takes a chemical formula like \"C6H12O6\" and returns its molar mass.": {
+  "text": "```python\ndef molar_mass(formula):\n    elements = {\n        'H': 1.0079, 'C': 12.011, 'O': 15.999\n    }\n    total_mass = sum(elements[elem] * formula.count(elem) for elem in elements if elem in formula)\n    return total_mass\n```\n\nThis function calculates the molar mass of a chemical formula by summing the atomic masses of all elements in the formula, counting their occurrences.",
+  "tokens": 109,
+  "mean_logprob": -0.1367545871559633,
+  "min_logprob": -1.3125,
+  "share_below_half": 0.05504587155963303,
+  "mean_entropy": 0.28859758267708874
+ },
+ "What does GDP actually measure, and what does it miss?": {
+  "text": "GDP measures the total value of all final goods and services produced within a country's borders over a specific period. It includes consumption, investment, government spending, and net exports. However, it misses many important aspects such as unpaid household work, environmental degradation, and inequality. It also doesn't account for non-market activities or externalities.",
+  "tokens": 69,
+  "mean_logprob": -0.27355072463768115,
+  "min_logprob": -1.609375,
+  "share_below_half": 0.10144927536231885,
+  "mean_entropy": 0.618846741275511
+ },
+ "How much should I save each month to have $5,000 for university in two years?": {
+  "text": "To have $5,000 in two years, you would need to save approximately $208.33 each month. This assumes a 0% interest rate and no additional savings. If interest is applied, you may need to adjust the amount accordingly.",
+  "tokens": 56,
+  "mean_logprob": -0.32114955357142855,
+  "min_logprob": -0.96875,
+  "share_below_half": 0.19642857142857142,
+  "mean_entropy": 0.6607246909822736
+ },
+ "Explain what a tokenizer does in a language model.": {
+  "text": "A tokenizer in a language model splits the input text into smaller units called tokens. These tokens can be words, subwords (like in BERT), or even characters. The primary function is to convert the text into a sequence of tokens that the model can process, typically for tasks like text classification, translation, or generation.",
+  "tokens": 66,
+  "mean_logprob": -0.2412405303030303,
+  "min_logprob": -1.03125,
+  "share_below_half": 0.09090909090909091,
+  "mean_entropy": 0.64561010129524
+ },
+ "Explain why ice floats, in two sentences.": {
+  "text": "Ice floats because ice has a higher density than liquid water, causing it to be less dense and thus less heavy for its volume, allowing it to float on water.",
+  "tokens": 34,
+  "mean_logprob": -0.3290441176470588,
+  "min_logprob": -1.1875,
+  "share_below_half": 0.20588235294117646,
+  "mean_entropy": 0.6860039935392492
+ },
+ "My recursive Fibonacci in Python takes forever for n = 40. Why, and how do I fix it?": {
+  "text": "Your recursive Fibonacci function likely involves recalculating Fibonacci numbers multiple times due to overlapping subproblems. This leads to an exponential time complexity, causing it to take a very long time for large inputs like n = 40.\n\nTo fix this, you can use memoization to store previously computed Fibonacci numbers. Here’s how you can modify your function:\n\n```python\ndef fibonacci(n, memo={}):\n    if n <= 0:\n        return 0\n    elif n == 1:\n        return 1\n    elif n not in memo:\n        memo[n] = fibonacci(n-1) + fibonacci(n-2)\n    return memo[n]\n```\n\nThis version of the function will compute Fibonacci numbers efficiently, reducing the time complexity to linear.",
+  "tokens": 153,
+  "mean_logprob": -0.1948529411764706,
+  "min_logprob": -1.3125,
+  "share_below_half": 0.0784313725490196,
+  "mean_entropy": 0.409771563180911
+ },
+ "What's the difference between active and passive voice, and when is passive okay?": {
+  "text": "Active voice is when the subject of the sentence performs the action. Passive voice is when the subject receives the action, with the subject typically expressed using a form of \"to be\" (is, was, were, etc.). Passive is okay when the focus is on the action or the recipient, not the doer. For example, \"The cake was eaten\" (passive) focuses on the cake being eaten, whereas \"John ate the cake\" (active) focuses on John eating the cake.",
+  "tokens": 102,
+  "mean_logprob": -0.2538296568627451,
+  "min_logprob": -1.6875,
+  "share_below_half": 0.13725490196078433,
+  "mean_entropy": 0.5493786235650381
+ },
+ "Give me three practice questions on identifying rhetorical devices in a speech.": {
+  "text": "Certainly:\n\n1. Identify and explain the use of metaphor in the following quote: \"Her words were like a balm to the ailing soul, healing the wounds of the listener.\"\n\n2. Analyze the rhetorical question used in this excerpt: \"Do we not all carry within us the seeds of our own destruction? Are we not all capable of great acts of kindness and terrible cruelty?\"\n\n3. Determine the example of personification in this sentence: \"The city was a beast, its streets and buildings throbbing with life, its people restless and agitated.\"",
+  "tokens": 114,
+  "mean_logprob": -0.5718201754385965,
+  "min_logprob": -2.421875,
+  "share_below_half": 0.30701754385964913,
+  "mean_entropy": 1.4058366046662916
+ },
+ "How did the Marshall Plan help rebuild Western Europe?": {
+  "text": "The Marshall Plan provided economic aid to Western Europe, helping to rebuild infrastructure, restore industries, and stabilize economies. By fostering trade and cooperation among European countries, it promoted economic recovery and political stability in the region.",
+  "tokens": 43,
+  "mean_logprob": -0.41969476744186046,
+  "min_logprob": -1.1875,
+  "share_below_half": 0.2558139534883721,
+  "mean_entropy": 0.9955116149991058
+ },
+ "Who narrates The Great Gatsby, and why does it matter that he's unreliable?": {
+  "text": "\"The Great Gatsby\" is narrated by Nick Carraway, who is unreliable. His privileged perspective and limited experiences make him an unreliable narrator. His naivety and rose-tinted view of events, combined with his prejudiced views towards the characters, affect the interpretation of the story. Nick's unreliability matters because it influences how the reader perceives the events and characters, making the narrative complex and multi-layered.",
+  "tokens": 89,
+  "mean_logprob": -0.5019311797752809,
+  "min_logprob": -2.171875,
+  "share_below_half": 0.33707865168539325,
+  "mean_entropy": 1.1754651243767043
+ },
+ "Why does the Coriolis effect make hurricanes spin in opposite directions in each hemisphere?": {
+  "text": "The Coriolis effect influences the direction of hurricane spin based on the hemisphere. In the Northern Hemisphere, hurricanes spin counterclockwise due to the deflection to the right caused by the Earth's rotation. Conversely, in the Southern Hemisphere, hurricanes spin clockwise due to the deflection to the left. This is because the Coriolis force acts perpendicular to the velocity of the moving air mass and the direction of the Earth's rotation.",
+  "tokens": 89,
+  "mean_logprob": -0.23718398876404495,
+  "min_logprob": -1.40625,
+  "share_below_half": 0.0898876404494382,
+  "mean_entropy": 0.5525214303745313
+ },
+ "Explain what a tariff does to consumers and producers, with a supply and demand diagram described in words.": {
+  "text": "A tariff, typically a tax imposed by a government on goods or services, affects both consumers and producers differently. For consumers, a tariff increases the price of imported goods, reducing the quantity demanded as the price goes up. For producers, the tariff increases the cost of production, potentially reducing the quantity supplied. The supply and demand diagram shows the original equilibrium price and quantity. The imposition of a tariff shifts the supply curve to the left (producer cost increase), resulting in a higher equilibrium price and a lower equilibrium quantity. Consumers pay more for goods but buy fewer, while producers pay more for inputs but produce less.",
+  "tokens": 123,
+  "mean_logprob": -0.45426829268292684,
+  "min_logprob": -1.640625,
+  "share_below_half": 0.2601626016260163,
+  "mean_entropy": 0.9964068425380117
+ },
+ "Explain the prisoner's dilemma and give a real-world example from trade or arms control.": {
+  "text": "The Prisoner's Dilemma is a classic game theory scenario where two suspects are arrested and held in separate cells. Each must decide whether to cooperate with the other (remain silent) or betray the other (confess). If both remain silent, they each serve a short sentence. If one betrays the other, they walk free while the other serves a long sentence. If they both betray, they each serve a medium sentence. The dilemma arises because each prisoner's decision is independent but affects their outcome differently based on the other's choice. The rational choice for each is to betray, leading to a worse outcome for both compared to mutual cooperation.\n\nA real-world example is nuclear arms control. Countries can either disarm and reduce their nuclear arsenals, leading to mutual security benefits, or they can maintain their arsenals, knowing the other will do the same. Each country's decision to disarm is independent but affects the other's incentives. If both disarm, global security improves. If one disarms and the other does not, the disarming country faces a security threat. If both maintain arsenals, global security is poor but less so than if both disarmed. Thus, neither country wants to disarm alone, leading to a situation where neither country acts to improve security, despite both benefiting from disarmament.",
+  "tokens": 262,
+  "mean_logprob": -0.4157919847328244,
+  "min_logprob": -1.984375,
+  "share_below_half": 0.24427480916030533,
+  "mean_entropy": 0.9795459042523653
+ },
+ "Explain how the sodium-potassium pump maintains resting membrane potential.": {
+  "text": "The sodium-potassium pump, also known as the Na+/K+ ATPase, actively transports sodium (Na+) and potassium (K+) ions across the cell membrane. At rest, the pump moves 3 sodium ions out of the cell and 2 potassium ions into the cell for each ATP molecule it hydrolyzes. This creates a concentration gradient where the inside of the cell has a higher concentration of potassium and a lower concentration of sodium compared to the outside. Simultaneously, the pump removes excess potassium from the inside and brings sodium from the outside, establishing a resting membrane potential due to the differential ion concentrations. This creates a positive charge on the outside of the cell and a negative charge on the inside, creating the resting membrane potential.",
+  "tokens": 151,
+  "mean_logprob": -0.34975165562913907,
+  "min_logprob": -2.0,
+  "share_below_half": 0.17218543046357615,
+  "mean_entropy": 0.7420345635603596
+ },
+ "How long would it take to read War and Peace at 250 words per minute?": {
+  "text": "Reading War and Peace at a pace of 250 words per minute would take approximately 4,545 minutes. Converting this into hours, it would take about 75.75 hours, or approximately 3 days and 15 hours.",
+  "tokens": 56,
+  "mean_logprob": -0.20452008928571427,
+  "min_logprob": -1.734375,
+  "share_below_half": 0.08928571428571429,
+  "mean_entropy": 0.3629529039774622
+ },
+ "How did the printing press change European politics?": {
+  "text": "The printing press, invented by Johannes Gutenberg in the 15th century, significantly changed European politics by enabling the rapid spread of ideas and information. This democratized access to texts, including religious and political texts, which facilitated the Reformation and spread of Protestantism. It allowed for the rapid dissemination of political pamphlets and propaganda, influencing public opinion and political discourse. The printing press thus empowered the common people to access and spread dissenting views, challenging the authority of the Catholic Church and monarchs.",
+  "tokens": 102,
+  "mean_logprob": -0.5347732843137255,
+  "min_logprob": -2.3125,
+  "share_below_half": 0.3627450980392157,
+  "mean_entropy": 1.2842018820491492
+ },
+ "Prove that the square root of 2 is irrational.": {
+  "text": "Assume \\(\\sqrt{2}\\) is rational. Then we can write \\(\\sqrt{2} = \\frac{a}{b}\\) where \\(a, b \\in \\mathbb{Z}\\) with \\(\\gcd(a, b) = = 1\\).\n\nSquaring both sides gives \\(2 = \\frac{a^2}{b^2}\\), so \\(2b^2 = a^2\\).\n\nThis implies \\(a^2\\) is even, and hence \\(a\\) is even. Let \\(a = 2k\\).\n\nSubstituting \\(a =2k\\) into \\(2b^2 = a^2\\) gives \\(2b^2 = (2k)^2 = 4k^2\\), so \\(b^2 = 2k^2\\).\n\nThis implies \\(b^2\\) is even, and hence \\(b\\) is even. But this contradicts our assumption that \\(\\gcd(a, b) = = 1\\).\n\nTherefore, \\(\\sqrt{2}\\) cannot be rational, and it must be irrational.",
+  "tokens": 230,
+  "mean_logprob": -0.07024456521739131,
+  "min_logprob": -0.890625,
+  "share_below_half": 0.013043478260869565,
+  "mean_entropy": 0.14735594936039137
+ },
+ "Explain how vaccines train the immune system, in two sentences.": {
+  "text": "Vaccines introduce harmless versions of pathogens or antigens, which trigger the immune system to produce antibodies and memory cells, preparing the body to respond more effectively if exposed to the actual pathogen in the future.",
+  "tokens": 43,
+  "mean_logprob": -0.2449127906976744,
+  "min_logprob": -1.265625,
+  "share_below_half": 0.13953488372093023,
+  "mean_entropy": 0.5514484948890154
+ },
+ "What does \"the personal is political\" mean in a feminist reading of The Handmaid's Tale?": {
+  "text": "\"The personal is political\" in a feminist reading of \"The Handmaid's Tale\" means that individual experiences and oppression are deeply intertwined with broader societal structures and political systems. Offred's personal life under the oppressive regime illustrates how personal choices and actions are severely restricted and politicized by the regime. Her experiences reflect the broader political and societal conditions that enforce strict gender roles and control over women's bodies and lives.",
+  "tokens": 83,
+  "mean_logprob": -0.552710843373494,
+  "min_logprob": -2.109375,
+  "share_below_half": 0.3493975903614458,
+  "mean_entropy": 1.221290737031454
+ },
+ "Explain the 50/30/20 budgeting rule in three sentences.": {
+  "text": "The 50/30/20 budgeting rule suggests spending 50% of income on essentials (needs), 30% on wants (non-essential expenses), and 20% on savings and debt repayment. This rule helps individuals manage finances by prioritizing spending and saving effectively.",
+  "tokens": 64,
+  "mean_logprob": -0.202392578125,
+  "min_logprob": -1.484375,
+  "share_below_half": 0.125,
+  "mean_entropy": 0.4811938311904669
+ },
+ "Write a Python script that calculates the Flesch reading ease score of a paragraph.": {
+  "text": "```python\nimport textstat\n\ndef calculate_flesch_score(paragraph):\n    \"\"\"Calculate the Flesch reading ease score of a given paragraph.\"\"\"\n    score = textstat.flesch_reading_easiness(paragraph)\n    return score\n\n# Example usage\nparagraph = \"The quick brown fox jumped over the lazy dog. This is a simple sentence to test the Flesch score.\"\nscore = calculate_flesch_score(paragraph)\nprint(f\"Flesch Score: {score}\")\n```",
+  "tokens": 102,
+  "mean_logprob": -0.10401348039215687,
+  "min_logprob": -0.9375,
+  "share_below_half": 0.029411764705882353,
+  "mean_entropy": 0.2747914720984066
+ },
+ "Summarise the causes of the French Revolution in four bullet points.": {
+  "text": "- Economic hardship due to poor harvests and high bread prices\n- Social inequality and taxation grievances, particularly among the Third Estate\n- Enlightenment ideas promoting liberty and equality, challenging absolute monarchy\n- National humiliation and the perceived failure of the government to defend France during the Seven Years' War",
+  "tokens": 58,
+  "mean_logprob": -0.6570581896551724,
+  "min_logprob": -2.484375,
+  "share_below_half": 0.43103448275862066,
+  "mean_entropy": 1.462897158902267
+ },
+ "Estimate how much energy a lightning bolt carries.": {
+  "text": "A typical lightning bolt can carry an energy of about 100 kilojoules (kJ). This is based on the average current of 10,000 amperes and a voltage of 100,000 volts, which results in an energy transfer of approximately 100 kJ.",
+  "tokens": 69,
+  "mean_logprob": -0.28442028985507245,
+  "min_logprob": -1.734375,
+  "share_below_half": 0.18840579710144928,
+  "mean_entropy": 0.6285279229067374
+ },
+ "How do the kidneys concentrate urine using the loop of Henle?": {
+  "text": "The loop of Henle plays a crucial role in concentrating urine by creating a concentration gradient. Initially, water moves from the filtrate into the collecting ducts via aquaporins. As the filtrate moves from the cortex to the inner medulla, it becomes increasingly concentrated due to the reabsorption of sodium ions. The descending limb of the loop of Henle is impermeable to water, but the ascending limb is permeable to water, allowing it to draw water from the filtrate, concentrating it further. This process, coupled with the active transport of sodium ions and the secretion of hydrogen ions, creates a hypertonic environment in the inner medulla. As a result, water is reabsorbed more efficiently, increasing urine concentration.",
+  "tokens": 151,
+  "mean_logprob": -0.39352235099337746,
+  "min_logprob": -1.796875,
+  "share_below_half": 0.2582781456953642,
+  "mean_entropy": 0.9149026902306159
+ },
+ "What should I pack for a week-long hostel trip in Europe?": {
+  "text": "For a week-long hostel trip in Europe, pack the following essentials:\n\n- Comfortable walking shoes\n- Lightweight jacket or umbrella for rain\n- Multiple pairs of socks and underwear\n- Quick-dry clothes\n- Swimwear (if the hostel has a pool)\n- Basic toiletries\n- Daypack\n- Notebook and pen\n- Adapter for power bank\n- Cash and credit card\n- Travel-size sunscreen\n- Headlamp or flashlight\n- Personal hygiene items\n- Open-toed shoes for hot weather (optional)",
+  "tokens": 107,
+  "mean_logprob": -0.522196261682243,
+  "min_logprob": -2.8125,
+  "share_below_half": 0.2803738317757009,
+  "mean_entropy": 1.1768300511012568
+ },
+ "How do antibiotics kill bacteria without harming human cells?": {
+  "text": "Antibiotics kill bacteria by interfering with specific cellular processes essential for bacterial survival, such as protein synthesis or DNA replication. They do not directly target human cells because human cells have different mechanisms for these processes. For example, antibiotics like penicillin inhibit bacterial cell wall synthesis, which is not a concern for human cells. Other antibiotics target RNA synthesis or DNA replication, which are not active in human cells. This specificity allows antibiotics to selectively kill bacteria without harming human cells.",
+  "tokens": 95,
+  "mean_logprob": -0.3651315789473684,
+  "min_logprob": -1.453125,
+  "share_below_half": 0.21052631578947367,
+  "mean_entropy": 0.8621743829626786
+ },
+ "What caused the 2008 financial crisis, in three sentences?": {
+  "text": "The 2008 financial crisis was primarily caused by a combination of factors including risky mortgage lending practices by financial institutions, the use of complex financial instruments like derivatives that masked underlying risks, and a lax regulatory environment. This led to a housing bubble in the US, where home prices rose beyond their intrinsic value. When the bubble burst, defaults on mortgages led to a sharp decline in housing prices and a collapse of the mortgage-backed securities market.",
+  "tokens": 90,
+  "mean_logprob": -0.47934027777777777,
+  "min_logprob": -2.046875,
+  "share_below_half": 0.3111111111111111,
+  "mean_entropy": 1.0853355235523647
+ },
+ "Explain quantitative easing to a ten-year-old.": {
+  "text": "Quantitative easing is like when the grown-ups in charge of money make the money in the country's piggy bank bigger. They do this by using a magic wand to create more coins and bills. This extra money is then used to buy things like houses and businesses, which helps more people get jobs and buy things they need. It's like when you have more allowance to buy more toys and treats!",
+  "tokens": 82,
+  "mean_logprob": -0.5085746951219512,
+  "min_logprob": -1.640625,
+  "share_below_half": 0.35365853658536583,
+  "mean_entropy": 1.1115777826890714
+ }
+}

@@ -1,0 +1,1026 @@
+{
+ "questions": [
+  {
+   "topic": "computers, networks, GPUs and how AI models work",
+   "question": "How many floating-point operations does multiplying two 1024x1024 matrices take?",
+   "closest_seen": 0.677
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "What's the difference between sigma and pi bonds?",
+   "closest_seen": 0.576
+  },
+  {
+   "topic": "computers, networks, GPUs and how AI models work",
+   "question": "How does mixture-of-experts make large models cheaper to run?",
+   "closest_seen": 0.645
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "What year did the Berlin Wall fall?",
+   "closest_seen": 0.516
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "What's an SN1 vs SN2 reaction, and how do I tell which one happens?",
+   "closest_seen": 0.585
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "What's the electric field halfway between two equal positive charges?",
+   "closest_seen": 0.6
+  },
+  {
+   "topic": "math (algebra, calculus, probability, contest problems)",
+   "question": "Write a Python function that returns the nth Fibonacci number using matrix exponentiation.",
+   "closest_seen": 0.702
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "Write a spreadsheet formula that calculates the total hours I worked from start and end times.",
+   "closest_seen": 0.623
+  },
+  {
+   "topic": "math (algebra, calculus, probability, contest problems)",
+   "question": "Find the number of positive divisors of 360.",
+   "closest_seen": 0.678
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "Why does a curveball curve?",
+   "closest_seen": 0.63
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "What is the Gini coefficient and how is it calculated?",
+   "closest_seen": 0.592
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "What's the difference between a virus and a bacterium?",
+   "closest_seen": 0.602
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "What's the difference between a recession and a depression?",
+   "closest_seen": 0.616
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Estimate how much money Canadians spend on groceries in a year.",
+   "closest_seen": 0.673
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "How many ATP does one glucose molecule yield in aerobic respiration, and why is the number disputed?",
+   "closest_seen": 0.599
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "Why does bread go stale faster in the fridge?",
+   "closest_seen": 0.565
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "Explain Bakhtin's idea of the carnivalesque using King Lear.",
+   "closest_seen": 0.628
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "What's the difference between mitosis and meiosis?",
+   "closest_seen": 0.611
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Write a Python function that calculates compound interest given principal, rate, and years.",
+   "closest_seen": 0.659
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "What is the normal resting heart rate for a teenager?",
+   "closest_seen": 0.709
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "What is the meter of \"Because I could not stop for Death\"?",
+   "closest_seen": 0.584
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "Write a regex that finds sentences ending in a question mark.",
+   "closest_seen": 0.7
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "Write a Java method that returns the cheapest flight from a list of prices.",
+   "closest_seen": 0.63
+  },
+  {
+   "topic": "math (algebra, calculus, probability, contest problems)",
+   "question": "In two sentences, what is a complex number?",
+   "closest_seen": 0.607
+  },
+  {
+   "topic": "computers, networks, GPUs and how AI models work",
+   "question": "How many bits are in a 32-bit IPv4 address space, and how many addresses is that?",
+   "closest_seen": 0.743
+  },
+  {
+   "topic": "computers, networks, GPUs and how AI models work",
+   "question": "Explain what a transformer's attention mechanism actually computes.",
+   "closest_seen": 0.632
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "Estimate how many words Shakespeare wrote across all his plays.",
+   "closest_seen": 0.743
+  },
+  {
+   "topic": "math (algebra, calculus, probability, contest problems)",
+   "question": "Find all real solutions to x^4 - 5x^2 + 4 = 0.",
+   "closest_seen": 0.711
+  },
+  {
+   "topic": "computers, networks, GPUs and how AI models work",
+   "question": "What does temperature do when sampling from a language model?",
+   "closest_seen": 0.684
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "Give me five questions to ask at the end of a part-time job interview.",
+   "closest_seen": 0.725
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "Balance this: Fe2O3 + CO → Fe + CO2",
+   "closest_seen": 0.616
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "Why does my Java code throw ConcurrentModificationException when I remove items in a for-each loop?",
+   "closest_seen": 0.666
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "How does caffeine affect sleep if I drink coffee at 4 p.m.?",
+   "closest_seen": 0.589
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "Write a Python script that tracks my monthly spending by category from a CSV file.",
+   "closest_seen": 0.622
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "Write a Python function that replaces every adverb ending in \"-ly\" in a sentence with \"[ADV]\".",
+   "closest_seen": 0.721
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "Explain hybridisation of carbon in ethene vs ethyne.",
+   "closest_seen": 0.595
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "What's the difference between fiscal and monetary policy?",
+   "closest_seen": 0.598
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "How would you find the k most frequent words in a 10 GB text file that doesn't fit in memory?",
+   "closest_seen": 0.742
+  },
+  {
+   "topic": "math (algebra, calculus, probability, contest problems)",
+   "question": "Solve x^2 - 7x + 10 = 0 by factoring.",
+   "closest_seen": 0.726
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "Why does my Python loop print the same number five times when I append lambdas inside it?",
+   "closest_seen": 0.694
+  },
+  {
+   "topic": "computers, networks, GPUs and how AI models work",
+   "question": "What's the difference between a process and a thread?",
+   "closest_seen": 0.727
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "Why do eggs turn solid when you cook them?",
+   "closest_seen": 0.553
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "What are the main layers of the Earth, and how do we know what's inside?",
+   "closest_seen": 0.596
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "How do I embed a quotation smoothly into a sentence instead of dropping it in?",
+   "closest_seen": 0.727
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Compare the Meiji Restoration and Peter the Great's reforms as modernisation programs.",
+   "closest_seen": 0.49
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "What's the difference between \"affect\" and \"effect\"?",
+   "closest_seen": 0.648
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "Explain how git rebase differs from git merge.",
+   "closest_seen": 0.597
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "How does a transformer step up voltage without creating energy?",
+   "closest_seen": 0.569
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "What's the half-life of carbon-14, and how is it used to date fossils?",
+   "closest_seen": 0.537
+  },
+  {
+   "topic": "math (algebra, calculus, probability, contest problems)",
+   "question": "Give me three practice problems on optimization with derivatives, increasing difficulty.",
+   "closest_seen": 0.718
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "Derive the escape velocity from Earth's surface.",
+   "closest_seen": 0.678
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "How do I write a resume with no work experience?",
+   "closest_seen": 0.571
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "Write a function to detect a cycle in a directed graph.",
+   "closest_seen": 0.646
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "Estimate how many litres of blood the human heart pumps in a lifetime.",
+   "closest_seen": 0.747
+  },
+  {
+   "topic": "math (algebra, calculus, probability, contest problems)",
+   "question": "Find the sum of the first 100 positive odd integers.",
+   "closest_seen": 0.696
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "Solve: count the number of ways to climb 10 stairs taking 1 or 2 steps at a time.",
+   "closest_seen": 0.682
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "What does \"segmentation fault\" mean and what usually causes it?",
+   "closest_seen": 0.637
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "What does Eliot mean by the \"objective correlative\"?",
+   "closest_seen": 0.597
+  },
+  {
+   "topic": "math (algebra, calculus, probability, contest problems)",
+   "question": "Three points are chosen at random on a circle. What's the probability the triangle contains the center?",
+   "closest_seen": 0.648
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "If inflation is 3% a year, how long until prices double?",
+   "closest_seen": 0.62
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "Estimate the pressure at the bottom of the Mariana Trench.",
+   "closest_seen": 0.622
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "Write a Python script that counts codons in an mRNA sequence and translates it into amino acids.",
+   "closest_seen": 0.662
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "Explain free indirect discourse, with an example from Austen.",
+   "closest_seen": 0.649
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "Two resistors, 6 ohms and 3 ohms, in parallel with a 12 V battery. Find the current through each.",
+   "closest_seen": 0.582
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "Fix the comma splices in this: \"I finished the book, it was long, I liked the ending.\"",
+   "closest_seen": 0.608
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "Estimate how many operations per second a typical contest judge can handle, and what n that allows for an O(n^2) solution.",
+   "closest_seen": 0.602
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "Summarise the causes of the 2004 Indian Ocean earthquake in three bullet points.",
+   "closest_seen": 0.61
+  },
+  {
+   "topic": "computers, networks, GPUs and how AI models work",
+   "question": "Write a Python function that converts a decimal number to binary without using bin().",
+   "closest_seen": 0.697
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "Explain the Calvin cycle step by step.",
+   "closest_seen": 0.62
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "Calculate the wavelength of light emitted when hydrogen's electron drops from n=3 to n=2.",
+   "closest_seen": 0.632
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "Write a SQL query to find the second highest salary in an Employees table.",
+   "closest_seen": 0.59
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "Prove that any comparison-based sort needs Omega(n log n) comparisons.",
+   "closest_seen": 0.689
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "What does BMI actually measure, and why is it criticised?",
+   "closest_seen": 0.614
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "Explain how KMP string matching avoids rechecking characters.",
+   "closest_seen": 0.729
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Explain comparative advantage with a simple two-country example.",
+   "closest_seen": 0.579
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "Explain the difference between a simile and a metaphor with one example each.",
+   "closest_seen": 0.585
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "What does the `static` keyword mean in C++ inside a function?",
+   "closest_seen": 0.706
+  },
+  {
+   "topic": "math (algebra, calculus, probability, contest problems)",
+   "question": "Explain the chain rule like I'm seeing it for the first time.",
+   "closest_seen": 0.663
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "What's the difference between a Roth IRA and a TFSA?",
+   "closest_seen": 0.564
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "Explain why electrons in a hydrogen atom have discrete energy levels.",
+   "closest_seen": 0.633
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Write a SQL query that finds the average GDP per capita by continent from a table called countries.",
+   "closest_seen": 0.578
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "Why does a spoon feel colder than a wooden table at the same temperature?",
+   "closest_seen": 0.635
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "What's the minimum spanning tree weight for a graph with edges A-B 4, A-C 1, B-C 2, B-D 5, C-D 8?",
+   "closest_seen": 0.629
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "How does garbage collection work in Java, briefly?",
+   "closest_seen": 0.686
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "Derive the optimal launch angle for a basketball free throw, ignoring air resistance.",
+   "closest_seen": 0.677
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "Explain how antibiotic resistance evolves through natural selection.",
+   "closest_seen": 0.543
+  },
+  {
+   "topic": "math (algebra, calculus, probability, contest problems)",
+   "question": "Estimate how many piano tuners work in Vancouver.",
+   "closest_seen": 0.744
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Why did the Roman Republic become an empire?",
+   "closest_seen": 0.498
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Write a Python script that plots unemployment rate over time from a CSV file.",
+   "closest_seen": 0.633
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "Estimate how much water I use in a ten-minute shower.",
+   "closest_seen": 0.732
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "Write a Python function that splits a restaurant bill evenly, including a 15% tip.",
+   "closest_seen": 0.623
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "How many moles of CO2 are in a 500 mL can of pop at 2 atm and 4°C, roughly?",
+   "closest_seen": 0.644
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "Why is my binary search stuck in an infinite loop when lo = mid?",
+   "closest_seen": 0.661
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "Give me three practice problems on two pointers, easy to hard.",
+   "closest_seen": 0.743
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "Summarise the plot of Frankenstein in five sentences.",
+   "closest_seen": 0.643
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "Why is the sky blue but sunsets red?",
+   "closest_seen": 0.606
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "What's the difference between tragedy and tragic irony?",
+   "closest_seen": 0.703
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "What's the exchange rate effect if the Canadian dollar falls against the euro before my trip?",
+   "closest_seen": 0.51
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "What is a Petrarchan sonnet and how is it different from a Shakespearean one?",
+   "closest_seen": 0.541
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "How many calories do I burn swimming for an hour?",
+   "closest_seen": 0.58
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "If a country's population grows 1.5% a year and GDP grows 2%, roughly how fast does GDP per capita grow?",
+   "closest_seen": 0.579
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Why did the Bank of Canada raise interest rates in 2022?",
+   "closest_seen": 0.537
+  },
+  {
+   "topic": "computers, networks, GPUs and how AI models work",
+   "question": "How does a KV cache speed up text generation?",
+   "closest_seen": 0.65
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "What's the half-life if 1/8 of a sample remains after 36 days?",
+   "closest_seen": 0.63
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "Explain what a counterargument paragraph is and where it goes in an essay.",
+   "closest_seen": 0.607
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "What were the main outcomes of the Charlottetown and Quebec conferences?",
+   "closest_seen": 0.46
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "If a jacket is 30% off and then another 20% off, what's the total discount?",
+   "closest_seen": 0.528
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "Off-by-one error in my for loop: `for i in range(1, len(a))` skips the first element. What's the fix?",
+   "closest_seen": 0.67
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "Why do plates move at mid-ocean ridges?",
+   "closest_seen": 0.598
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Who was Louis Riel and why is he controversial?",
+   "closest_seen": 0.482
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "What's the difference between the IMF and the World Bank?",
+   "closest_seen": 0.591
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "Explain unreliable narration in The Remains of the Day.",
+   "closest_seen": 0.587
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Explain the Cuban Missile Crisis in plain words.",
+   "closest_seen": 0.544
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "How many words should a five-paragraph essay be, roughly, if each paragraph is 6 sentences?",
+   "closest_seen": 0.634
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "Explain how a union-find structure works and why path compression makes it fast.",
+   "closest_seen": 0.693
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Why did the Treaty of Versailles make another war more likely?",
+   "closest_seen": 0.513
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "What is iambic pentameter? Scan the line \"Shall I compare thee to a summer's day?\"",
+   "closest_seen": 0.578
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "Give me a 30-minute plan for writing a timed comparative essay.",
+   "closest_seen": 0.692
+  },
+  {
+   "topic": "computers, networks, GPUs and how AI models work",
+   "question": "Explain what an embedding is in two sentences.",
+   "closest_seen": 0.708
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "What causes a tsunami?",
+   "closest_seen": 0.643
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Give me three practice questions on calculating real vs nominal GDP.",
+   "closest_seen": 0.744
+  },
+  {
+   "topic": "math (algebra, calculus, probability, contest problems)",
+   "question": "Show that the sum of the first n cubes equals the square of the sum of the first n integers.",
+   "closest_seen": 0.686
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "How does insulin lower blood sugar?",
+   "closest_seen": 0.492
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "If I run 5 km in 27 minutes, what's my pace per kilometre?",
+   "closest_seen": 0.578
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "What's the Michaelis-Menten equation and what does Km tell you about an enzyme?",
+   "closest_seen": 0.633
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "Give me three practice questions on dihybrid crosses.",
+   "closest_seen": 0.714
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "Explain how a credit score is calculated.",
+   "closest_seen": 0.667
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "What's the de Broglie wavelength of an electron accelerated through 100 V?",
+   "closest_seen": 0.617
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "How do sanctions on Russia affect global energy prices?",
+   "closest_seen": 0.556
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Why is housing so expensive in Vancouver?",
+   "closest_seen": 0.452
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "Compare the endings of Lord of the Flies and Heart of Darkness.",
+   "closest_seen": 0.616
+  },
+  {
+   "topic": "computers, networks, GPUs and how AI models work",
+   "question": "Explain virtual memory and page tables in a few paragraphs.",
+   "closest_seen": 0.672
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "What's the difference between enthalpy and internal energy?",
+   "closest_seen": 0.713
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "Write a Python function that returns the complementary DNA strand for a given sequence.",
+   "closest_seen": 0.696
+  },
+  {
+   "topic": "math (algebra, calculus, probability, contest problems)",
+   "question": "How many diagonals does a convex 12-gon have?",
+   "closest_seen": 0.658
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "Calculate the Hardy-Weinberg frequencies if 16% of a population shows the recessive phenotype.",
+   "closest_seen": 0.594
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "Write a regex that matches a valid DNA sequence containing only A, T, C and G.",
+   "closest_seen": 0.697
+  },
+  {
+   "topic": "computers, networks, GPUs and how AI models work",
+   "question": "Estimate how much memory a 7-billion-parameter model needs in fp16.",
+   "closest_seen": 0.658
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "What's the difference between gross and net pay on a paycheque?",
+   "closest_seen": 0.547
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "Derive the period of a simple pendulum for small angles.",
+   "closest_seen": 0.688
+  },
+  {
+   "topic": "math (algebra, calculus, probability, contest problems)",
+   "question": "Use the AM-GM inequality to find the minimum of x + 4/x for x > 0.",
+   "closest_seen": 0.691
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "Explain why time dilation happens, without heavy maths.",
+   "closest_seen": 0.644
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "Why is Hamlet's \"To be or not to be\" soliloquy so often misread?",
+   "closest_seen": 0.646
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "Write a JavaScript debounce function and explain when you'd use it.",
+   "closest_seen": 0.624
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "Why does lactic acid build up during intense exercise?",
+   "closest_seen": 0.606
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "Give me a 15-minute stretching routine to do before a run.",
+   "closest_seen": 0.689
+  },
+  {
+   "topic": "math (algebra, calculus, probability, contest problems)",
+   "question": "How many ways can 8 rooks be placed on a chessboard so none attack each other?",
+   "closest_seen": 0.708
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "Estimate how many trees it would take to absorb Canada's yearly CO2 emissions.",
+   "closest_seen": 0.637
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Estimate how many people in Canada are employed in retail.",
+   "closest_seen": 0.615
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Calculate the price elasticity of demand if price rises from $10 to $12 and quantity falls from 100 to 80.",
+   "closest_seen": 0.574
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "Explain the role of the chorus in Greek tragedy in two sentences.",
+   "closest_seen": 0.654
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "Explain the bystander effect and how it applies to group projects.",
+   "closest_seen": 0.568
+  },
+  {
+   "topic": "math (algebra, calculus, probability, contest problems)",
+   "question": "What is the limit of (1 + 1/n)^n as n goes to infinity, and why?",
+   "closest_seen": 0.691
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "Estimate how many basketballs are sold in Canada each year.",
+   "closest_seen": 0.621
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "How should I cite a poem in MLA format?",
+   "closest_seen": 0.588
+  },
+  {
+   "topic": "math (algebra, calculus, probability, contest problems)",
+   "question": "Find the number of integer solutions to a + b + c = 10 with a, b, c ≥ 0.",
+   "closest_seen": 0.69
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "How much does it really cost to own a used car per year in Ontario?",
+   "closest_seen": 0.57
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "Derive the logistic growth equation and explain what carrying capacity means.",
+   "closest_seen": 0.608
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "Why do noble gases have such high ionisation energies?",
+   "closest_seen": 0.661
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "Why does pasta water need salt, and how much?",
+   "closest_seen": 0.726
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "Explain compound interest using a $1,000 deposit at 5% for ten years.",
+   "closest_seen": 0.603
+  },
+  {
+   "topic": "computers, networks, GPUs and how AI models work",
+   "question": "What is two's complement and why do computers use it?",
+   "closest_seen": 0.651
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "How do I convert a recipe for 4 people to serve 10?",
+   "closest_seen": 0.716
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "Write a Python function that takes a chemical formula like \"C6H12O6\" and returns its molar mass.",
+   "closest_seen": 0.691
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "What does GDP actually measure, and what does it miss?",
+   "closest_seen": 0.624
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "How much should I save each month to have $5,000 for university in two years?",
+   "closest_seen": 0.595
+  },
+  {
+   "topic": "computers, networks, GPUs and how AI models work",
+   "question": "Explain what a tokenizer does in a language model.",
+   "closest_seen": 0.695
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "Explain why ice floats, in two sentences.",
+   "closest_seen": 0.611
+  },
+  {
+   "topic": "programming, algorithms and debugging",
+   "question": "My recursive Fibonacci in Python takes forever for n = 40. Why, and how do I fix it?",
+   "closest_seen": 0.71
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "What's the difference between active and passive voice, and when is passive okay?",
+   "closest_seen": 0.712
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "Give me three practice questions on identifying rhetorical devices in a speech.",
+   "closest_seen": 0.728
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "How did the Marshall Plan help rebuild Western Europe?",
+   "closest_seen": 0.477
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "Who narrates The Great Gatsby, and why does it matter that he's unreliable?",
+   "closest_seen": 0.609
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "Why does the Coriolis effect make hurricanes spin in opposite directions in each hemisphere?",
+   "closest_seen": 0.602
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Explain what a tariff does to consumers and producers, with a supply and demand diagram described in words.",
+   "closest_seen": 0.515
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Explain the prisoner's dilemma and give a real-world example from trade or arms control.",
+   "closest_seen": 0.583
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "Explain how the sodium-potassium pump maintains resting membrane potential.",
+   "closest_seen": 0.655
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "How long would it take to read War and Peace at 250 words per minute?",
+   "closest_seen": 0.601
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "How did the printing press change European politics?",
+   "closest_seen": 0.483
+  },
+  {
+   "topic": "math (algebra, calculus, probability, contest problems)",
+   "question": "Prove that the square root of 2 is irrational.",
+   "closest_seen": 0.635
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "Explain how vaccines train the immune system, in two sentences.",
+   "closest_seen": 0.58
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "What does \"the personal is political\" mean in a feminist reading of The Handmaid's Tale?",
+   "closest_seen": 0.615
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "Explain the 50/30/20 budgeting rule in three sentences.",
+   "closest_seen": 0.665
+  },
+  {
+   "topic": "English literature, essays and writing",
+   "question": "Write a Python script that calculates the Flesch reading ease score of a paragraph.",
+   "closest_seen": 0.691
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Summarise the causes of the French Revolution in four bullet points.",
+   "closest_seen": 0.65
+  },
+  {
+   "topic": "physics and chemistry homework",
+   "question": "Estimate how much energy a lightning bolt carries.",
+   "closest_seen": 0.634
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "How do the kidneys concentrate urine using the loop of Henle?",
+   "closest_seen": 0.559
+  },
+  {
+   "topic": "everyday life: study habits, money, cooking, sport, jobs, travel",
+   "question": "What should I pack for a week-long hostel trip in Europe?",
+   "closest_seen": 0.513
+  },
+  {
+   "topic": "biology, earth science and health",
+   "question": "How do antibiotics kill bacteria without harming human cells?",
+   "closest_seen": 0.526
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "What caused the 2008 financial crisis, in three sentences?",
+   "closest_seen": 0.583
+  },
+  {
+   "topic": "history, economics and current affairs",
+   "question": "Explain quantitative easing to a ten-year-old.",
+   "closest_seen": 0.714
+  }
+ ],
+ "dropped": [
+  "Write a Python script that counts word frequencies in a text file.",
+  "What's the area between y = x^2 and y = x + 2?",
+  "Why does a rolling ball reach the bottom of a ramp slower than a sliding block with no friction?",
+  "How does a buffer solution resist changes in pH?",
+  "How many comparisons does merge sort make in the worst case for 8 elements?",
+  "What's the symbolism of the green light in Gatsby, in three bullet points?",
+  "Explain the Pomodoro technique and whether it actually works.",
+  "What's the difference between a stack and a queue?",
+  "How does a hash table handle collisions?",
+  "What does it mean for a function to be continuous but not differentiable? Give an example.",
+  "Explain CRISPR-Cas9 to a ten-year-old.",
+  "What does DNS do?",
+  "What is a race condition? Give a short example in Python with threads.",
+  "What's the time complexity of building a heap from an unsorted array?",
+  "Explain the difference between latency and bandwidth with an analogy.",
+  "Calculate the pH of a 0.010 M NaOH solution.",
+  "Explain conditional probability and Bayes' theorem using a medical test example.",
+  "Give me a thesis statement for an essay on ambition in Macbeth.",
+  "What's the probability of getting at least one six when rolling three dice?",
+  "What happens when I type a URL into my browser and press enter?",
+  "Give me three practice problems on Big-O notation with answers.",
+  "Give me three practice questions on Hess's law.",
+  "What does Le Chatelier's principle predict if I add more N2 to the Haber process equilibrium?",
+  "Write a Python function that counts how many times each word appears in a text file.",
+  "Write Python code to estimate pi with a Monte Carlo simulation.",
+  "What is a subnet mask? Work out how many hosts fit in a /26.",
+  "Find the remainder when 2^100 is divided by 7.",
+  "Why does training a neural network need so much more memory than running it?",
+  "What is a race condition? Give a simple example.",
+  "Explain memory coalescing on a GPU and why it matters for performance.",
+  "Explain why 0.1 + 0.2 != 0.3 in most programming languages.",
+  "Calculate how long it takes to download a 4 GB file on a 100 Mbps connection.",
+  "What's the probability of getting at least one six in four rolls of a die?",
+  "Write a Python function that checks if a number is prime in O(sqrt n).",
+  "Explain why 0.999... equals 1.",
+  "What is overfitting and how does dropout help?",
+  "Why does adding salt to water raise its boiling point?",
+  "Solve |2x - 3| < 5.",
+  "Write a function in C that reverses a linked list.",
+  "Explain memoisation vs tabulation in dynamic programming with an example.",
+  "What's the integral of ln(x)?",
+  "Explain how HTTPS keeps my password safe on public Wi-Fi.",
+  "What's the expected number of coin flips to get two heads in a row?",
+  "Integrate x*e^x dx using integration by parts, show steps.",
+  "What's the time complexity of building a heap from an unsorted array, and why isn't it O(n log n)?",
+  "What's the difference between pass-by-value and pass-by-reference?",
+  "A ball is thrown at 20 m/s at 35 degrees. How far does it go on flat ground?",
+  "What's the difference between a router and a switch?",
+  "What's tail recursion and does Python optimise it?",
+  "What's the difference between RAM and VRAM?",
+  "Write a Python function that returns all permutations of a list without using itertools.",
+  "What's the difference between weather and climate?",
+  "Explain the pigeonhole principle with one contest-style example.",
+  "Explain backpropagation in plain words.",
+  "Write a Python script that simulates a mass on a spring using Euler's method and plots position vs time.",
+  "How does spaced repetition help you remember things?",
+  "Why is the derivative of e^x equal to e^x?",
+  "Why does a CPU have several levels of cache instead of one big one?",
+  "Explain big-O, big-Omega and big-Theta in plain words.",
+  "Write a C function that reverses a singly linked list in place.",
+  "How does a catalyst speed up a reaction without being used up?",
+  "Give me a weekly study schedule for three exams in two weeks.",
+  "How do you find the inverse of f(x) = (2x + 1)/(x - 3)?",
+  "Why do GPUs have thousands of cores but CPUs only have a few?",
+  "Why is the sky red at sunset but blue at noon?"
+ ]
+}

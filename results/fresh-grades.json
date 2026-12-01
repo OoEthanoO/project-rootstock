@@ -1,0 +1,766 @@
+{
+ "Why did the Roman Republic become an empire?": {
+  "cloud": 5,
+  "local": 3
+ },
+ "Find all real solutions to x^4 - 5x^2 + 4 = 0.": {
+  "local": 4,
+  "cloud": 5
+ },
+ "Why is housing so expensive in Vancouver?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Find the sum of the first 100 positive odd integers.": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Write a Python script that counts codons in an mRNA sequence and translates it into amino acids.": {
+  "cloud": 5,
+  "local": 1
+ },
+ "Explain the 50/30/20 budgeting rule in three sentences.": {
+  "local": 4,
+  "cloud": 5
+ },
+ "How does mixture-of-experts make large models cheaper to run?": {
+  "cloud": 5,
+  "local": 2
+ },
+ "Explain the bystander effect and how it applies to group projects.": {
+  "local": 4,
+  "cloud": 5
+ },
+ "What's the de Broglie wavelength of an electron accelerated through 100 V?": {
+  "local": 1,
+  "cloud": 5
+ },
+ "Why does my Java code throw ConcurrentModificationException when I remove items in a for-each loop?": {
+  "cloud": 5,
+  "local": 3
+ },
+ "Give me three practice problems on optimization with derivatives, increasing difficulty.": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Explain Bakhtin's idea of the carnivalesque using King Lear.": {
+  "local": 3,
+  "cloud": 5
+ },
+ "How much should I save each month to have $5,000 for university in two years?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Write a regex that matches a valid DNA sequence containing only A, T, C and G.": {
+  "cloud": 5,
+  "local": 5
+ },
+ "Write a Python script that tracks my monthly spending by category from a CSV file.": {
+  "local": 2,
+  "cloud": 5
+ },
+ "Show that the sum of the first n cubes equals the square of the sum of the first n integers.": {
+  "local": 2,
+  "cloud": 5
+ },
+ "How many moles of CO2 are in a 500 mL can of pop at 2 atm and 4\u00b0C, roughly?": {
+  "local": 2,
+  "cloud": 5
+ },
+ "Why do noble gases have such high ionisation energies?": {
+  "cloud": 5,
+  "local": 3
+ },
+ "What causes a tsunami?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Explain the Cuban Missile Crisis in plain words.": {
+  "local": 3,
+  "cloud": 5
+ },
+ "How many diagonals does a convex 12-gon have?": {
+  "cloud": 5,
+  "local": 5
+ },
+ "Summarise the causes of the French Revolution in four bullet points.": {
+  "local": 3,
+  "cloud": 5
+ },
+ "Explain how antibiotic resistance evolves through natural selection.": {
+  "local": 3,
+  "cloud": 5
+ },
+ "Write a Python function that converts a decimal number to binary without using bin().": {
+  "local": 4,
+  "cloud": 5
+ },
+ "What is iambic pentameter? Scan the line \"Shall I compare thee to a summer's day?\"": {
+  "local": 2,
+  "cloud": 5
+ },
+ "Give me three practice questions on dihybrid crosses.": {
+  "local": 2,
+  "cloud": 5
+ },
+ "What's the difference between sigma and pi bonds?": {
+  "cloud": 5,
+  "local": 2
+ },
+ "Derive the period of a simple pendulum for small angles.": {
+  "cloud": 5,
+  "local": 2
+ },
+ "Explain unreliable narration in The Remains of the Day.": {
+  "local": 2,
+  "cloud": 5
+ },
+ "What does BMI actually measure, and why is it criticised?": {
+  "cloud": 5,
+  "local": 3
+ },
+ "Estimate how many piano tuners work in Vancouver.": {
+  "local": 2,
+  "cloud": 5
+ },
+ "How do sanctions on Russia affect global energy prices?": {
+  "cloud": 4,
+  "local": 3
+ },
+ "What's the minimum spanning tree weight for a graph with edges A-B 4, A-C 1, B-C 2, B-D 5, C-D 8?": {
+  "cloud": 5,
+  "local": 1
+ },
+ "Explain quantitative easing to a ten-year-old.": {
+  "local": 2,
+  "cloud": 5
+ },
+ "Explain how a union-find structure works and why path compression makes it fast.": {
+  "local": 2,
+  "cloud": 5
+ },
+ "Calculate the price elasticity of demand if price rises from $10 to $12 and quantity falls from 100 to 80.": {
+  "cloud": 5,
+  "local": 4
+ },
+ "How many bits are in a 32-bit IPv4 address space, and how many addresses is that?": {
+  "cloud": 5,
+  "local": 5
+ },
+ "Why does a curveball curve?": {
+  "cloud": 5,
+  "local": 3
+ },
+ "Explain how KMP string matching avoids rechecking characters.": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Explain the chain rule like I'm seeing it for the first time.": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Estimate how many trees it would take to absorb Canada's yearly CO2 emissions.": {
+  "local": 2,
+  "cloud": 5
+ },
+ "Fix the comma splices in this: \"I finished the book, it was long, I liked the ending.\"": {
+  "cloud": 4,
+  "local": 4
+ },
+ "Why does my Python loop print the same number five times when I append lambdas inside it?": {
+  "cloud": 5,
+  "local": 3
+ },
+ "Explain what a counterargument paragraph is and where it goes in an essay.": {
+  "cloud": 5,
+  "local": 4
+ },
+ "What's the difference between enthalpy and internal energy?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Write a Python function that returns the complementary DNA strand for a given sequence.": {
+  "local": 4,
+  "cloud": 5
+ },
+ "Why does bread go stale faster in the fridge?": {
+  "cloud": 5,
+  "local": 1
+ },
+ "Why did the Treaty of Versailles make another war more likely?": {
+  "local": 4,
+  "cloud": 5
+ },
+ "Explain what a tariff does to consumers and producers, with a supply and demand diagram described in words.": {
+  "local": 2,
+  "cloud": 5
+ },
+ "If a jacket is 30% off and then another 20% off, what's the total discount?": {
+  "cloud": 5,
+  "local": 2
+ },
+ "How does a KV cache speed up text generation?": {
+  "local": 1,
+  "cloud": 5
+ },
+ "If inflation is 3% a year, how long until prices double?": {
+  "cloud": 5,
+  "local": 5
+ },
+ "Calculate the wavelength of light emitted when hydrogen's electron drops from n=3 to n=2.": {
+  "local": 2,
+  "cloud": 5
+ },
+ "What's the difference between mitosis and meiosis?": {
+  "local": 4,
+  "cloud": 5
+ },
+ "What is the normal resting heart rate for a teenager?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Give me five questions to ask at the end of a part-time job interview.": {
+  "local": 3,
+  "cloud": 5
+ },
+ "Explain comparative advantage with a simple two-country example.": {
+  "cloud": 5,
+  "local": 3
+ },
+ "Explain the Calvin cycle step by step.": {
+  "cloud": 5,
+  "local": 2
+ },
+ "Write a Python function that returns the nth Fibonacci number using matrix exponentiation.": {
+  "cloud": 5,
+  "local": 2
+ },
+ "My recursive Fibonacci in Python takes forever for n = 40. Why, and how do I fix it?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Give me a 15-minute stretching routine to do before a run.": {
+  "cloud": 5,
+  "local": 2
+ },
+ "Derive the optimal launch angle for a basketball free throw, ignoring air resistance.": {
+  "local": 1,
+  "cloud": 5
+ },
+ "What's the difference between a recession and a depression?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Three points are chosen at random on a circle. What's the probability the triangle contains the center?": {
+  "cloud": 5,
+  "local": 1
+ },
+ "How did the Marshall Plan help rebuild Western Europe?": {
+  "local": 4,
+  "cloud": 5
+ },
+ "Prove that any comparison-based sort needs Omega(n log n) comparisons.": {
+  "local": 2,
+  "cloud": 5
+ },
+ "What does \"the personal is political\" mean in a feminist reading of The Handmaid's Tale?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Explain how a credit score is calculated.": {
+  "local": 4,
+  "cloud": 5
+ },
+ "Write a Python function that replaces every adverb ending in \"-ly\" in a sentence with \"[ADV]\".": {
+  "local": 3,
+  "cloud": 5
+ },
+ "Estimate how much water I use in a ten-minute shower.": {
+  "cloud": 5,
+  "local": 2
+ },
+ "What's the half-life of carbon-14, and how is it used to date fossils?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "What does \"segmentation fault\" mean and what usually causes it?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Explain the role of the chorus in Greek tragedy in two sentences.": {
+  "cloud": 5,
+  "local": 5
+ },
+ "How does garbage collection work in Java, briefly?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "How does caffeine affect sleep if I drink coffee at 4 p.m.?": {
+  "cloud": 5,
+  "local": 3
+ },
+ "If a country's population grows 1.5% a year and GDP grows 2%, roughly how fast does GDP per capita grow?": {
+  "local": 5,
+  "cloud": 5
+ },
+ "Why did the Bank of Canada raise interest rates in 2022?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "How should I cite a poem in MLA format?": {
+  "cloud": 5,
+  "local": 3
+ },
+ "How do I write a resume with no work experience?": {
+  "local": 4,
+  "cloud": 5
+ },
+ "What does the `static` keyword mean in C++ inside a function?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "What's the difference between a Roth IRA and a TFSA?": {
+  "cloud": 5,
+  "local": 2
+ },
+ "What is a Petrarchan sonnet and how is it different from a Shakespearean one?": {
+  "cloud": 5,
+  "local": 2
+ },
+ "Explain what a transformer's attention mechanism actually computes.": {
+  "cloud": 5,
+  "local": 3
+ },
+ "Who narrates The Great Gatsby, and why does it matter that he's unreliable?": {
+  "cloud": 4,
+  "local": 3
+ },
+ "Why is Hamlet's \"To be or not to be\" soliloquy so often misread?": {
+  "local": 2,
+  "cloud": 5
+ },
+ "How many calories do I burn swimming for an hour?": {
+  "local": 4,
+  "cloud": 5
+ },
+ "Estimate how much energy a lightning bolt carries.": {
+  "local": 1,
+  "cloud": 5
+ },
+ "Calculate the Hardy-Weinberg frequencies if 16% of a population shows the recessive phenotype.": {
+  "local": 3,
+  "cloud": 5
+ },
+ "Why does pasta water need salt, and how much?": {
+  "cloud": 5,
+  "local": 2
+ },
+ "Write a Python function that takes a chemical formula like \"C6H12O6\" and returns its molar mass.": {
+  "local": 1,
+  "cloud": 4
+ },
+ "Explain compound interest using a $1,000 deposit at 5% for ten years.": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Explain why time dilation happens, without heavy maths.": {
+  "local": 3,
+  "cloud": 5
+ },
+ "What's the difference between gross and net pay on a paycheque?": {
+  "cloud": 5,
+  "local": 5
+ },
+ "Balance this: Fe2O3 + CO \u2192 Fe + CO2": {
+  "cloud": 5,
+  "local": 5
+ },
+ "Explain how vaccines train the immune system, in two sentences.": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Explain what an embedding is in two sentences.": {
+  "cloud": 5,
+  "local": 4
+ },
+ "How does insulin lower blood sugar?": {
+  "local": 4,
+  "cloud": 5
+ },
+ "Find the number of positive divisors of 360.": {
+  "cloud": 5,
+  "local": 5
+ },
+ "What does Eliot mean by the \"objective correlative\"?": {
+  "local": 3,
+  "cloud": 5
+ },
+ "Prove that the square root of 2 is irrational.": {
+  "cloud": 5,
+  "local": 4
+ },
+ "What is the Gini coefficient and how is it calculated?": {
+  "cloud": 5,
+  "local": 3
+ },
+ "What's the difference between tragedy and tragic irony?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Write a Python script that calculates the Flesch reading ease score of a paragraph.": {
+  "local": 2,
+  "cloud": 5
+ },
+ "What's the electric field halfway between two equal positive charges?": {
+  "local": 5,
+  "cloud": 5
+ },
+ "Why is the sky blue but sunsets red?": {
+  "cloud": 5,
+  "local": 5
+ },
+ "What does temperature do when sampling from a language model?": {
+  "local": 4,
+  "cloud": 5
+ },
+ "What's the exchange rate effect if the Canadian dollar falls against the euro before my trip?": {
+  "cloud": 5,
+  "local": 2
+ },
+ "Explain virtual memory and page tables in a few paragraphs.": {
+  "cloud": 5,
+  "local": 3
+ },
+ "What year did the Berlin Wall fall?": {
+  "cloud": 5,
+  "local": 5
+ },
+ "Estimate how many people in Canada are employed in retail.": {
+  "local": 3,
+  "cloud": 5
+ },
+ "Solve x^2 - 7x + 10 = 0 by factoring.": {
+  "cloud": 5,
+  "local": 4
+ },
+ "What's the difference between the IMF and the World Bank?": {
+  "local": 4,
+  "cloud": 5
+ },
+ "What does GDP actually measure, and what does it miss?": {
+  "local": 4,
+  "cloud": 5
+ },
+ "Off-by-one error in my for loop: `for i in range(1, len(a))` skips the first element. What's the fix?": {
+  "cloud": 5,
+  "local": 5
+ },
+ "Estimate how much memory a 7-billion-parameter model needs in fp16.": {
+  "cloud": 5,
+  "local": 3
+ },
+ "What's the difference between fiscal and monetary policy?": {
+  "local": 4,
+  "cloud": 5
+ },
+ "How did the printing press change European politics?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Use the AM-GM inequality to find the minimum of x + 4/x for x > 0.": {
+  "local": 1,
+  "cloud": 5
+ },
+ "Write a regex that finds sentences ending in a question mark.": {
+  "local": 1,
+  "cloud": 5
+ },
+ "How do I convert a recipe for 4 people to serve 10?": {
+  "local": 4,
+  "cloud": 5
+ },
+ "Who was Louis Riel and why is he controversial?": {
+  "local": 3,
+  "cloud": 5
+ },
+ "Summarise the causes of the 2004 Indian Ocean earthquake in three bullet points.": {
+  "local": 3,
+  "cloud": 5
+ },
+ "How do the kidneys concentrate urine using the loop of Henle?": {
+  "cloud": 5,
+  "local": 2
+ },
+ "Write a Python function that splits a restaurant bill evenly, including a 15% tip.": {
+  "local": 3,
+  "cloud": 5
+ },
+ "Write a Java method that returns the cheapest flight from a list of prices.": {
+  "local": 5,
+  "cloud": 5
+ },
+ "Explain why ice floats, in two sentences.": {
+  "local": 1,
+  "cloud": 5
+ },
+ "Compare the Meiji Restoration and Peter the Great's reforms as modernisation programs.": {
+  "cloud": 5,
+  "local": 2
+ },
+ "What were the main outcomes of the Charlottetown and Quebec conferences?": {
+  "local": 3,
+  "cloud": 5
+ },
+ "Why do eggs turn solid when you cook them?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "What's the Michaelis-Menten equation and what does Km tell you about an enzyme?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Estimate the pressure at the bottom of the Mariana Trench.": {
+  "cloud": 4,
+  "local": 1
+ },
+ "What's the difference between active and passive voice, and when is passive okay?": {
+  "cloud": 5,
+  "local": 3
+ },
+ "How long would it take to read War and Peace at 250 words per minute?": {
+  "local": 2,
+  "cloud": 5
+ },
+ "Compare the endings of Lord of the Flies and Heart of Darkness.": {
+  "local": 2,
+  "cloud": 4
+ },
+ "How do I embed a quotation smoothly into a sentence instead of dropping it in?": {
+  "cloud": 5,
+  "local": 2
+ },
+ "Why does the Coriolis effect make hurricanes spin in opposite directions in each hemisphere?": {
+  "local": 3,
+  "cloud": 5
+ },
+ "Explain the prisoner's dilemma and give a real-world example from trade or arms control.": {
+  "cloud": 5,
+  "local": 3
+ },
+ "How do antibiotics kill bacteria without harming human cells?": {
+  "local": 3,
+  "cloud": 5
+ },
+ "Estimate how many basketballs are sold in Canada each year.": {
+  "cloud": 5,
+  "local": 2
+ },
+ "What is two's complement and why do computers use it?": {
+  "local": 4,
+  "cloud": 5
+ },
+ "Explain the difference between a simile and a metaphor with one example each.": {
+  "local": 5,
+  "cloud": 5
+ },
+ "Write a Python script that plots unemployment rate over time from a CSV file.": {
+  "cloud": 5,
+  "local": 3
+ },
+ "What's the difference between \"affect\" and \"effect\"?": {
+  "cloud": 5,
+  "local": 3
+ },
+ "How many ways can 8 rooks be placed on a chessboard so none attack each other?": {
+  "local": 5,
+  "cloud": 5
+ },
+ "Write a SQL query to find the second highest salary in an Employees table.": {
+  "local": 4,
+  "cloud": 4
+ },
+ "What is the limit of (1 + 1/n)^n as n goes to infinity, and why?": {
+  "local": 3,
+  "cloud": 5
+ },
+ "Why does lactic acid build up during intense exercise?": {
+  "cloud": 5,
+  "local": 3
+ },
+ "What's the difference between a virus and a bacterium?": {
+  "local": 4,
+  "cloud": 5
+ },
+ "How many ATP does one glucose molecule yield in aerobic respiration, and why is the number disputed?": {
+  "local": 2,
+  "cloud": 5
+ },
+ "Explain hybridisation of carbon in ethene vs ethyne.": {
+  "local": 2,
+  "cloud": 5
+ },
+ "Give me three practice problems on two pointers, easy to hard.": {
+  "local": 2,
+  "cloud": 4
+ },
+ "Write a JavaScript debounce function and explain when you'd use it.": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Explain free indirect discourse, with an example from Austen.": {
+  "local": 2,
+  "cloud": 5
+ },
+ "Why do plates move at mid-ocean ridges?": {
+  "cloud": 5,
+  "local": 2
+ },
+ "How many words should a five-paragraph essay be, roughly, if each paragraph is 6 sentences?": {
+  "local": 3,
+  "cloud": 5
+ },
+ "Explain how the sodium-potassium pump maintains resting membrane potential.": {
+  "local": 3,
+  "cloud": 5
+ },
+ "What should I pack for a week-long hostel trip in Europe?": {
+  "cloud": 5,
+  "local": 3
+ },
+ "Write a spreadsheet formula that calculates the total hours I worked from start and end times.": {
+  "cloud": 5,
+  "local": 4
+ },
+ "How does a transformer step up voltage without creating energy?": {
+  "cloud": 5,
+  "local": 3
+ },
+ "Solve: count the number of ways to climb 10 stairs taking 1 or 2 steps at a time.": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Estimate how much money Canadians spend on groceries in a year.": {
+  "cloud": 5,
+  "local": 2
+ },
+ "Write a function to detect a cycle in a directed graph.": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Find the number of integer solutions to a + b + c = 10 with a, b, c \u2265 0.": {
+  "local": 5,
+  "cloud": 5
+ },
+ "Give me a 30-minute plan for writing a timed comparative essay.": {
+  "cloud": 4,
+  "local": 3
+ },
+ "Derive the logistic growth equation and explain what carrying capacity means.": {
+  "cloud": 5,
+  "local": 3
+ },
+ "Estimate how many words Shakespeare wrote across all his plays.": {
+  "cloud": 5,
+  "local": 2
+ },
+ "Give me three practice questions on identifying rhetorical devices in a speech.": {
+  "local": 3,
+  "cloud": 5
+ },
+ "What's an SN1 vs SN2 reaction, and how do I tell which one happens?": {
+  "local": 2,
+  "cloud": 5
+ },
+ "Why does a spoon feel colder than a wooden table at the same temperature?": {
+  "cloud": 5,
+  "local": 3
+ },
+ "Write a Python function that calculates compound interest given principal, rate, and years.": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Summarise the plot of Frankenstein in five sentences.": {
+  "cloud": 5,
+  "local": 2
+ },
+ "What's the half-life if 1/8 of a sample remains after 36 days?": {
+  "cloud": 5,
+  "local": 5
+ },
+ "What is the meter of \"Because I could not stop for Death\"?": {
+  "cloud": 5,
+  "local": 2
+ },
+ "If I run 5 km in 27 minutes, what's my pace per kilometre?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "How much does it really cost to own a used car per year in Ontario?": {
+  "local": 2,
+  "cloud": 5
+ },
+ "Explain why electrons in a hydrogen atom have discrete energy levels.": {
+  "cloud": 5,
+  "local": 3
+ },
+ "In two sentences, what is a complex number?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "How would you find the k most frequent words in a 10 GB text file that doesn't fit in memory?": {
+  "cloud": 5,
+  "local": 2
+ },
+ "Why is my binary search stuck in an infinite loop when lo = mid?": {
+  "cloud": 5,
+  "local": 2
+ },
+ "Estimate how many litres of blood the human heart pumps in a lifetime.": {
+  "local": 1,
+  "cloud": 5
+ },
+ "Explain how git rebase differs from git merge.": {
+  "local": 3,
+  "cloud": 5
+ },
+ "What caused the 2008 financial crisis, in three sentences?": {
+  "local": 4,
+  "cloud": 5
+ },
+ "Estimate how many operations per second a typical contest judge can handle, and what n that allows for an O(n^2) solution.": {
+  "cloud": 5,
+  "local": 1
+ },
+ "Give me three practice questions on calculating real vs nominal GDP.": {
+  "cloud": 5,
+  "local": 2
+ },
+ "Write a SQL query that finds the average GDP per capita by continent from a table called countries.": {
+  "cloud": 5,
+  "local": 5
+ },
+ "How many floating-point operations does multiplying two 1024x1024 matrices take?": {
+  "cloud": 5,
+  "local": 3
+ },
+ "Derive the escape velocity from Earth's surface.": {
+  "local": 3,
+  "cloud": 5
+ },
+ "What are the main layers of the Earth, and how do we know what's inside?": {
+  "cloud": 5,
+  "local": 3
+ },
+ "What's the difference between a process and a thread?": {
+  "cloud": 5,
+  "local": 4
+ },
+ "Two resistors, 6 ohms and 3 ohms, in parallel with a 12 V battery. Find the current through each.": {
+  "local": 5,
+  "cloud": 5
+ },
+ "Explain what a tokenizer does in a language model.": {
+  "local": 4,
+  "cloud": 5
+ }
+}
