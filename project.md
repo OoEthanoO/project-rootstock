@@ -1,5 +1,3 @@
-I'll check where Apple stands right now so the pick reflects the current situation.
-
 **The project: get Apple off rented intelligence by building its own foundation model stack, designed around Apple silicon and private, on-device personal context.**
 
 Apple's biggest technical dependency right now is that someone else supplies the brain of its flagship interface. Under a multi-year partnership, Gemini models and Google's cloud technology underpin Apple Foundation Models and the more personalized Siri, at a reported cost of around $1 billion per year. That was a sensible way to stop the bleeding, but it leaves a real gap: Android phones already use Gemini-powered features, which limits Apple's ability to differentiate.
