@@ -30,6 +30,7 @@ The pitch (`project.md`) is Apple-scale: Apple's own models, designed for its si
 6. **A learned difficulty signal.** *(Done 2026-12-01: `results/findings-milestone-6.md`.)* 286 more graded questions (386 in all); five confidence signals together beat min_logprob in cross-validation (0.81 vs 0.75 AUROC), the question alone reaches 0.69; the 25 test questions are too few to confirm it, so the router is unchanged. Next: a fresh 150–200-question test set.
 
 7. **A fresh test set.** *(Done 2026-12-01: `results/findings-milestone-7.md`, pre-registered in `results/milestone-7-prereg.md`.)* 191 new questions, milestone 6's models frozen: five signals 0.72 vs min_logprob 0.68, interval touching zero, so the router keeps min_logprob. Word rules held up best at their own share (78%, 3.61); a perfect router would reach 3.84, the cloud 4.95. Next: a better local model.
+8. **Newer local models.** *(Done 2026-12-01: `results/findings-milestone-8.md`.)* Five 4-bit models on milestone 7's 191 questions, graded blind: Qwen3-4B-2507 3.64, Qwen3.5-4B 3.65, gemma-4-e4b 3.70, Qwen3.5-9B 3.86, Qwen2.5-7B 3.56, against the 3B's 3.12; all clear of the 3B. As the router's local backend (word rules, 78% on the Mac): 3.61 → 4.02 with Qwen3-4B-2507, 4.19 with the 9B (but 6.9 s per answer, slower than the cloud). Next: switch the router to Qwen3-4B-2507, grade it on the personal requests and the reminders tool, recalibrate the confidence thresholds.
 
 ## Decisions (2026-11-29, delegated to me by the founder)
 

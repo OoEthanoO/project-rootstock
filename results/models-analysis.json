@@ -1,0 +1,77 @@
+{
+ "questions": 191,
+ "cloud_mean": 4.95,
+ "models": {
+  "mlx-community/Qwen3-4B-Instruct-2507-4bit": {
+   "mean": 3.64,
+   "good_share": 0.597,
+   "minus_3b_95ci": [
+    0.4,
+    0.67
+   ],
+   "median_seconds": 2.56,
+   "tokens_per_second": 64.3,
+   "median_first_token_s": 0.197,
+   "hit_token_cap": 0,
+   "peak_memory_gb": 2.62
+  },
+  "mlx-community/Qwen3.5-4B-4bit": {
+   "mean": 3.65,
+   "good_share": 0.613,
+   "minus_3b_95ci": [
+    0.37,
+    0.7
+   ],
+   "median_seconds": 3.52,
+   "tokens_per_second": 59.4,
+   "median_first_token_s": 0.204,
+   "hit_token_cap": 9,
+   "peak_memory_gb": 2.7
+  },
+  "mlx-community/gemma-4-e4b-it-4bit": {
+   "mean": 3.7,
+   "good_share": 0.665,
+   "minus_3b_95ci": [
+    0.43,
+    0.74
+   ],
+   "median_seconds": 3.5,
+   "tokens_per_second": 50.3,
+   "median_first_token_s": 0.153,
+   "hit_token_cap": 7,
+   "peak_memory_gb": 4.46
+  },
+  "mlx-community/Qwen3.5-9B-4bit": {
+   "mean": 3.86,
+   "good_share": 0.67,
+   "minus_3b_95ci": [
+    0.58,
+    0.91
+   ],
+   "median_seconds": 6.86,
+   "tokens_per_second": 32.1,
+   "median_first_token_s": 0.375,
+   "hit_token_cap": 6,
+   "peak_memory_gb": 5.39
+  },
+  "mlx-community/Qwen2.5-7B-Instruct-4bit": {
+   "mean": 3.56,
+   "good_share": 0.581,
+   "minus_3b_95ci": [
+    0.31,
+    0.58
+   ],
+   "median_seconds": 3.86,
+   "tokens_per_second": 39.5,
+   "median_first_token_s": 0.333,
+   "hit_token_cap": 1,
+   "peak_memory_gb": 4.57
+  }
+ },
+ "baseline_3b": {
+  "mean": 3.12,
+  "good_share": 0.414,
+  "median_tokens": 89.0,
+  "tokens_per_second_milestone_1": 89
+ }
+}

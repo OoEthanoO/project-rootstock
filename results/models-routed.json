@@ -1,0 +1,60 @@
+{
+ "on_device_share": 0.78,
+ "cloud_mean": 4.95,
+ "models": {
+  "mlx-community/Qwen2.5-3B-Instruct-4bit": {
+   "alone": 3.12,
+   "word_rules_mean": 3.61,
+   "kept_mean": 3.24,
+   "vs_qwen3_4b_95ci": [
+    -0.66,
+    -0.4
+   ]
+  },
+  "mlx-community/Qwen3-4B-Instruct-2507-4bit": {
+   "alone": 3.64,
+   "word_rules_mean": 4.02,
+   "kept_mean": 3.77,
+   "vs_qwen3_4b_95ci": [
+    0.0,
+    0.0
+   ]
+  },
+  "mlx-community/Qwen3.5-4B-4bit": {
+   "alone": 3.65,
+   "word_rules_mean": 3.98,
+   "kept_mean": 3.72,
+   "vs_qwen3_4b_95ci": [
+    -0.12,
+    0.13
+   ]
+  },
+  "mlx-community/gemma-4-e4b-it-4bit": {
+   "alone": 3.7,
+   "word_rules_mean": 4.05,
+   "kept_mean": 3.81,
+   "vs_qwen3_4b_95ci": [
+    -0.08,
+    0.19
+   ]
+  },
+  "mlx-community/Qwen3.5-9B-4bit": {
+   "alone": 3.86,
+   "word_rules_mean": 4.19,
+   "kept_mean": 3.99,
+   "vs_qwen3_4b_95ci": [
+    0.09,
+    0.34
+   ]
+  },
+  "mlx-community/Qwen2.5-7B-Instruct-4bit": {
+   "alone": 3.56,
+   "word_rules_mean": 3.9,
+   "kept_mean": 3.62,
+   "vs_qwen3_4b_95ci": [
+    -0.2,
+    0.05
+   ]
+  }
+ }
+}

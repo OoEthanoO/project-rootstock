@@ -13,6 +13,7 @@ Rootstock is a miniature of a bigger pitch (`project.md`): Apple running its own
 | **Personal questions about my reminders** | score 0.55 → **0.91** once the 3B model calls a local reminders tool instead of guessing from search |
 | **General answers, mean grade (of 5)** | 3.40 local 3B only → **4.04 routed** → 4.24 with confidence routing at 76% on the Mac (cloud alone: 4.92) |
 | **Speed** | 1.3 s median on the Mac vs 4.7 s in the cloud; 10 ms to decide where a request goes |
+| **Newer local model** (milestone 8) | fresh-question grade 3.12 (Qwen2.5 3B) → **3.64** (Qwen3-4B-2507, 2.6 GB); routed 3.61 → **4.02** at the same 78% on the Mac |
 | **Hand-written Metal matmul** | **66–81% of MLX's** speed at N = 4096 (80–88% at 2048) after six versions |
 
 The chart that is the project's result, grade against share kept on the Mac as the confidence threshold moves: [`results/confidence-curve.svg`](results/confidence-curve.svg).
@@ -38,6 +39,8 @@ The chart that is the project's result, grade against share kept on the Mac as t
 - **Personal stays local:** the request uses the reminders tool, names a reminder, is in the first person, or is close to my own data in embedding space. When in doubt, it stays local.
 - **Confidence routing** (milestone 5a): the 3B's *least* confident token predicts a bad answer (AUROC 0.73) far better than its average confidence (0.61). A wrong answer is fluent except where it guesses.
 
+- **Newer local models** (milestone 8): on milestone 7's 191 fresh questions, every newer 4-bit model beat the 3B (3.12) clearly: Qwen3-4B-2507 3.64, Qwen3.5-4B 3.65, gemma-4-e4b 3.70, Qwen3.5-9B 3.86, and even the older 7B 3.56. The three new 4B-class models tie; Qwen3-4B-2507 is the fastest (2.6 s median, 2.6 GB). Swapped into the router, it lifts the routed grade from 3.61 to 4.02 at the same 78% on the Mac, more than every routing idea before it combined.
+
 ## Negative results (kept, because they are findings)
 
 - **Fine-tuning on distilled answers** lowered quality (above).
@@ -53,8 +56,8 @@ The chart that is the project's result, grade against share kept on the Mac as t
 
 ## What I would do next
 
-- A better local model: on fresh questions the 3B answers only 41% well, which caps every router. Newer small models, or the 7B when the Mac is idle, would move every number more than routing can.
-- The 7B for general requests when the Mac is idle, and a narrow-format fine-tune graded by answers, not loss.
+- Switch the router to Qwen3-4B-2507 (milestone 8's pick), check it on the personal requests and the reminders tool, and recalibrate the confidence thresholds for it. Keep Qwen3.5-9B (3.86, but 6.9 s per answer) as an optional quality mode.
+- A narrow-format fine-tune of the new model, graded by answers, not loss.
 - Double buffering and wider loads in the Metal kernel.
 
 ## Layout and running it

@@ -135,5 +135,32 @@ def analyze() -> None:
     OUT_ANALYSIS.write_text(json.dumps(report, indent=1))
 
 
+def routed() -> None:
+    """Each model as the router's local backend: milestone 3's word rules unchanged, cloud for the rest.
+    Also every candidate against the smallest one (Qwen3-4B-2507), paired bootstrap."""
+    questions = freshtest.fresh()
+    fresh_grades = json.loads(freshtest.OUT_GRADES.read_text())
+    grades = json.loads(OUT_GRADES.read_text())
+    cloud = np.array([fresh_grades[q]["cloud"] for q in questions], float)
+    keeps = freshtest.word_rule_keeps(questions)
+    local = {BASELINE: np.array([fresh_grades[q]["local"] for q in questions], float)}
+    local.update({m: np.array([grades[m].get(q) or 0 for q in questions], float) for m in CANDIDATES})
+    rng = np.random.default_rng(37)
+    boots = [rng.integers(0, len(questions), len(questions)) for _ in range(2000)]
+    ref = local[CANDIDATES[0]]
+    report = {"on_device_share": round(float(keeps.mean()), 3), "cloud_mean": round(float(cloud.mean()), 2), "models": {}}
+    for m, g in local.items():
+        mix = np.where(keeps, g, cloud)
+        d = [float(g[i].mean() - ref[i].mean()) for i in boots]
+        report["models"][m] = {
+            "alone": round(float(g.mean()), 2),
+            "word_rules_mean": round(float(mix.mean()), 2),
+            "kept_mean": round(float(g[keeps].mean()), 2),
+            "vs_qwen3_4b_95ci": [round(float(np.percentile(d, 2.5)), 2), round(float(np.percentile(d, 97.5)), 2)],
+        }
+        print(m, report["models"][m], flush=True)
+    (ROOT / "results/models-routed.json").write_text(json.dumps(report, indent=1))
+
+
 if __name__ == "__main__":
-    {"answer": answer_all, "judge": judge, "analyze": analyze}[sys.argv[1]]()
+    {"answer": answer_all, "judge": judge, "analyze": analyze, "routed": routed}[sys.argv[1]]()
